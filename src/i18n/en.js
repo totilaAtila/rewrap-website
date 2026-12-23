@@ -2,7 +2,7 @@
 // expose the same keys and the same array lengths (see src/i18n/index.js and README.md).
 export default {
     meta_title: 'Rewrap: PDF reader that reflows text to fit your phone',
-    meta_desc: 'Rewrap is a PDF reader for Android and iPhone, made for small screens. Text is enlarged and re-laid out in place, never sideways. 100% on your phone: no cloud, no account, no generative AI. Reading works offline.',
+    meta_desc: 'PDF reader for Android and iPhone that enlarges text and rewraps it to fit your screen. Free to read, works offline, no account, no book uploads.',
 
     nav_features: 'Features', nav_gallery: 'Demo', nav_pricing: 'Pricing', nav_privacy: 'Privacy', nav_faq: 'Questions',
     nav_home: 'Home', nav_policy: 'Policy', nav_contact: 'Contact',
@@ -10,9 +10,9 @@ export default {
 
     hero_pill: 'PDF reader for Android and iPhone',
     hero_title_a: 'Read PDFs the way ', hero_title_b: 'small screens deserve.',
-    hero_sub: 'The page never grows wider than your display — text is enlarged and re-laid out in place, so nothing ever scrolls sideways. Everything runs 100% on your phone.',
+    hero_sub: 'The page never grows wider than your display — text is enlarged and re-laid out in place, so nothing ever scrolls sideways. Reading, text recognition and reflow all run on your phone.',
     cta_play: 'Get it on Google Play', cta_ios: 'Join the iPhone beta (TestFlight)',
-    hero_note: 'Free to read, always. Works fully offline. On iPhone, Rewrap is in public beta through Apple’s TestFlight app.',
+    hero_note: 'Free to read, always. Works offline. On iPhone, Rewrap is in public beta through Apple’s TestFlight app.',
     qp_reflow: 'Reflow in place', qp_scan: 'Scans read on the phone', qp_offline: 'Works offline', qp_privacy: 'No cloud, no account',
 
     why_eyebrow: 'Overview', why_title: 'Made for small screens.', why_sub: 'Not classic zoom, not full reflow — something better in between.',
@@ -20,7 +20,7 @@ export default {
           ['columns', 'Reflow without breaking the page', 'Text grows and rewraps in place. Images, tables and figures stay where they belong and scale with the font — nothing scrolls sideways.'],
           ['scan', 'Scans read on the phone', 'Scanned PDFs and photographed pages are recognized right on the device. Angled photos are straightened, faint scans enhanced, errors repaired from evidence in the book itself.'],
           ['type', 'The printed letters, kept', 'Old typefaces, accents and special letters stay exactly as printed — cut from the page and redrawn sharp, not replaced by a phone font.'],
-          ['lock', 'Truly private', 'No cloud, no account, no server of ours. Your books, notes and reading positions stay on your phone, and everything works in airplane mode.'],
+          ['lock', 'Truly private', 'No cloud, no account, no server of ours. Your books, notes and reading positions stay on your phone, and reading works in airplane mode.'],
         ],
 
     cmp_eyebrow: 'The difference', cmp_title: 'Same page. Readable.',
@@ -108,7 +108,7 @@ export default {
     cards: [
           ['database', 'Local storage', 'Books, notes, highlights and reading positions are kept on your device only.'],
           ['wifiOff', 'Works offline', 'Reading — scans included — needs no internet connection.'],
-          ['eyeOff', 'No tracking', 'No analytics and no advertising of our own, and no generative AI.'],
+          ['eyeOff', 'No analytics, no ads', 'Rewrap adds no analytics and no advertising of its own, and uses no generative AI.'],
           ['lock', 'No server, no account', 'We run no server and there is nothing to sign up for.'],
           ['shield', 'Honest about exceptions', 'On Android, Google’s text-recognition library sends Google anonymous diagnostics about itself — never your pages or text. The policy lists it in full.'],
           ['fileText', 'Files you choose', 'Rewrap opens only the files you pick through the system document picker.'],
@@ -117,6 +117,7 @@ export default {
     faq_eyebrow: 'Questions', faq_title: 'Questions & quick guide.', faq_sub: 'Tap a question to see the answer.',
     faqs: [
           ['Is Rewrap free?', 'Reading is free forever: digital PDFs, EPUB and TXT, reflowed and enlarged, with all the themes, search, bookmarks, your highlights, your own notes and your corrections. A one-time unlock adds the heavy work — recognizing scans, the camera scanner, read aloud, converting to other formats and clean reading. On Android, new installs get a 14-day trial with everything open; on iPhone, you start the same 14-day trial yourself, from Settings → Rewrap Premium.'],
+          ['What is Rewrap not for?', 'Rewrap is made for reading: books, articles, courses, manuals. It is not a PDF editor: it does not change the original file, fill in forms or sign documents. For contracts, official forms and any document where the exact wording or layout matters, rely on the original file and a dedicated PDF editor — Reflow re-lays out the page, and text recognized from a scan can contain errors.'],
           ['Where can I download it?', 'On Android, from Google Play. On iPhone, Rewrap is in public beta through Apple’s TestFlight app — use the “Join the iPhone beta” button on this page.'],
           ['Does it work offline?', 'Yes. Reading — including recognizing scanned books — runs on the phone, so it works in airplane mode.'],
           ['What data do you collect?', 'None of your content: we run no server and have no account system. See the privacy policy for the exact details, including the one diagnostic exception on Android.'],

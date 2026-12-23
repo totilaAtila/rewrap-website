@@ -2,7 +2,7 @@
 // A teljes adatvédelmi tájékoztató (pp_sections) angol marad: az az irányadó változat.
 export default {
     meta_title: 'Rewrap: PDF-olvasó, amely a telefonodhoz tördeli a szöveget',
-    meta_desc: 'A Rewrap PDF-olvasó Androidra és iPhone-ra, kis képernyőkre tervezve. A szöveg nagyítva, a helyén tördelődik újra, soha nem oldalra. 100%-ban a telefonodon: felhő, fiók és generatív MI nélkül. Az olvasás offline is működik.',
+    meta_desc: 'PDF-olvasó Androidra és iPhone-ra: felnagyítja a szöveget, és a képernyőhöz tördeli. Ingyenes olvasás, offline, fiók és feltöltés nélkül.',
 
     nav_features: 'Funkciók', nav_gallery: 'Demó', nav_pricing: 'Ár', nav_privacy: 'Adatvédelem', nav_faq: 'Kérdések',
     nav_home: 'Kezdőlap', nav_policy: 'Tájékoztató', nav_contact: 'Kapcsolat',
@@ -10,9 +10,9 @@ export default {
 
     hero_pill: 'PDF-olvasó Androidra és iPhone-ra',
     hero_title_a: 'Olvass PDF-eket úgy, ahogy ', hero_title_b: 'a kis képernyők megérdemlik.',
-    hero_sub: 'Az oldal sosem lesz szélesebb a kijelződnél — a szöveg nagyítva, a helyén tördelődik újra, így semmi sem görög oldalra. Minden 100%-ban a telefonodon fut.',
+    hero_sub: 'Az oldal sosem lesz szélesebb a kijelződnél — a szöveg nagyítva, a helyén tördelődik újra, így semmi sem görög oldalra. Az olvasás, a szövegfelismerés és az újratördelés a telefonodon fut.',
     cta_play: 'Letöltés a Google Playről', cta_ios: 'Csatlakozás az iPhone-bétához (TestFlight)',
-    hero_note: 'Az olvasás mindig ingyenes. Teljesen offline működik. iPhone-on a Rewrap nyilvános bétában van az Apple TestFlight alkalmazásán keresztül.',
+    hero_note: 'Az olvasás mindig ingyenes. Offline is működik. iPhone-on a Rewrap nyilvános bétában van az Apple TestFlight alkalmazásán keresztül.',
     qp_reflow: 'Újratördelés a helyén', qp_scan: 'Szkennelések a telefonon olvasva', qp_offline: 'Offline működik', qp_privacy: 'Felhő és fiók nélkül',
 
     why_eyebrow: 'Áttekintés', why_title: 'Kis képernyőkre tervezve.', why_sub: 'Nem klasszikus nagyítás, nem teljes reflow — valami jobb a kettő között.',
@@ -20,7 +20,7 @@ export default {
           ['columns', 'Reflow az oldal tönkretétele nélkül', 'A szöveg nő és a helyén tördelődik újra. A képek, táblázatok és ábrák ott maradnak, ahová valók, és a betűmérettel együtt skálázódnak — semmi sem görög oldalra.'],
           ['scan', 'Szkennelések a telefonon olvasva', 'A beszkennelt PDF-eket és a lefényképezett oldalakat közvetlenül az eszközön ismeri fel. A ferdén fotózott képeket kiegyenesíti, a halvány szkenneléseket javítja, a hibákat magából a könyvből vett bizonyítékok alapján kijavítja.'],
           ['type', 'A nyomtatott betűk megőrizve', 'A régi betűtípusok, ékezetek és különleges betűk pontosan úgy maradnak, ahogy nyomtatták őket — kivágva az oldalról és élesen újrarajzolva, nem telefonos betűtípussal helyettesítve.'],
-          ['lock', 'Igazán privát', 'Nincs felhő, nincs fiók, nincs saját szerverünk. A könyveid, jegyzeteid és olvasási pozícióid a telefonodon maradnak, és minden működik repülő üzemmódban is.'],
+          ['lock', 'Igazán privát', 'Nincs felhő, nincs fiók, nincs saját szerverünk. A könyveid, jegyzeteid és olvasási pozícióid a telefonodon maradnak, és az olvasás repülő üzemmódban is működik.'],
         ],
 
     cmp_eyebrow: 'A különbség', cmp_title: 'Ugyanaz az oldal. Olvasható.',
@@ -108,7 +108,7 @@ export default {
     cards: [
           ['database', 'Helyi tárolás', 'A könyvek, jegyzetek, kiemelések és olvasási pozíciók csak az eszközödön vannak.'],
           ['wifiOff', 'Offline működik', 'Az olvasáshoz — a szkenneléseket is beleértve — nem kell internet.'],
-          ['eyeOff', 'Nincs követés', 'Saját analitika és hirdetés nélkül, és generatív MI nélkül.'],
+          ['eyeOff', 'Nincs analitika, nincs reklám', 'A Rewrap nem ad hozzá saját analitikát vagy hirdetést, és nem használ generatív MI-t.'],
           ['lock', 'Nincs szerver, nincs fiók', 'Nem üzemeltetünk szervert, és nincs mire regisztrálni.'],
           ['shield', 'Őszinte a kivételekről', 'Androidon a Google szövegfelismerő könyvtára névtelen diagnosztikai adatokat küld a Google-nek önmagáról — soha nem az oldalaidat vagy a szövegedet. A tájékoztató teljes egészében felsorolja.'],
           ['fileText', 'A te választott fájljaid', 'A Rewrap csak azokat a fájlokat nyitja meg, amelyeket a rendszer dokumentumválasztóján keresztül kiválasztasz.'],
@@ -117,6 +117,7 @@ export default {
     faq_eyebrow: 'Kérdések', faq_title: 'Kérdések és gyors útmutató.', faq_sub: 'Érints meg egy kérdést a válaszhoz.',
     faqs: [
           ['Ingyenes a Rewrap?', 'Az olvasás örökre ingyenes: digitális PDF-ek, EPUB és TXT, újratördelve és nagyítva, minden témával, kereséssel, könyvjelzővel, a kiemeléseiddel, saját jegyzeteiddel és javításaiddal. Egy egyszeri feloldás hozzáadja a nehéz munkát — a szkennelések felismerését, a kamerás szkennert, a felolvasást, a más formátumokba való átalakítást és a tiszta olvasást. Androidon az új telepítések 14 napos próbát kapnak mindennel nyitva; iPhone-on ugyanezt a 14 napos próbát te magad indítod, a Beállítások → Rewrap Premium menüben.'],
+          ['Mire nem való a Rewrap?', 'A Rewrap olvasásra készült: könyvekhez, cikkekhez, tananyagokhoz, kézikönyvekhez. Nem PDF-szerkesztő: nem módosítja az eredeti fájlt, nem tölt ki űrlapokat, és nem ír alá dokumentumokat. Szerződéseknél, hivatalos űrlapoknál és minden olyan dokumentumnál, ahol a pontos szöveg vagy elrendezés számít, az eredeti fájlra és egy erre való PDF-szerkesztőre támaszkodj — a Reflow újratördeli az oldalt, a szkennelésből felismert szövegben pedig lehetnek hibák.'],
           ['Hol tölthetem le?', 'Androidon a Google Playről. iPhone-on a Rewrap nyilvános bétában van az Apple TestFlight alkalmazásán keresztül — használd az oldalon lévő „Csatlakozás az iPhone-bétához” gombot.'],
           ['Működik offline?', 'Igen. Az olvasás — a beszkennelt könyvek felismerését is beleértve — a telefonon fut, ezért repülő üzemmódban is működik.'],
           ['Milyen adatokat gyűjtötök?', 'A tartalmaidból semmit: nem üzemeltetünk szervert, és nincs fiókrendszerünk. A pontos részletek, az Androidon az egyetlen diagnosztikai kivételt is beleértve, az adatvédelmi tájékoztatóban vannak.'],

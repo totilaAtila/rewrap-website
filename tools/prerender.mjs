@@ -1,70 +1,140 @@
-// Writes the English page into index.html, so crawlers that do not run JavaScript can read it.
-// Runs the site's own app.js inside jsdom: there is no second copy of the templates to maintain.
+// Writes the finished pages, so crawlers that do not run JavaScript can read them:
+//   index.html          English home page (also the template for all the others)
+//   <lang>/index.html   the home page in every other language
+//   privacy.html        the policy, served at /privacy
+//   sitemap.xml
+// It runs the site's own app.js inside jsdom: there is no second copy of the markup to maintain.
 //   npm install --no-save jsdom && node tools/prerender.mjs
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { JSDOM } from 'jsdom';
+import { LANGS, homePath, translations } from '../src/i18n/index.js';
 
-const file = new URL('../index.html', import.meta.url);
-const source = readFileSync(file, 'utf8');
-const dom = new JSDOM(source, { url: 'https://rewrap-pdf.vercel.app/?lang=en' });
-const { window } = dom;
-const { document } = window;
+const SITE = 'https://rewrap-pdf.vercel.app';
+const root = new URL('../', import.meta.url);
+const template = readFileSync(new URL('index.html', root), 'utf8');
 
-window.matchMedia = () => ({ matches: false, addEventListener() {} });
-window.scrollTo = () => {};
-for (const key of ['window', 'document', 'localStorage', 'history']) {
-  Object.defineProperty(globalThis, key, { value: key === 'window' ? window : window[key], configurable: true });
+function structuredData(t, lang) {
+  const app = {
+    '@type': 'MobileApplication',
+    '@id': `${SITE}/#app`,
+    name: 'Rewrap',
+    description: t.meta_desc,
+    url: SITE + homePath(lang),
+    image: `${SITE}/hero.jpg`,
+    installUrl: 'https://play.google.com/store/apps/details?id=com.rewrap.app',
+    operatingSystem: 'Android', // add iOS when the App Store release lands
+    applicationCategory: 'ReferenceApplication',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP', description: `${t.plans[0][1]}. ${t.pricing_title}` },
+    featureList: t.groups.flatMap(([, items]) => items.map(([, title, text]) => `${title}: ${text}`)),
+  };
+  const faq = {
+    '@type': 'FAQPage',
+    '@id': `${SITE}${homePath(lang)}#faq`,
+    inLanguage: lang,
+    mainEntity: t.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  };
+  return JSON.stringify({ '@context': 'https://schema.org', '@graph': [app, faq] }).replace(/</g, '\\u003c');
 }
-globalThis.requestAnimationFrame = () => 0;
 
-await import('../src/app.js');
-const { default: en } = await import('../src/i18n/en.js');
+async function render(page, lang) {
+  const path = page === 'privacy' ? '/privacy' : homePath(lang);
+  const dom = new JSDOM(template, { url: SITE + path });
+  const { window } = dom;
+  const { document } = window;
+  const t = translations[lang];
 
-// Put back what must be decided in the browser.
-document.documentElement.removeAttribute('data-theme');
-document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0b1118');
-document.querySelectorAll('.seg-btn').forEach((b) => { b.classList.remove('active'); b.removeAttribute('aria-pressed'); });
+  window.matchMedia = () => ({ matches: false, addEventListener() {} });
+  window.scrollTo = () => {};
+  Object.defineProperty(window.navigator, 'languages', { value: ['en'] });
+  for (const key of ['document', 'localStorage', 'history', 'navigator']) {
+    Object.defineProperty(globalThis, key, { value: window[key], configurable: true });
+  }
+  Object.defineProperty(globalThis, 'window', { value: window, configurable: true });
+  globalThis.requestAnimationFrame = () => 0;
+  await import(`../src/app.js?render=${page}-${lang}`); // the query forces a fresh run per page
 
-// The e-mail address must not sit in the source as plain text (see CONFIG in app.js).
-document.querySelectorAll('a[href^="mailto:"]').forEach((a) => {
-  a.setAttribute('href', '#');
-  if (a.textContent.includes('@')) a.textContent = '';
-});
+  // Each file carries only its own page. app.js fills the other one in the browser.
+  const other = document.querySelector(page === 'privacy' ? '#page-home' : '#page-privacy');
+  other.querySelectorAll('[data-i18n], #pp-updated, #quick-points, #why-grid, #feature-groups, #plans, #pricing-notes, #privacy-grid, #faq-list, #policy-body')
+    .forEach((el) => { el.innerHTML = ''; });
 
-// Every answer stays open in the static markup; app.js collapses them on load.
-document.querySelectorAll('.faq-answer').forEach((p) => p.removeAttribute('hidden'));
+  // Put back what must be decided in the browser.
+  document.documentElement.removeAttribute('data-theme');
+  document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0b1118');
+  document.querySelectorAll('.seg-btn').forEach((b) => { b.classList.remove('active'); b.removeAttribute('aria-pressed'); });
 
-const app = {
-  '@type': 'MobileApplication',
-  '@id': 'https://rewrap-pdf.vercel.app/#app',
-  name: 'Rewrap',
-  description: en.meta_desc,
-  url: 'https://rewrap-pdf.vercel.app/',
-  image: 'https://rewrap-pdf.vercel.app/hero.jpg',
-  installUrl: 'https://play.google.com/store/apps/details?id=com.rewrap.app',
-  operatingSystem: 'Android',
-  applicationCategory: 'ReferenceApplication',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP', description: 'Free to read. An optional one-time in-app purchase unlocks scans, read aloud and conversion.' },
-  featureList: en.groups.flatMap(([, items]) => items.map(([, title, text]) => `${title}: ${text}`)),
-};
-const faq = {
-  '@type': 'FAQPage',
-  '@id': 'https://rewrap-pdf.vercel.app/#faq',
-  mainEntity: en.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
-};
-let ld = document.querySelector('script[type="application/ld+json"]');
-if (!ld) {
-  ld = document.createElement('script');
-  ld.type = 'application/ld+json';
-  document.head.append(ld, '\n');
+  // The e-mail address must not sit in the source as plain text (see CONFIG in app.js).
+  document.querySelectorAll('a[href^="mailto:"]').forEach((a) => {
+    a.setAttribute('href', '#');
+    if (a.textContent.includes('@')) a.textContent = '';
+  });
+
+  // Every answer stays open in the static markup; app.js collapses them on load.
+  document.querySelectorAll('.faq-answer').forEach((p) => p.removeAttribute('hidden'));
+
+  document.querySelector('#app-demo-iframe').setAttribute('src', `/demo/index.html?v=14&lang=${lang}`);
+
+  // Head: one canonical address per page, and the language versions pointing at each other.
+  document.querySelectorAll('[data-prerender]').forEach((el) => {
+    if (el.nextSibling && el.nextSibling.nodeType === 3) el.nextSibling.remove(); // its line break
+    el.remove();
+  });
+  const add = (tag, attrs, text) => {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+    el.setAttribute('data-prerender', '');
+    if (text) el.textContent = text;
+    document.head.append(el, '\n');
+  };
+  const setOg = (name, value) => document.querySelector(`meta[property="og:${name}"]`).setAttribute('content', value);
+  if (document.head.lastChild.nodeType === 3) document.head.lastChild.data = '\n';
+  add('link', { rel: 'canonical', href: SITE + path });
+  add('meta', { property: 'og:url', content: SITE + path });
+  if (page === 'home') {
+    for (const { code } of LANGS) add('link', { rel: 'alternate', hreflang: code, href: SITE + homePath(code) });
+    add('link', { rel: 'alternate', hreflang: 'x-default', href: `${SITE}/` });
+    add('script', { type: 'application/ld+json' }, structuredData(t, lang));
+  }
+  if (page === 'privacy' || lang !== 'en') {
+    setOg('title', document.title);
+    setOg('description', page === 'privacy' ? t.pp_intro : t.meta_desc);
+  }
+
+  // Parsing moves the whitespace after </body> inside it; trim it so repeated runs are identical.
+  if (document.body.lastChild.nodeType === 3) document.body.lastChild.data = '\n';
+
+  const html = dom.serialize().trimEnd() + '\n';
+  if (html.includes('rewrapapp@')) throw new Error(`The support e-mail leaked into ${path}`);
+  console.log(path.padEnd(10), document.title);
+  return html;
 }
-ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': [app, faq] }).replace(/</g, '\\u003c');
 
-// Parsing moves the whitespace after </body> inside it; trim it so repeated runs are identical.
-if (document.body.lastChild.nodeType === 3) document.body.lastChild.data = '\n';
+const files = {};
+for (const { code } of LANGS) files[code === 'en' ? 'index.html' : `${code}/index.html`] = await render('home', code);
+files['privacy.html'] = await render('privacy', 'en');
 
-const html = dom.serialize().trimEnd() + '\n';
-if (html.includes('rewrapapp@')) throw new Error('The support e-mail leaked into index.html');
-writeFileSync(file, html);
-console.log(`index.html prerendered: ${document.body.textContent.replace(/\s+/g, ' ').length} characters of text`);
+const today = new Date().toISOString().slice(0, 10);
+const old = readFileSync(new URL('sitemap.xml', root), 'utf8');
+const alternates = [...LANGS.map((l) => [l.code, homePath(l.code)]), ['x-default', '/']]
+  .map(([code, p]) => `    <xhtml:link rel="alternate" hreflang="${code}" href="${SITE}${p}"/>`).join('\n');
+// A page keeps its date unless its file really changed.
+const entry = (file, path, links) => {
+  let before = '';
+  try { before = readFileSync(new URL(file, root), 'utf8'); } catch (e) {}
+  const known = old.match(new RegExp(`<loc>${SITE}${path}</loc>\\s*<lastmod>([^<]+)`));
+  const date = known && before === files[file] ? known[1] : today;
+  return `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${date}</lastmod>\n${links ? links + '\n' : ''}  </url>`;
+};
+const urls = LANGS.map((l) => entry(l.code === 'en' ? 'index.html' : `${l.code}/index.html`, homePath(l.code), alternates));
+urls.push(entry('privacy.html', '/privacy'));
+
+for (const [file, html] of Object.entries(files)) {
+  mkdirSync(new URL('.', new URL(file, root)), { recursive: true });
+  writeFileSync(new URL(file, root), html);
+}
+writeFileSync(new URL('sitemap.xml', root), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${urls.join('\n')}
+</urlset>
+`);
 process.exit(0);

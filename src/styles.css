@@ -177,18 +177,18 @@ h1, h2, h3, h4, p { margin-top: 0; }
   max-height: min(75vh, 460px); overflow-y: auto; overscroll-behavior: contain;
 }
 .lang-menu[hidden] { display: none !important; }
-.lang-menu button {
+.lang-menu a {
   border: 0; background: transparent; color: var(--ink); padding: 9px 12px; border-radius: 10px;
   cursor: pointer; font-weight: 600; text-align: left; font-size: .92rem;
   display: flex; align-items: center; justify-content: space-between; gap: 10px;
   width: 100%; transition: background .15s ease, color .15s ease;
 }
-.lang-menu button:hover { background: var(--panel2); color: var(--accent); }
-.lang-menu button.active { background: var(--panel2); color: var(--accent); font-weight: 700; }
+.lang-menu a:hover { background: var(--panel2); color: var(--accent); }
+.lang-menu a.active { background: var(--panel2); color: var(--accent); font-weight: 700; }
 .lang-menu .lang-left { display: inline-flex; align-items: center; gap: 10px; }
 .lang-menu .flag { font-size: 1.15rem; line-height: 1; width: 1.4em; text-align: center; flex-shrink: 0; }
 .lang-menu .check { color: var(--accent); opacity: 0; }
-.lang-menu button.active .check { opacity: 1; }
+.lang-menu a.active .check { opacity: 1; }
 
 .icon-btn { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
 .menu-btn { display: none; }

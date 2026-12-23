@@ -2,7 +2,7 @@
 // Visa privatumo politika (pp_sections) lieka anglų kalba: tai galiojanti versija.
 export default {
     meta_title: 'Rewrap: PDF skaityklė, pritaikanti tekstą jūsų telefonui',
-    meta_desc: 'Rewrap yra PDF skaitytuvas „Android“ ir „iPhone“, sukurtas mažiems ekranams. Tekstas didinamas ir perdėliojamas vietoje, niekada į šoną. 100 % jūsų telefone: be debesies, be paskyros, be generatyvinio DI. Skaitymas veikia neprisijungus.',
+    meta_desc: 'PDF skaityklė „Android“ ir „iPhone“, kuri padidina tekstą ir pritaiko jį ekranui. Skaitymas nemokamas, neprisijungus, be paskyros ir įkėlimų.',
 
     nav_features: 'Funkcijos', nav_gallery: 'Demonstracija', nav_pricing: 'Kaina', nav_privacy: 'Privatumas', nav_faq: 'Klausimai',
     nav_home: 'Pradžia', nav_policy: 'Politika', nav_contact: 'Kontaktai',
@@ -10,9 +10,9 @@ export default {
 
     hero_pill: 'PDF skaitytuvas „Android“ ir „iPhone“',
     hero_title_a: 'Skaitykite PDF taip, kaip ', hero_title_b: 'nusipelnė maži ekranai.',
-    hero_sub: 'Puslapis niekada netampa platesnis už jūsų ekraną — tekstas didinamas ir perdėliojamas vietoje, todėl niekas nebeslenka į šoną. Viskas veikia 100 % jūsų telefone.',
+    hero_sub: 'Puslapis niekada netampa platesnis už jūsų ekraną — tekstas didinamas ir perdėliojamas vietoje, todėl niekas nebeslenka į šoną. Skaitymas, teksto atpažinimas ir perdėliojimas vyksta jūsų telefone.',
     cta_play: 'Atsisiųsti iš „Google Play“', cta_ios: 'Prisijungti prie „iPhone“ beta (TestFlight)',
-    hero_note: 'Skaityti visada nemokama. Veikia visiškai neprisijungus. „iPhone“ Rewrap yra viešoje beta versijoje per „Apple“ programėlę „TestFlight“.',
+    hero_note: 'Skaityti visada nemokama. Veikia ir neprisijungus. „iPhone“ Rewrap yra viešoje beta versijoje per „Apple“ programėlę „TestFlight“.',
     qp_reflow: 'Perdėliojimas vietoje', qp_scan: 'Skenavimai skaitomi telefone', qp_offline: 'Veikia neprisijungus', qp_privacy: 'Be debesies, be paskyros',
 
     why_eyebrow: 'Apžvalga', why_title: 'Sukurta mažiems ekranams.', why_sub: 'Ne įprastas didinimas ir ne visiškas reflow — kažkas geresnio per vidurį.',
@@ -20,7 +20,7 @@ export default {
           ['columns', 'Reflow nesugadinant puslapio', 'Tekstas auga ir persidėlioja vietoje. Paveikslėliai, lentelės ir iliustracijos lieka savo vietose ir keičia dydį kartu su šriftu — niekas neslenka į šoną.'],
           ['scan', 'Skenavimai skaitomi telefone', 'Nuskenuoti PDF ir nufotografuoti puslapiai atpažįstami tiesiai įrenginyje. Pakreiptos nuotraukos ištiesinamos, blyškūs skenavimai pagerinami, klaidos taisomos pagal įrodymus iš pačios knygos.'],
           ['type', 'Spausdintos raidės išsaugotos', 'Seni šriftai, akcentai ir ypatingos raidės lieka tokie, kokie atspausdinti — iškirpti iš puslapio ir iš naujo ryškiai nupiešti, o ne pakeisti telefono šriftu.'],
-          ['lock', 'Tikrai privatu', 'Be debesies, be paskyros, be mūsų serverio. Jūsų knygos, užrašai ir skaitymo vietos lieka telefone, o viskas veikia lėktuvo režimu.'],
+          ['lock', 'Tikrai privatu', 'Be debesies, be paskyros, be mūsų serverio. Jūsų knygos, užrašai ir skaitymo vietos lieka telefone, o skaitymas veikia lėktuvo režimu.'],
         ],
 
     cmp_eyebrow: 'Skirtumas', cmp_title: 'Tas pats puslapis. Įskaitomas.',
@@ -108,7 +108,7 @@ export default {
     cards: [
           ['database', 'Vietinė saugykla', 'Knygos, užrašai, paryškinimai ir skaitymo vietos laikomi tik jūsų įrenginyje.'],
           ['wifiOff', 'Veikia neprisijungus', 'Skaitymui — įskaitant skenavimus — interneto nereikia.'],
-          ['eyeOff', 'Jokio sekimo', 'Be mūsų pačių analitikos ir reklamų, ir be generatyvinio DI.'],
+          ['eyeOff', 'Be analitikos, be reklamų', 'Rewrap neprideda savo analitikos ar reklamų ir nenaudoja generatyvinio DI.'],
           ['lock', 'Be serverio, be paskyros', 'Mes nevaldome serverio, ir nėra kur registruotis.'],
           ['shield', 'Sąžiningai apie išimtis', '„Android“ įrenginiuose „Google“ teksto atpažinimo biblioteka siunčia „Google“ anoniminę diagnostiką apie save — niekada ne jūsų puslapius ar tekstą. Politika tai išvardija visiškai.'],
           ['fileText', 'Failai, kuriuos pasirenkate jūs', 'Rewrap atidaro tik tuos failus, kuriuos pasirenkate per sistemos dokumentų parinkiklį.'],
@@ -117,6 +117,7 @@ export default {
     faq_eyebrow: 'Klausimai', faq_title: 'Klausimai ir trumpas vadovas.', faq_sub: 'Palieskite klausimą, kad pamatytumėte atsakymą.',
     faqs: [
           ['Ar Rewrap nemokamas?', 'Skaitymas nemokamas visam laikui: skaitmeniniai PDF, EPUB ir TXT, perdėlioti ir padidinti, su visomis temomis, paieška, žymėmis, jūsų paryškinimais, užrašais ir pataisymais. Vienkartinis atrakinimas prideda sunkų darbą — skenavimų atpažinimą, kameros skenerį, skaitymą balsu, konvertavimą į kitus formatus ir švarų skaitymą. „Android“ naujos įdiegtys gauna 14 dienų bandomąjį laikotarpį su viskuo atvira; „iPhone“ tą patį 14 dienų bandymą pradedate patys, skiltyje Nustatymai → Rewrap Premium.'],
+          ['Kam Rewrap netinka?', 'Rewrap skirtas skaityti: knygoms, straipsniams, mokymosi medžiagai, vadovams. Tai ne PDF redaktorius: jis nekeičia originalaus failo, nepildo formų ir nepasirašo dokumentų. Sutartims, oficialioms formoms ir visiems dokumentams, kuriuose svarbus tikslus tekstas ar išdėstymas, remkitės originaliu failu ir atskiru PDF redaktoriumi — Reflow perdėlioja puslapį, o iš skenavimo atpažintame tekste gali būti klaidų.'],
           ['Kur galiu atsisiųsti?', '„Android“ — iš „Google Play“. „iPhone“ Rewrap yra viešoje beta versijoje per „Apple“ programėlę „TestFlight“ — naudokite šio puslapio mygtuką „Prisijungti prie iPhone beta“.'],
           ['Ar veikia neprisijungus?', 'Taip. Skaitymas — įskaitant nuskenuotų knygų atpažinimą — vyksta telefone, todėl veikia lėktuvo režimu.'],
           ['Kokius duomenis renkate?', 'Nieko iš jūsų turinio: mes nevaldome serverio ir neturime paskyrų sistemos. Tikslios detalės, įskaitant vienintelę diagnostikos išimtį „Android“, yra privatumo politikoje.'],

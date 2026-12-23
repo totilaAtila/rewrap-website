@@ -2,7 +2,7 @@
 // Pilnā privātuma politika (pp_sections) paliek angļu valodā: tā ir noteicošā versija.
 export default {
     meta_title: 'Rewrap: PDF lasītājs, kas pielāgo tekstu tavam tālrunim',
-    meta_desc: 'Rewrap ir PDF lasītājs Android un iPhone ierīcēm, radīts maziem ekrāniem. Teksts tiek palielināts un pārkārtots uz vietas, nekad uz sāniem. 100% tavā tālrunī: bez mākoņa, bez konta, bez ģeneratīvā MI. Lasīšana darbojas bezsaistē.',
+    meta_desc: 'PDF lasītājs Android un iPhone, kas palielina tekstu un pielāgo to ekrānam. Lasīšana bez maksas, bezsaistē, bez konta un augšupielādes.',
 
     nav_features: 'Funkcijas', nav_gallery: 'Demo', nav_pricing: 'Cena', nav_privacy: 'Privātums', nav_faq: 'Jautājumi',
     nav_home: 'Sākums', nav_policy: 'Politika', nav_contact: 'Kontakti',
@@ -10,9 +10,9 @@ export default {
 
     hero_pill: 'PDF lasītājs Android un iPhone ierīcēm',
     hero_title_a: 'Lasi PDF tā, kā to ', hero_title_b: 'pelnījuši mazie ekrāni.',
-    hero_sub: 'Lappuse nekad nekļūst platāka par tavu displeju — teksts tiek palielināts un pārkārtots uz vietas, tāpēc nekas vairs neritinās uz sāniem. Viss darbojas 100% tavā tālrunī.',
+    hero_sub: 'Lappuse nekad nekļūst platāka par tavu displeju — teksts tiek palielināts un pārkārtots uz vietas, tāpēc nekas vairs neritinās uz sāniem. Lasīšana, teksta atpazīšana un pārkārtošana notiek tavā tālrunī.',
     cta_play: 'Lejupielādēt Google Play', cta_ios: 'Pievienoties iPhone beta (TestFlight)',
-    hero_note: 'Lasīšana vienmēr ir bezmaksas. Darbojas pilnībā bezsaistē. iPhone ierīcēs Rewrap ir publiskā beta versijā, izmantojot Apple lietotni TestFlight.',
+    hero_note: 'Lasīšana vienmēr ir bezmaksas. Darbojas arī bezsaistē. iPhone ierīcēs Rewrap ir publiskā beta versijā, izmantojot Apple lietotni TestFlight.',
     qp_reflow: 'Pārkārtošana uz vietas', qp_scan: 'Skenējumi lasīti tālrunī', qp_offline: 'Darbojas bezsaistē', qp_privacy: 'Bez mākoņa, bez konta',
 
     why_eyebrow: 'Pārskats', why_title: 'Radīts maziem ekrāniem.', why_sub: 'Ne klasiskais tālummaiņas režīms, ne pilns reflow — kaut kas labāks pa vidu.',
@@ -20,7 +20,7 @@ export default {
           ['columns', 'Reflow, nesabojājot lappusi', 'Teksts aug un pārkārtojas uz vietas. Attēli, tabulas un zīmējumi paliek savās vietās un mērogojas kopā ar fontu — nekas neritinās uz sāniem.'],
           ['scan', 'Skenējumi lasīti tālrunī', 'Skenētie PDF un nofotografētās lappuses tiek atpazītas tieši ierīcē. Šķībi uzņemti foto tiek iztaisnoti, blāvi skenējumi uzlaboti, kļūdas labotas pēc pierādījumiem pašā grāmatā.'],
           ['type', 'Drukātie burti saglabāti', 'Vecie fonti, akcenti un īpašie burti paliek tieši tādi, kādi iespiesti — izgriezti no lappuses un asi pārzīmēti, nevis aizstāti ar tālruņa fontu.'],
-          ['lock', 'Patiesi privāts', 'Bez mākoņa, bez konta, bez mūsu servera. Tavas grāmatas, piezīmes un lasīšanas pozīcijas paliek tavā tālrunī, un viss darbojas lidojuma režīmā.'],
+          ['lock', 'Patiesi privāts', 'Bez mākoņa, bez konta, bez mūsu servera. Tavas grāmatas, piezīmes un lasīšanas pozīcijas paliek tavā tālrunī, un lasīšana darbojas lidojuma režīmā.'],
         ],
 
     cmp_eyebrow: 'Atšķirība', cmp_title: 'Tā pati lappuse. Lasāma.',
@@ -108,7 +108,7 @@ export default {
     cards: [
           ['database', 'Lokāla glabāšana', 'Grāmatas, piezīmes, izcēlumi un lasīšanas pozīcijas tiek glabātas tikai tavā ierīcē.'],
           ['wifiOff', 'Darbojas bezsaistē', 'Lasīšanai — ieskaitot skenējumus — interneta savienojums nav vajadzīgs.'],
-          ['eyeOff', 'Bez izsekošanas', 'Bez mūsu pašu analītikas un reklāmām, un bez ģeneratīvā MI.'],
+          ['eyeOff', 'Bez analītikas, bez reklāmām', 'Rewrap nepievieno savu analītiku vai reklāmas un neizmanto ģeneratīvo MI.'],
           ['lock', 'Bez servera, bez konta', 'Mēs neuzturam serveri, un nav, kur reģistrēties.'],
           ['shield', 'Godīgi par izņēmumiem', 'Android ierīcēs Google teksta atpazīšanas bibliotēka nosūta Google anonīmu diagnostiku par sevi — nekad tavas lappuses vai tekstu. Politika to uzskaita pilnībā.'],
           ['fileText', 'Faili, ko izvēlies tu', 'Rewrap atver tikai tos failus, kurus izvēlies, izmantojot sistēmas dokumentu atlasītāju.'],
@@ -117,6 +117,7 @@ export default {
     faq_eyebrow: 'Jautājumi', faq_title: 'Jautājumi un īsā rokasgrāmata.', faq_sub: 'Pieskaries jautājumam, lai redzētu atbildi.',
     faqs: [
           ['Vai Rewrap ir bezmaksas?', 'Lasīšana ir bezmaksas uz visiem laikiem: digitālie PDF, EPUB un TXT, pārkārtoti un palielināti, ar visām tēmām, meklēšanu, grāmatzīmēm, taviem izcēlumiem, savām piezīmēm un labojumiem. Vienreizēja atbloķēšana pievieno smago darbu — skenējumu atpazīšanu, kameras skeneri, lasīšanu skaļi, konvertēšanu uz citiem formātiem un tīro lasīšanu. Android ierīcēs jaunas instalācijas saņem 14 dienu izmēģinājumu ar visu atvērtu; iPhone ierīcēs to pašu 14 dienu izmēģinājumu sāc pats, sadaļā Iestatījumi → Rewrap Premium.'],
+          ['Kam Rewrap nav paredzēts?', 'Rewrap ir radīts lasīšanai: grāmatām, rakstiem, mācību materiāliem, rokasgrāmatām. Tas nav PDF redaktors: tas nemaina oriģinālo failu, neaizpilda veidlapas un neparaksta dokumentus. Līgumiem, oficiālām veidlapām un visiem dokumentiem, kuros svarīgs precīzs teksts vai izkārtojums, paļaujies uz oriģinālo failu un atsevišķu PDF redaktoru — Reflow pārkārto lappusi, un no skenējuma atpazītajā tekstā var būt kļūdas.'],
           ['Kur to var lejupielādēt?', 'Android ierīcēs — Google Play. iPhone ierīcēs Rewrap ir publiskā beta versijā, izmantojot Apple lietotni TestFlight — izmanto šīs lapas pogu „Pievienoties iPhone beta”.'],
           ['Vai tas darbojas bezsaistē?', 'Jā. Lasīšana — ieskaitot skenēto grāmatu atpazīšanu — notiek tālrunī, tāpēc darbojas lidojuma režīmā.'],
           ['Kādus datus jūs vācat?', 'Nevienu no tava satura: mēs neuzturam serveri un mums nav kontu sistēmas. Precīzas detaļas, ieskaitot vienīgo diagnostikas izņēmumu Android ierīcēs, ir privātuma politikā.'],

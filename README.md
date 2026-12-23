@@ -9,15 +9,18 @@ framework, no tracking. One manual step: after changing any copy, prerender (see
 ## Layout
 
 ```
-index.html          static markup (home + privacy are two <main> blocks of one page)
+index.html          static markup and template for the generated pages (home + privacy are
+                    two <main> blocks of one page)
 src/styles.css      all styles; three themes via [data-theme]: dark (Night), sepia, light
 src/app.js          i18n, theme, language, routing, gallery, FAQ, pricing, scroll indicator
 src/i18n/index.js   language list, detection, translations map
 src/i18n/<code>.js  copy for one language — en.js is the source of truth for structure
-tools/prerender.mjs writes the English copy and JSON-LD into index.html
+tools/prerender.mjs writes the finished pages (see Prerendering)
 assets/             brand icon + screenshots
 hero.jpg/.webp      Original-vs-Reflow banner (also the og:image — keep the URL stable)
-vercel.json         rewrites /privacy, /privacy/ and /privacy-policy to index.html
+ro/, de/, hu/ ...   generated: the home page in each language (do not edit by hand)
+privacy.html        generated: the policy (do not edit by hand)
+vercel.json         serves privacy.html at /privacy, /privacy/ and /privacy-policy
 ```
 
 CONFIG at the top of `src/app.js` holds the Play and TestFlight URLs, the support e-mail and
@@ -26,7 +29,7 @@ the policy date.
 ## Local development
 
 ES modules do not load over `file://`. Serve the root over HTTP and make `/privacy` fall back
-to `index.html`, as Vercel does:
+to `privacy.html`, as Vercel does:
 
 ```
 npx serve .   # or: python3 -m http.server 8000  (then open /?lang=ro; /privacy needs the rewrite)
@@ -34,22 +37,24 @@ npx serve .   # or: python3 -m http.server 8000  (then open /?lang=ro; /privacy 
 
 ## Prerendering — run after every copy change
 
-Most AI crawlers (ChatGPT, Claude, Perplexity) do not run JavaScript, so `index.html` carries the
-full English text and the JSON-LD. `src/app.js` re-renders the same markup in the visitor's
-language on load. After editing `en.js`, `app.js` or the markup:
+Most AI crawlers (ChatGPT, Claude, Perplexity) do not run JavaScript, so every page is generated
+with its full text, canonical address, `hreflang` links and JSON-LD: `/` (English), `/ro/`, `/de/` ...
+and `/privacy`. `src/app.js` re-renders the same markup on load. After editing any language
+file, `app.js` or the markup in `index.html`:
 
 ```
 npm install --no-save jsdom   # first time only; Node 22+
 node tools/prerender.mjs
 ```
 
-Commit the resulting `index.html`. The support e-mail is deliberately left out of it.
+Commit all the generated files, `sitemap.xml` included. The support e-mail is deliberately left
+out of them.
 
 ## Behaviour
 
 - **Theme** — Night / Sepia / Light, persisted in `localStorage['rewrap-theme']`; first visit
   follows `prefers-color-scheme`. An inline script in `<head>` applies it before first paint.
-- **Language** — `?lang=xx` → `localStorage['rewrap-lang']` → `navigator.languages` → English.
+- **Language** — the address (`/ro/`, `/de/` ...) → `?lang=xx` → `localStorage['rewrap-lang']` → `navigator.languages` → English.
   Nine languages: `en, de, fr, lv, lt, hu, pl, ro, ru` (the app itself has 17).
 - **Routes** — `/` and `/privacy` (also `/privacy/`, `/privacy-policy`). The privacy URL is the
   one published in the stores: it must keep resolving directly to the policy.

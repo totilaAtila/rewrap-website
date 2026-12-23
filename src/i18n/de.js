@@ -2,7 +2,7 @@
 // Die vollständige Datenschutzerklärung (pp_sections) bleibt auf Englisch: sie ist die maßgebliche Fassung.
 export default {
     meta_title: 'Rewrap: PDF-Reader, der Text an dein Handy anpasst',
-    meta_desc: 'Rewrap ist ein PDF-Reader für Android und iPhone, gemacht für kleine Bildschirme. Der Text wird vergrößert und an Ort und Stelle neu umbrochen, nie seitwärts. 100 % auf deinem Telefon: keine Cloud, kein Konto, keine generative KI. Lesen funktioniert offline.',
+    meta_desc: 'PDF-Reader für Android und iPhone, der Text vergrößert und an deinen Bildschirm anpasst. Kostenlos lesen, offline, ohne Konto, ohne Hochladen.',
 
     nav_features: 'Funktionen', nav_gallery: 'Demo', nav_pricing: 'Preis', nav_privacy: 'Datenschutz', nav_faq: 'Fragen',
     nav_home: 'Start', nav_policy: 'Erklärung', nav_contact: 'Kontakt',
@@ -10,9 +10,9 @@ export default {
 
     hero_pill: 'PDF-Reader für Android und iPhone',
     hero_title_a: 'PDFs lesen, wie ', hero_title_b: 'kleine Bildschirme es verdienen.',
-    hero_sub: 'Die Seite wird nie breiter als dein Display — der Text wird vergrößert und an Ort und Stelle neu umbrochen, damit nichts mehr seitwärts scrollt. Alles läuft zu 100 % auf deinem Telefon.',
+    hero_sub: 'Die Seite wird nie breiter als dein Display — der Text wird vergrößert und an Ort und Stelle neu umbrochen, damit nichts mehr seitwärts scrollt. Lesen, Texterkennung und Umbruch laufen direkt auf deinem Telefon.',
     cta_play: 'Jetzt bei Google Play', cta_ios: 'iPhone-Beta beitreten (TestFlight)',
-    hero_note: 'Lesen ist immer kostenlos. Funktioniert komplett offline. Auf dem iPhone ist Rewrap in der öffentlichen Beta über Apples TestFlight-App.',
+    hero_note: 'Lesen ist immer kostenlos. Funktioniert auch offline. Auf dem iPhone ist Rewrap in der öffentlichen Beta über Apples TestFlight-App.',
     qp_reflow: 'Umbruch an Ort und Stelle', qp_scan: 'Scans direkt auf dem Telefon gelesen', qp_offline: 'Funktioniert offline', qp_privacy: 'Keine Cloud, kein Konto',
 
     why_eyebrow: 'Überblick', why_title: 'Gemacht für kleine Bildschirme.', why_sub: 'Weder klassischer Zoom noch vollständiger Reflow — etwas Besseres dazwischen.',
@@ -20,7 +20,7 @@ export default {
           ['columns', 'Reflow, ohne die Seite zu zerstören', 'Der Text wächst und bricht an Ort und Stelle um. Bilder, Tabellen und Abbildungen bleiben, wo sie hingehören, und wachsen mit der Schrift — nichts scrollt seitwärts.'],
           ['scan', 'Scans, auf dem Telefon gelesen', 'Gescannte PDFs und fotografierte Seiten werden direkt auf dem Gerät erkannt. Schräge Fotos werden begradigt, blasse Scans verbessert, Fehler anhand von Belegen aus dem Buch selbst repariert.'],
           ['type', 'Die gedruckten Buchstaben, bewahrt', 'Alte Schriften, Akzente und Sonderzeichen bleiben genau wie gedruckt — aus der Seite geschnitten und scharf neu gezeichnet, nicht durch eine Handyschrift ersetzt.'],
-          ['lock', 'Wirklich privat', 'Keine Cloud, kein Konto, kein Server von uns. Deine Bücher, Notizen und Leseposition bleiben auf deinem Telefon, und alles funktioniert im Flugmodus.'],
+          ['lock', 'Wirklich privat', 'Keine Cloud, kein Konto, kein Server von uns. Deine Bücher, Notizen und Leseposition bleiben auf deinem Telefon, und das Lesen funktioniert im Flugmodus.'],
         ],
 
     cmp_eyebrow: 'Der Unterschied', cmp_title: 'Dieselbe Seite. Lesbar.',
@@ -108,7 +108,7 @@ export default {
     cards: [
           ['database', 'Lokale Speicherung', 'Bücher, Notizen, Markierungen und Leseposition bleiben ausschließlich auf deinem Gerät.'],
           ['wifiOff', 'Funktioniert offline', 'Lesen — Scans eingeschlossen — braucht keine Internetverbindung.'],
-          ['eyeOff', 'Kein Tracking', 'Keine eigene Analyse und keine Werbung, und keine generative KI.'],
+          ['eyeOff', 'Keine Analyse, keine Werbung', 'Rewrap fügt keine eigene Analyse und keine Werbung hinzu und nutzt keine generative KI.'],
           ['lock', 'Kein Server, kein Konto', 'Wir betreiben keinen Server, und es gibt nichts, wofür du dich anmelden müsstest.'],
           ['shield', 'Ehrlich bei Ausnahmen', 'Auf Android sendet Googles Texterkennungsbibliothek anonyme Diagnosedaten über sich selbst an Google — nie deine Seiten oder deinen Text. Die Erklärung listet es vollständig auf.'],
           ['fileText', 'Dateien, die du wählst', 'Rewrap öffnet nur die Dateien, die du über die Dokumentenauswahl des Systems auswählst.'],
@@ -117,6 +117,7 @@ export default {
     faq_eyebrow: 'Fragen', faq_title: 'Fragen & Kurzanleitung.', faq_sub: 'Tippe auf eine Frage, um die Antwort zu sehen.',
     faqs: [
           ['Ist Rewrap kostenlos?', 'Lesen ist für immer kostenlos: digitale PDFs, EPUB und TXT, umbrochen und vergrößert, mit allen Designs, Suche, Lesezeichen, deinen Markierungen, eigenen Notizen und Korrekturen. Eine einmalige Freischaltung ergänzt die schwere Arbeit — Scans erkennen, Kamera-Scanner, Vorlesen, Konvertieren in andere Formate und bereinigtes Lesen. Auf Android erhalten Neuinstallationen eine 14-tägige Testphase mit allem offen; auf dem iPhone startest du dieselbe 14-tägige Testphase selbst, unter Einstellungen → Rewrap Premium.'],
+          ['Wofür ist Rewrap nicht gedacht?', 'Rewrap ist zum Lesen gemacht: Bücher, Artikel, Kursmaterial, Handbücher. Es ist kein PDF-Editor: Es ändert die Originaldatei nicht, füllt keine Formulare aus und unterschreibt keine Dokumente. Bei Verträgen, amtlichen Formularen und allen Dokumenten, bei denen es auf den genauen Wortlaut oder das Layout ankommt, halte dich an die Originaldatei und einen richtigen PDF-Editor — Reflow bricht die Seite neu um, und aus Scans erkannter Text kann Fehler enthalten.'],
           ['Wo kann ich es herunterladen?', 'Auf Android bei Google Play. Auf dem iPhone ist Rewrap in der öffentlichen Beta über Apples TestFlight-App — nutze den Button „iPhone-Beta beitreten“ auf dieser Seite.'],
           ['Funktioniert es offline?', 'Ja. Das Lesen — einschließlich der Erkennung gescannter Bücher — läuft auf dem Telefon und funktioniert daher im Flugmodus.'],
           ['Welche Daten erhebt ihr?', 'Keine deiner Inhalte: Wir betreiben keinen Server und haben kein Kontosystem. Die genauen Details, einschließlich der einen Diagnose-Ausnahme auf Android, stehen in der Datenschutzerklärung.'],

@@ -1,5 +1,5 @@
 // Rewrap — vanilla site logic (no framework). Copy lives in src/i18n/, one module per language.
-import { translations, LANGS, detectLang, storeLang } from './i18n/index.js';
+import { translations, LANGS, detectLang, homePath, langFromPath, storeLang } from './i18n/index.js';
 
 const CONFIG = {
   // The referrer tag makes visits from this site show up as "website" in Play Console
@@ -67,10 +67,10 @@ function icon(name, size = 22) {
 }
 
 /* ---------- State ---------- */
-// /privacy and /privacy/ are rewritten to index.html by vercel.json, so the policy has a
+// /privacy and /privacy/ are served from privacy.html by vercel.json, so the policy has a
 // real, linkable URL (the App Store and Google Play both require one that resolves directly).
 function routeFromPath() {
-  return /^\/privacy(-policy)?\/?$/.test(window.location.pathname) ? 'privacy' : 'home';
+  return /^\/privacy(-policy|\.html)?\/?$/.test(window.location.pathname) ? 'privacy' : 'home';
 }
 
 function initialTheme() {
@@ -124,15 +124,20 @@ function headerOffset() {
 }
 
 /* ---------- Renderers ---------- */
+// Title and description follow both the language and the page (home or policy).
+function applyMeta() {
+  const policy = state.page === 'privacy';
+  document.title = policy ? `${t.pp_title} — Rewrap` : t.meta_title;
+  const desc = $('meta[name="description"]');
+  if (desc) desc.setAttribute('content', policy ? t.pp_intro : t.meta_desc);
+}
+
 function applyStaticText() {
   $$('[data-i18n]').forEach((el) => {
     const v = t[el.dataset.i18n];
     if (typeof v === 'string') el.textContent = v;
   });
   $$('[data-icon]').forEach((el) => { el.innerHTML = icon(el.dataset.icon, el.classList.contains('shield') ? 34 : 22); });
-  document.title = t.meta_title;
-  const desc = $('meta[name="description"]');
-  if (desc) desc.setAttribute('content', t.meta_desc);
   $('#cmp-img').alt = t.cmp_alt;
 }
 
@@ -193,10 +198,10 @@ function renderHeader() {
   $('#lang-btn').innerHTML = `<span class="flag" aria-hidden="true">${currentLang.flag}</span> <span class="lang-code">${state.lang.toUpperCase()}</span> ${icon('chevronDown', 14)}`;
   $('#lang-btn').setAttribute('aria-label', currentLang.label);
   $('#lang-menu').innerHTML = LANGS.map((l) =>
-    `<button data-lang="${l.code}" class="${l.code === state.lang ? 'active' : ''}" lang="${l.code}">
+    `<a href="${homePath(l.code)}" data-lang="${l.code}" class="${l.code === state.lang ? 'active' : ''}" lang="${l.code}" hreflang="${l.code}">
       <span class="lang-left"><span class="flag" aria-hidden="true">${l.flag}</span><span class="lang-name">${l.label}</span></span>
       <span class="check" aria-hidden="true">${icon('check', 16)}</span>
-    </button>`).join('');
+    </a>`).join('');
   $$('.seg-btn').forEach((b) => {
     const name = b.dataset.themeSet;
     b.classList.toggle('active', name === state.theme);
@@ -277,6 +282,7 @@ function renderAll() {
   document.documentElement.setAttribute('data-theme', state.theme);
   document.documentElement.lang = state.lang;
   applyStaticText();
+  applyMeta();
   renderHeader();
   renderNav();
   renderQuickPoints();
@@ -304,21 +310,52 @@ function scrollToId(id) {
   const y = el.getBoundingClientRect().top + window.pageYOffset - (headerOffset() - 8);
   window.scrollTo({ top: y, behavior: 'smooth' });
 }
+// The chosen language lives in the address (/ro/) or in localStorage, so a leftover ?lang= would
+// only contradict it on reload. Everything else in the query string is kept.
+function searchWithoutLang() {
+  const params = new URLSearchParams(window.location.search);
+  params.delete('lang');
+  const rest = params.toString();
+  return rest ? '?' + rest : '';
+}
+function chooseLang(code) {
+  state.lang = code;
+  storeLang(code);
+  closeMenus();
+  renderAll();
+  // The policy has one published address for every language; only the home page moves.
+  const path = state.page === 'privacy' ? window.location.pathname : homePath(code);
+  const url = path + searchWithoutLang() + window.location.hash;
+  try {
+    if (path !== window.location.pathname) history.pushState({ lang: code }, '', url);
+    else history.replaceState({ lang: code }, '', url);
+  } catch (e) {}
+  onScroll();
+}
 function showPage(page, push) {
   state.page = page;
   $('#page-home').hidden = page !== 'home';
   $('#page-privacy').hidden = page === 'home';
-  const path = page === 'privacy' ? '/privacy' : '/';
+  const path = page === 'privacy' ? '/privacy' : homePath(state.lang);
   if (push && window.location.pathname !== path) {
-    try { history.pushState({ page }, '', path + window.location.search); } catch (e) {}
+    try { history.pushState({ lang: state.lang }, '', path + searchWithoutLang()); } catch (e) {}
   }
+  applyMeta();
   if (push) window.scrollTo({ top: 0, behavior: 'smooth' });
   renderNav();
   onScroll();
 }
 function goHome() { showPage('home', true); }
 function goPrivacy() { showPage('privacy', true); }
-window.addEventListener('popstate', () => showPage(routeFromPath(), false));
+window.addEventListener('popstate', (e) => {
+  const code = langFromPath(window.location.pathname) || (e.state && e.state.lang);
+  if (code && code !== state.lang) {
+    state.lang = code;
+    storeLang(code);
+    renderAll();
+  }
+  showPage(routeFromPath(), false);
+});
 function navTarget(target) {
   closeMenus();
   if (target === 'home') return goHome();
@@ -343,7 +380,11 @@ document.addEventListener('click', (e) => {
   else if (el.dataset.target) navTarget(el.dataset.target);
   else if (el.dataset.scroll) navTarget('#' + el.dataset.scroll);
   else if (el.dataset.themeSet) { state.theme = el.dataset.themeSet; try { localStorage.setItem('rewrap-theme', state.theme); } catch (x) {} renderAll(); }
-  else if (el.dataset.lang) { state.lang = el.dataset.lang; storeLang(state.lang); closeMenus(); renderAll(); }
+  else if (el.dataset.lang) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return; // let the browser open a new tab
+    e.preventDefault();
+    chooseLang(el.dataset.lang);
+  }
   else if (el.dataset.group !== undefined) {
     const i = +el.dataset.group;
     state.groupsOpen[i] = !state.groupsOpen[i];
@@ -394,6 +435,9 @@ if (demoFrame) {
     } catch (e) {}
   });
 }
+
+// Remember the starting language so that Back can return to it.
+try { history.replaceState({ lang: state.lang }, ''); } catch (e) {}
 
 renderAll();
 $('#page-home').hidden = state.page !== 'home';

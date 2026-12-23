@@ -2,7 +2,7 @@
 // La politique de confidentialité complète (pp_sections) reste en anglais : c’est la version de référence.
 export default {
     meta_title: 'Rewrap : lecteur PDF qui adapte le texte à votre téléphone',
-    meta_desc: 'Rewrap est un lecteur de PDF pour Android et iPhone, conçu pour les petits écrans. Le texte est agrandi et remis en page sur place, jamais sur le côté. 100 % sur votre téléphone : pas de cloud, pas de compte, pas d’IA générative. La lecture fonctionne hors ligne.',
+    meta_desc: 'Lecteur PDF pour Android et iPhone qui agrandit le texte et l’adapte à votre écran. Lecture gratuite, hors ligne, sans compte, sans envoi de vos livres.',
 
     nav_features: 'Fonctions', nav_gallery: 'Démo', nav_pricing: 'Tarif', nav_privacy: 'Confidentialité', nav_faq: 'Questions',
     nav_home: 'Accueil', nav_policy: 'Politique', nav_contact: 'Contact',
@@ -10,9 +10,9 @@ export default {
 
     hero_pill: 'Lecteur de PDF pour Android et iPhone',
     hero_title_a: 'Lisez vos PDF comme ', hero_title_b: 'les petits écrans le méritent.',
-    hero_sub: 'La page ne devient jamais plus large que votre écran — le texte est agrandi et remis en page sur place, donc plus rien ne défile sur le côté. Tout tourne à 100 % sur votre téléphone.',
+    hero_sub: 'La page ne devient jamais plus large que votre écran — le texte est agrandi et remis en page sur place, donc plus rien ne défile sur le côté. La lecture, la reconnaissance du texte et la remise en page se font sur votre téléphone.',
     cta_play: 'Disponible sur Google Play', cta_ios: 'Rejoindre la bêta iPhone (TestFlight)',
-    hero_note: 'Lecture gratuite, toujours. Fonctionne entièrement hors ligne. Sur iPhone, Rewrap est en bêta publique via l’application TestFlight d’Apple.',
+    hero_note: 'Lecture gratuite, toujours. Fonctionne aussi hors ligne. Sur iPhone, Rewrap est en bêta publique via l’application TestFlight d’Apple.',
     qp_reflow: 'Remise en page sur place', qp_scan: 'Scans lus sur le téléphone', qp_offline: 'Fonctionne hors ligne', qp_privacy: 'Pas de cloud, pas de compte',
 
     why_eyebrow: 'Aperçu', why_title: 'Conçu pour les petits écrans.', why_sub: 'Ni zoom classique, ni reflow complet — quelque chose de mieux entre les deux.',
@@ -20,7 +20,7 @@ export default {
           ['columns', 'Reflow sans casser la page', 'Le texte grandit et se remet en page sur place. Les images, tableaux et figures restent à leur place et grossissent avec la police — rien ne défile sur le côté.'],
           ['scan', 'Scans lus sur le téléphone', 'Les PDF scannés et les pages photographiées sont reconnus directement sur l’appareil. Les photos prises de biais sont redressées, les scans pâles renforcés, les erreurs corrigées à partir d’indices tirés du livre lui-même.'],
           ['type', 'Les lettres imprimées, conservées', 'Les polices anciennes, les accents et les lettres spéciales restent exactement comme imprimés — découpés dans la page et redessinés nets, au lieu d’être remplacés par une police de téléphone.'],
-          ['lock', 'Vraiment privé', 'Pas de cloud, pas de compte, aucun serveur chez nous. Vos livres, notes et positions de lecture restent sur votre téléphone, et tout fonctionne en mode avion.'],
+          ['lock', 'Vraiment privé', 'Pas de cloud, pas de compte, aucun serveur chez nous. Vos livres, notes et positions de lecture restent sur votre téléphone, et la lecture fonctionne en mode avion.'],
         ],
 
     cmp_eyebrow: 'La différence', cmp_title: 'La même page. Lisible.',
@@ -108,7 +108,7 @@ export default {
     cards: [
           ['database', 'Stockage local', 'Livres, notes, surlignages et positions de lecture restent sur votre appareil uniquement.'],
           ['wifiOff', 'Fonctionne hors ligne', 'La lecture — scans compris — n’a pas besoin d’Internet.'],
-          ['eyeOff', 'Aucun suivi', 'Pas d’analytique ni de publicité de notre part, et pas d’IA générative.'],
+          ['eyeOff', 'Ni analytique, ni publicité', 'Rewrap n’ajoute ni analytique ni publicité de son côté, et n’utilise pas d’IA générative.'],
           ['lock', 'Pas de serveur, pas de compte', 'Nous n’avons aucun serveur et il n’y a rien à créer pour s’inscrire.'],
           ['shield', 'Honnête sur les exceptions', 'Sur Android, la bibliothèque de reconnaissance de texte de Google envoie à Google des diagnostics anonymes sur elle-même — jamais vos pages ni votre texte. La politique les détaille.'],
           ['fileText', 'Les fichiers que vous choisissez', 'Rewrap n’ouvre que les fichiers que vous choisissez via le sélecteur de documents du système.'],
@@ -117,6 +117,7 @@ export default {
     faq_eyebrow: 'Questions', faq_title: 'Questions et guide rapide.', faq_sub: 'Touchez une question pour voir la réponse.',
     faqs: [
           ['Rewrap est-il gratuit ?', 'La lecture est gratuite pour toujours : PDF numériques, EPUB et TXT, remis en page et agrandis, avec tous les thèmes, la recherche, les signets, vos surlignages, vos propres notes et vos corrections. Un déverrouillage unique ajoute le gros travail — reconnaissance des scans, scanner par caméra, lecture à voix haute, conversion vers d’autres formats et lecture épurée. Sur Android, les nouvelles installations ont un essai de 14 jours avec tout ouvert ; sur iPhone, vous lancez vous-même le même essai de 14 jours, depuis Paramètres → Rewrap Premium.'],
+          ['À quoi Rewrap n’est-il pas destiné ?', 'Rewrap est fait pour lire : livres, articles, cours, manuels. Ce n’est pas un éditeur de PDF : il ne modifie pas le fichier d’origine, ne remplit pas de formulaires et ne signe pas de documents. Pour les contrats, les formulaires officiels et tout document où le texte exact ou la mise en page compte, fiez-vous au fichier d’origine et à un éditeur de PDF dédié — Reflow remet la page en forme, et le texte reconnu à partir d’un scan peut contenir des erreurs.'],
           ['Où puis-je le télécharger ?', 'Sur Android, depuis Google Play. Sur iPhone, Rewrap est en bêta publique via l’application TestFlight d’Apple — utilisez le bouton « Rejoindre la bêta iPhone » de cette page.'],
           ['Fonctionne-t-il hors ligne ?', 'Oui. La lecture — y compris la reconnaissance des livres scannés — se fait sur le téléphone, donc elle marche en mode avion.'],
           ['Quelles données collectez-vous ?', 'Rien de votre contenu : nous n’avons aucun serveur ni système de comptes. Les détails exacts, y compris l’unique exception de diagnostic sur Android, sont dans la politique de confidentialité.'],

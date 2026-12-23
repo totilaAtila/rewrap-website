@@ -2,7 +2,7 @@
 // Politica de confidențialitate completă (pp_sections) rămâne în engleză: e versiunea de referință.
 export default {
     meta_title: 'Rewrap: cititor PDF care reașază textul pe ecranul telefonului',
-    meta_desc: 'Rewrap este un cititor de PDF pentru Android și iPhone, făcut pentru ecrane mici. Textul este mărit și reașezat pe loc, niciodată în lateral. 100% pe telefonul tău: fără cloud, fără cont, fără IA generativă. Citirea merge offline.',
+    meta_desc: 'Cititor PDF pentru Android și iPhone care mărește textul și îl reașază pe ecranul tău. Citire gratuită, offline, fără cont, fără încărcarea cărților.',
 
     nav_features: 'Funcții', nav_gallery: 'Demo', nav_pricing: 'Preț', nav_privacy: 'Confidențialitate', nav_faq: 'Întrebări',
     nav_home: 'Acasă', nav_policy: 'Politica', nav_contact: 'Contact',
@@ -10,9 +10,9 @@ export default {
 
     hero_pill: 'Cititor de PDF pentru Android și iPhone',
     hero_title_a: 'Citește PDF-uri așa cum ', hero_title_b: 'merită ecranele mici.',
-    hero_sub: 'Pagina nu devine niciodată mai lată decât ecranul tău — textul este mărit și reașezat pe loc, așa că nimic nu mai derulează în lateral. Totul rulează 100% pe telefonul tău.',
+    hero_sub: 'Pagina nu devine niciodată mai lată decât ecranul tău — textul este mărit și reașezat pe loc, așa că nimic nu mai derulează în lateral. Citirea, recunoașterea textului și reașezarea lui rulează pe telefonul tău.',
     cta_play: 'Descarcă din Google Play', cta_ios: 'Intră în beta pentru iPhone (TestFlight)',
-    hero_note: 'Citirea e gratuită, mereu. Funcționează complet offline. Pe iPhone, Rewrap este în beta publică prin aplicația Apple TestFlight.',
+    hero_note: 'Citirea e gratuită, mereu. Merge și offline. Pe iPhone, Rewrap este în beta publică prin aplicația Apple TestFlight.',
     qp_reflow: 'Reașezare pe loc', qp_scan: 'Scanuri citite pe telefon', qp_offline: 'Funcționează offline', qp_privacy: 'Fără cloud, fără cont',
 
     why_eyebrow: 'Prezentare', why_title: 'Făcut pentru ecrane mici.', why_sub: 'Nu zoom clasic, nu reașezare completă — ceva mai bun între ele.',
@@ -20,7 +20,7 @@ export default {
           ['columns', 'Reașezare fără să strice pagina', 'Textul crește și se reașază pe loc. Imaginile, tabelele și figurile rămân unde le e locul și cresc odată cu fontul — nimic nu derulează în lateral.'],
           ['scan', 'Scanuri citite pe telefon', 'PDF-urile scanate și paginile fotografiate sunt recunoscute chiar pe dispozitiv. Pozele făcute din unghi sunt îndreptate, scanurile șterse sunt îmbunătățite, erorile sunt reparate pe baza dovezilor din cartea însăși.'],
           ['type', 'Literele tipărite, păstrate', 'Fonturile vechi, accentele și literele speciale rămân exact ca în tipar — decupate din pagină și redesenate clar, nu înlocuite cu un font de telefon.'],
-          ['lock', 'Cu adevărat privat', 'Fără cloud, fără cont, fără serverul nostru. Cărțile, notițele și pozițiile de citire rămân pe telefonul tău, iar totul merge în modul avion.'],
+          ['lock', 'Cu adevărat privat', 'Fără cloud, fără cont, fără serverul nostru. Cărțile, notițele și pozițiile de citire rămân pe telefonul tău, iar citirea merge în modul avion.'],
         ],
 
     cmp_eyebrow: 'Diferența', cmp_title: 'Aceeași pagină. Lizibilă.',
@@ -108,7 +108,7 @@ export default {
     cards: [
           ['database', 'Stocare locală', 'Cărțile, notițele, evidențierile și pozițiile de citire rămân numai pe dispozitivul tău.'],
           ['wifiOff', 'Funcționează offline', 'Citirea — scanurile incluse — nu are nevoie de internet.'],
-          ['eyeOff', 'Fără urmărire', 'Fără analitice și fără reclame proprii, și fără IA generativă.'],
+          ['eyeOff', 'Fără analitice, fără reclame', 'Rewrap nu adaugă analitice sau reclame proprii și nu folosește IA generativă.'],
           ['lock', 'Fără server, fără cont', 'Nu avem server și nu trebuie să te înscrii nicăieri.'],
           ['shield', 'Sinceri despre excepții', 'Pe Android, biblioteca Google de recunoaștere a textului trimite către Google diagnostice anonime despre ea însăși — niciodată paginile sau textul tău. Politica le listează complet.'],
           ['fileText', 'Fișiere alese de tine', 'Rewrap deschide doar fișierele pe care le alegi prin selectorul de documente al sistemului.'],
@@ -117,6 +117,7 @@ export default {
     faq_eyebrow: 'Întrebări', faq_title: 'Întrebări și ghid rapid.', faq_sub: 'Atinge o întrebare ca să vezi răspunsul.',
     faqs: [
           ['Este Rewrap gratuit?', 'Citirea e gratuită pentru totdeauna: PDF-uri digitale, EPUB și TXT, reașezate și mărite, cu toate temele, căutarea, semnele de carte, evidențierile, propriile notițe și corecturile. O deblocare unică adaugă munca grea — recunoașterea scanurilor, scanerul cu camera, citirea cu voce tare, conversia în alte formate și citirea curată. Pe Android, instalările noi primesc o probă de 14 zile cu totul deschis; pe iPhone, aceeași probă de 14 zile o pornești tu, din Setări → Rewrap Premium.'],
+          ['Pentru ce NU este potrivit Rewrap?', 'Rewrap este făcut pentru citit: cărți, articole, cursuri, manuale. Nu este un editor de PDF: nu modifică fișierul original, nu completează formulare și nu semnează documente. Pentru contracte, formulare oficiale și orice document în care contează textul sau așezarea exactă, bazează-te pe fișierul original și pe un editor de PDF dedicat — Reflow reașază pagina, iar textul recunoscut dintr-un scan poate conține greșeli.'],
           ['De unde îl pot descărca?', 'Pe Android, din Google Play. Pe iPhone, Rewrap este în beta publică prin aplicația Apple TestFlight — folosește butonul „Intră în beta pentru iPhone” de pe această pagină.'],
           ['Funcționează offline?', 'Da. Citirea — inclusiv recunoașterea cărților scanate — rulează pe telefon, deci merge în modul avion.'],
           ['Ce date colectați?', 'Nimic din conținutul tău: nu avem server și nu avem sistem de conturi. În politica de confidențialitate găsești detaliile exacte, inclusiv singura excepție de diagnostic de pe Android.'],

@@ -1,0 +1,227 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1118">
+<meta name="description" content="Rewrap is built to keep your books on your phone. This policy explains what that means in practice.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Privacy Policy — Rewrap">
+<meta property="og:description" content="Rewrap is built to keep your books on your phone. This policy explains what that means in practice.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rewrap-pdf.vercel.app/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/brand/icon_512.png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/styles.css?v=12">
+<title>Privacy Policy — Rewrap</title>
+<script>
+// Set the theme before first paint so the page never flashes the wrong one.
+(function () {
+  try {
+    var t = localStorage.getItem('rewrap-theme');
+    if (t !== 'dark' && t !== 'sepia' && t !== 'light') {
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
+<link rel="canonical" href="https://rewrap-pdf.vercel.app/privacy" data-prerender="">
+<meta property="og:url" content="https://rewrap-pdf.vercel.app/privacy" data-prerender="">
+</head>
+<body>
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+<button class="brand" data-nav="home" aria-label="Rewrap home">
+<img src="/assets/brand/icon_512.png" alt="">
+<span>Rewrap</span>
+</button>
+<nav class="desktop-nav" id="desktop-nav" aria-label="Main"><button class="nav-btn" data-target="home">Home</button><button class="nav-btn" data-target="#policy">Policy</button><button class="nav-btn is-active" data-target="#pp-contact" aria-current="true">Contact</button></nav>
+<div class="actions">
+<div class="theme-seg" role="group" aria-label="Theme">
+<button class="seg-btn" data-theme-set="dark" aria-label="Night" title="Night"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"></path></svg></button>
+<button class="seg-btn" data-theme-set="sepia" aria-label="Sepia" title="Sepia"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg></button>
+<button class="seg-btn" data-theme-set="light" aria-label="Light" title="Light"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.9 4.9 1.4 1.4"></path><path d="m17.7 17.7 1.4 1.4"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.3 17.7-1.4 1.4"></path><path d="m19.1 4.9-1.4 1.4"></path></svg></button>
+</div>
+<div class="lang">
+<button class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="English"><span class="flag" aria-hidden="true">🇬🇧</span> <span class="lang-code">EN</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div class="lang-menu" id="lang-menu" hidden=""><a href="/" data-lang="en" class="active" lang="en" hreflang="en">
+      <span class="lang-left"><span class="flag" aria-hidden="true">🇬🇧</span><span class="lang-name">English</span></span>
+      <span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M20 6 9 17l-5-5"></path></svg></span>
+    </a><a href="/de/" data-lang="de" class="" lang="de" hreflang="de">
+      <span class="lang-left"><span class="flag" aria-hidden="true">🇩🇪</span><span class="lang-name">Deutsch</span></span>
+      <span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M20 6 9 17l-5-5"></path></svg></span>
+    </a><a href="/fr/" data-lang="fr" class="" lang="fr" hreflang="fr">
+      <span class="lang-left"><span class="flag" aria-hidden="true">🇫🇷</span><span class="lang-name">Français</span></span>
+      <span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M20 6 9 17l-5-5"></path></svg></span>
+    </a><a href="/lv/" data-lang="lv" class="" lang="lv" hreflang="lv">
+      <span class="lang-left"><span class="flag" aria-hidden="true">🇱🇻</span><span class="lang-name">Latviešu</span></span>
+      <span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M20 6 9 17l-5-5"></path></svg></span>
+    </a><a href="/lt/" data-lang="lt" class="" lang="lt" hreflang="lt">
+      <span class="lang-left"><span class="flag" aria-hidden="true">🇱🇹</span><span class="lang-name">Lietuvių</span></span>
+      <span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M20 6 9 17l-5-5"></path></svg></span>
+    </a><a href="/hu/" data-lang="hu" class="" lang="hu" hreflang="hu">
+      <span class="lang-left"><span class="flag" aria-hidden="true">🇭🇺</span><span class="lang-name">Magyar</span></span>
+      <span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M20 6 9 17l-5-5"></path></svg></span>
+    </a><a href="/pl/" data-lang="pl" class="" lang="pl" hreflang="pl">
+      <span class="lang-left"><span class="flag" aria-hidden="true">🇵🇱</span><span class="lang-name">Polski</span></span>
+      <span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M20 6 9 17l-5-5"></path></svg></span>
+    </a><a href="/ro/" data-lang="ro" class="" lang="ro" hreflang="ro">
+      <span class="lang-left"><span class="flag" aria-hidden="true">🇷🇴</span><span class="lang-name">Română</span></span>
+      <span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M20 6 9 17l-5-5"></path></svg></span>
+    </a><a href="/ru/" data-lang="ru" class="" lang="ru" hreflang="ru">
+      <span class="lang-left"><span class="flag" aria-hidden="true">🇷🇺</span><span class="lang-name">Русский</span></span>
+      <span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M20 6 9 17l-5-5"></path></svg></span>
+    </a></div>
+</div>
+<button class="icon-btn menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h16"></path></svg></button>
+</div>
+<div class="mobile-menu" id="mobile-menu" hidden=""><button class="nav-btn" data-target="#top">Home</button><button class="nav-btn" data-target="home">Home</button><button class="nav-btn" data-target="#policy">Policy</button><button class="nav-btn is-active" data-target="#pp-contact" aria-current="true">Contact</button><button class="nav-btn" data-nav="privacy">Privacy</button><a href="#">Contact</a></div>
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+</header>
+
+<!-- ============ HOME ============ -->
+<main id="page-home" hidden="">
+<section class="hero hero--showcase" id="top">
+<div class="hero-text">
+<span class="pill"><span class="i" data-icon="bookOpen"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg></span> <span data-i18n="hero_pill"></span></span>
+<h1 class="serif"><span data-i18n="hero_title_a"></span><span class="accent" data-i18n="hero_title_b"></span></h1>
+<p class="hero-sub" data-i18n="hero_sub"></p>
+<div class="cta-row">
+<a class="btn btn-primary" id="cta-play" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.rewrap.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dhomepage"><span class="i" data-icon="download"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg></span> <span data-i18n="cta_play"></span></a>
+<a class="btn btn-secondary" id="cta-ios" target="_blank" rel="noopener" href="https://testflight.apple.com/join/cNFZfETe"><span class="i" data-icon="phone"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><rect x="7" y="2" width="10" height="20" rx="2"></rect><path d="M12 18h.01"></path></svg></span> <span data-i18n="cta_ios"></span></a>
+</div>
+<p class="note" data-i18n="hero_note"></p>
+<div class="qp" id="quick-points"></div>
+</div>
+
+<div class="hero-banner-wrap">
+<figure class="compare hero-compare">
+<picture><source srcset="/hero.webp" type="image/webp"><img id="cmp-img" src="/hero.jpg" width="1600" height="686" loading="eager" alt="Rewrap showing the same academic PDF twice on an iPhone: the original two-column page, and the reflowed page with larger text, the figure kept in place."></picture>
+</figure>
+</div>
+</section>
+
+<section class="section" id="overview">
+<div class="heading">
+<p class="eyebrow" data-i18n="why_eyebrow"></p>
+<h2 class="serif h2" data-i18n="why_title"></h2>
+<p class="lead" data-i18n="why_sub"></p>
+</div>
+<div class="grid3 grid4" id="why-grid"></div>
+</section>
+
+<section class="section" id="gallery">
+<div class="heading">
+<p class="eyebrow" data-i18n="gallery_eyebrow"></p>
+<h2 class="serif h2" data-i18n="gallery_title"></h2>
+<p class="lead" data-i18n="gallery_sub"></p>
+</div>
+<div class="demo-wrap">
+<div class="phone-frame">
+<iframe id="app-demo-iframe" class="app-demo" src="/demo/index.html?v=14&amp;lang=en" title="Rewrap interactive app demo" loading="lazy"></iframe>
+</div>
+</div>
+</section>
+
+<section class="section" id="features">
+<div class="heading">
+<p class="eyebrow" data-i18n="features_eyebrow"></p>
+<h2 class="serif h2" data-i18n="features_title"></h2>
+</div>
+<div class="free-row"><span class="free-pill" data-i18n="features_sub"></span></div>
+<div class="feature-groups" id="feature-groups"></div>
+</section>
+
+<section class="section" id="pricing">
+<div class="heading">
+<p class="eyebrow" data-i18n="pricing_eyebrow"></p>
+<h2 class="serif h2" data-i18n="pricing_title"></h2>
+<p class="lead" data-i18n="pricing_sub"></p>
+</div>
+<div class="plans" id="plans"></div>
+<div class="trial"><span class="trial-icon" data-icon="clock"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg></span><p><strong data-i18n="pricing_trial_a"></strong> <span data-i18n="pricing_trial_b"></span></p></div>
+<div class="pricing-notes" id="pricing-notes"></div>
+</section>
+
+<section class="section" id="privacy">
+<div class="heading">
+<p class="eyebrow" data-i18n="privacy_eyebrow"></p>
+<h2 class="serif h2" data-i18n="privacy_title"></h2>
+<p class="lead" data-i18n="privacy_sub"></p>
+</div>
+<div class="grid3" id="privacy-grid"></div>
+<div style="display:flex;justify-content:center;margin-top:32px">
+<button class="btn btn-secondary" data-nav="privacy"><span class="i" data-icon="shield"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></span> <span data-i18n="privacy_btn"></span></button>
+</div>
+</section>
+
+<section class="section" id="faq">
+<div class="heading">
+<p class="eyebrow" data-i18n="faq_eyebrow"></p>
+<h2 class="serif h2" data-i18n="faq_title"></h2>
+<p class="lead" data-i18n="faq_sub"></p>
+</div>
+<div class="faq-list" id="faq-list"></div>
+</section>
+</main>
+
+<!-- ============ PRIVACY ============ -->
+<main id="page-privacy">
+<section class="section privacy-hero" id="policy">
+<div class="shield" data-icon="shield"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
+<h1 class="serif" data-i18n="pp_title">Privacy Policy</h1>
+<p class="intro" data-i18n="pp_intro">Rewrap is built to keep your books on your phone. This policy explains what that means in practice.</p>
+<div class="policy-meta">
+<span><strong data-i18n="pp_updated">Last updated</strong>: <span id="pp-updated">2026-10-23</span></span>
+</div>
+</section>
+<section class="section section--tight">
+<p class="policy-note" id="pp-note" hidden=""></p>
+<div class="policy-card">
+<h2 class="serif" data-i18n="pp_summary_title">The short version</h2>
+<p data-i18n="pp_summary1">Your books stay on your phone. Reading works with no internet connection at all — open a scanned book in airplane mode and it is still recognized and re-laid out on the device. There is no account and no advertising, we run no server, and nothing you read, write or highlight is ever uploaded.</p>
+<p data-i18n="pp_summary2">On Android, the app includes Google’s text-recognition library, and that library sends Google anonymous diagnostics about itself — never your pages and never your text. Details below.</p>
+</div>
+<div id="policy-body"><div class="policy-card"><h2 class="serif">What we collect</h2><p><strong>Nothing, unless you send it to us yourself.</strong> We operate no server, we have no account system, and we add no analytics or advertising. Nothing you read, write or highlight is uploaded anywhere by the app.</p><p>There is exactly one way we can see any of your content, and only you can start it. If you use <em>Report an issue</em> and choose <em>Attach journal</em>, the attached file contains the book’s file name and the text the app has recognized so far, so that the problem can be reproduced. Nothing is sent by the app itself: the file is attached in your own email app, where you see it — and can remove it — before anything leaves. Choose <em>Just my message</em> and nothing technical is attached at all.</p></div><div class="policy-card"><h2 class="serif">What stays on your device</h2><p><strong>Your documents</strong> — opened only through the system document picker (Android’s or iOS’s); Rewrap accesses just the files you choose.</p><p><strong>Your reading data</strong> — positions, bookmarks, highlights, notes, per-book settings and the on-device text cache.</p><p><strong>App settings</strong> — themes, fonts and preferences.</p><p>All of this is stored locally in the app’s private storage and is removed when you uninstall the app, except for what a backup keeps (see below).</p></div><div class="policy-card"><h2 class="serif">Backups</h2><p><strong>Android.</strong> Rewrap has a setting — off by default — that lets Android’s own Auto Backup include the app’s data in your device’s Google backup, so your library and notes can return after a reinstall. This uses Google’s backup service under your Google account and Google’s terms; Rewrap itself still has no server and receives none of your data. <strong>One exception:</strong> the date your free trial started is kept in your device’s Google backup even when the optional backup is off, so that reinstalling does not restart the trial. It is a single date and contains nothing about what you read.</p><p><strong>iPhone.</strong> Like any iOS app, Rewrap’s data is part of your iPhone’s iCloud backup by default, under your Apple account and Apple’s terms. Rewrap has a switch for this in Settings → Cloud backup. Rewrap itself still has no server and receives none of your data.</p></div><div class="policy-card"><h2 class="serif">Permissions and network</h2><p><strong>Android.</strong> Rewrap uses a foreground service and a wake lock so Read Aloud can keep going with the screen off, notifications for the lock-screen playback controls, and the billing permission for the one-time purchase, which the Play Store handles. It asks for no storage permission: files are opened only through Android’s document picker.</p><p>The Android app also lists the internet and network-state permissions. We did not add them, and our own code never opens a network connection. They belong to Google’s ML Kit library, which uses them for the diagnostics described below and to fetch the camera-scanner module from Google Play services the first time you use it.</p><p><strong>iPhone.</strong> Rewrap opens files only through the iOS document picker.</p><p>Reading itself needs no connection: text recognition runs from models built into the app. Only two things involve the network — the camera scanner’s one-time module download on Android, and the store purchase — and neither is reading.</p></div><div class="policy-card"><h2 class="serif">Text recognition</h2><p><strong>Android.</strong> Rewrap uses Google’s ML Kit to recognize scanned pages, to detect a book’s language, and for the camera scanner. It runs on your device: <strong>page images and the recognized text are never sent to Google.</strong> Google states this in its own <a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>.</p><p>The library does send Google diagnostics about itself: your device model and Android version, the app’s name and version, an installation identifier, how long recognition took, error codes, and — when a book’s language is detected — which language that was. It is sent over HTTPS and Google does not pass it to third parties. There is no setting to switch it off; if that matters to you, it is the one thing to weigh before installing. Google describes it on its <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure page</a>.</p><p><strong>iPhone.</strong> Recognition is done on the device by Apple’s Vision framework and by Tesseract. Rewrap sends your pages and text nowhere. Any system diagnostics your iPhone shares with Apple are governed by your iOS settings and Apple’s privacy policy.</p></div><div class="policy-card"><h2 class="serif">Purchases</h2><p>The one-time unlock is handled entirely by the store — Google Play on Android, Apple’s App Store on iPhone — and we never see your payment details. On iPhone, the free 14-day trial is also an App Store item, which you take yourself; its start date comes from Apple, and the app keeps a copy of it on the phone to know when the trial ends.</p><p>Rewrap has no account, so an unlock bought on one platform does not carry over to the other.</p></div><div class="policy-card"><h2 class="serif">Children</h2><p>Rewrap is safe for all ages. We collect nothing from anyone, including children, and there is no account, no advertising and no user-to-user content. The only data leaving an Android device is Google’s technical diagnostics described above, which contains nothing personal about the reader.</p></div><div class="policy-card"><h2 class="serif">Changes</h2><p>If this policy ever changes, the new version will appear on this page with an updated date.</p></div></div>
+<div class="policy-card" id="pp-contact">
+<h2 class="serif" data-i18n="pp_contact_title">Contact</h2>
+<p><span data-i18n="pp_contact_text">Questions about privacy? Email</span> <a id="pp-contact-mail" href="#"></a>.</p>
+</div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+<div class="footer-main">
+<div class="footer-col">
+<div class="footer-brand"><img src="/assets/brand/icon_512.png" alt="">Rewrap</div>
+<p data-i18n="footer_tagline">A PDF reader for Android and iPhone.</p>
+<a class="footer-icon" id="footer-mail" href="#" aria-label="Email"><span data-icon="mail"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg></span></a>
+</div>
+<div class="footer-col">
+<h3 data-i18n="footer_links">Explore</h3>
+<button class="footer-link" data-scroll="gallery" data-i18n="nav_gallery">Demo</button>
+<button class="footer-link" data-scroll="pricing" data-i18n="nav_pricing">Pricing</button>
+<button class="footer-link" data-nav="privacy" data-i18n="nav_privacy">Privacy</button>
+<button class="footer-link" data-scroll="faq" data-i18n="nav_faq">Questions</button>
+</div>
+<div class="footer-col">
+<h3 data-i18n="footer_contact">Contact</h3>
+<a id="footer-email-1" href="#"></a>
+<a id="footer-email-2" href="#" data-i18n="footer_email">Feedback</a>
+<p data-i18n="footer_feedback">Something not working, or an idea? Write to us — subject “Rewrap feedback”.</p>
+</div>
+</div>
+<div class="footer-bottom">
+<p id="footer-copyright">© 2026 Rewrap. All rights reserved.</p>
+<button class="footer-link" data-nav="privacy" data-i18n="pp_title">Privacy Policy</button>
+</div>
+<p class="footer-marks" data-i18n="footer_marks">Google Play and the Google Play logo are trademarks of Google LLC. Apple and TestFlight are trademarks of Apple Inc.</p>
+</footer>
+<button class="back-to-top" id="back-to-top" aria-label="Back to top"><span data-icon="chevronUp"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="m18 15-6-6-6 6"></path></svg></span></button>
+<script type="module" src="/src/app.js?v=14"></script>
+</body></html>

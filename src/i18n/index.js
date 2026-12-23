@@ -62,14 +62,32 @@ export function storeLang(code) {
   } catch (e) {}
 }
 
+/** Home page address of a language: English at the root, the others in their own folder. */
+export function homePath(code) {
+  return code === 'en' ? '/' : `/${code}/`;
+}
+
+/** "/ro/" -> "ro"; null for "/", "/privacy" and anything else that names no language. */
+export function langFromPath(pathname) {
+  const match = /^\/([a-z]{2})(\/(index\.html)?)?$/.exec(pathname);
+  return match && match[1] !== 'en' && SUPPORTED.has(match[1]) ? match[1] : null;
+}
+
 /**
  * Resolve the language to start in, most explicit signal first:
- *   1. ?lang=de in the URL   — lets a shared link open in a specific language
- *   2. a previously chosen language from localStorage
- *   3. the device languages, in the order the user ranked them in their OS
- *   4. English
+ *   1. the address itself: /ro/, /de/ ...
+ *   2. ?lang=de in the URL   — older shared links, and /privacy
+ *   3. a previously chosen language from localStorage
+ *   4. the device languages, in the order the user ranked them in their OS
+ *   5. English
  */
 export function detectLang() {
+  const fromPath = langFromPath(window.location.pathname);
+  if (fromPath) {
+    storeLang(fromPath);
+    return fromPath;
+  }
+
   try {
     const fromUrl = normalise(new URLSearchParams(window.location.search).get('lang'));
     if (fromUrl) {
