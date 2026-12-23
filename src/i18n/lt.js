@@ -1,7 +1,7 @@
 // Rewrap — tekstai lietuvių kalba. Struktūra turi atitikti en.js.
 // Visa privatumo politika (pp_sections) lieka anglų kalba: tai galiojanti versija.
 export default {
-    meta_title: 'Rewrap — skaitykite PDF taip, kaip nusipelnė maži ekranai',
+    meta_title: 'Rewrap: PDF skaityklė, pritaikanti tekstą jūsų telefonui',
     meta_desc: 'Rewrap yra PDF skaitytuvas „Android“ ir „iPhone“, sukurtas mažiems ekranams. Tekstas didinamas ir perdėliojamas vietoje, niekada į šoną. 100 % jūsų telefone: be debesies, be paskyros, be generatyvinio DI. Skaitymas veikia neprisijungus.',
 
     nav_features: 'Funkcijos', nav_gallery: 'Demonstracija', nav_pricing: 'Kaina', nav_privacy: 'Privatumas', nav_faq: 'Klausimai',
@@ -114,13 +114,18 @@ export default {
           ['fileText', 'Failai, kuriuos pasirenkate jūs', 'Rewrap atidaro tik tuos failus, kuriuos pasirenkate per sistemos dokumentų parinkiklį.'],
         ],
 
-    faq_eyebrow: 'Klausimai', faq_title: 'Klausimai ir trumpas vadovas.', faq_sub: 'Tie patys klausimai, į kuriuos atsako programėlės vadovas — palieskite bet kurį, kad pamatytumėte atsakymą.',
+    faq_eyebrow: 'Klausimai', faq_title: 'Klausimai ir trumpas vadovas.', faq_sub: 'Palieskite klausimą, kad pamatytumėte atsakymą.',
     faqs: [
           ['Ar Rewrap nemokamas?', 'Skaitymas nemokamas visam laikui: skaitmeniniai PDF, EPUB ir TXT, perdėlioti ir padidinti, su visomis temomis, paieška, žymėmis, jūsų paryškinimais, užrašais ir pataisymais. Vienkartinis atrakinimas prideda sunkų darbą — skenavimų atpažinimą, kameros skenerį, skaitymą balsu, konvertavimą į kitus formatus ir švarų skaitymą. „Android“ naujos įdiegtys gauna 14 dienų bandomąjį laikotarpį su viskuo atvira; „iPhone“ tą patį 14 dienų bandymą pradedate patys, skiltyje Nustatymai → Rewrap Premium.'],
           ['Kur galiu atsisiųsti?', '„Android“ — iš „Google Play“. „iPhone“ Rewrap yra viešoje beta versijoje per „Apple“ programėlę „TestFlight“ — naudokite šio puslapio mygtuką „Prisijungti prie iPhone beta“.'],
           ['Ar veikia neprisijungus?', 'Taip. Skaitymas — įskaitant nuskenuotų knygų atpažinimą — vyksta telefone, todėl veikia lėktuvo režimu.'],
           ['Kokius duomenis renkate?', 'Nieko iš jūsų turinio: mes nevaldome serverio ir neturime paskyrų sistemos. Tikslios detalės, įskaitant vienintelę diagnostikos išimtį „Android“, yra privatumo politikoje.'],
           ['Kokiomis kalbomis ji kalba?', 'Programėlė turi 17 sąsajos kalbų, o ši svetainė prieinama devyniomis iš jų. Teksto atpažinimas apima lotynų, graikų ir kirilicos rašmenis, taip pat vengrų kalbą su teisingomis ő ir ű.'],
+          ['Kaip skaityti PDF telefone nedidinant vaizdo ir neslenkant į šoną?', 'Atidarykite jį programėlėje Rewrap ir perjunkite į Reflow. Tekstas padidėja ir persidėlioja pagal ekrano plotį, o paveikslėliai ir lentelės lieka savo vietose. Skaitmeniniams PDF tai nemokama.'],
+          ['Ar galima padidinti tekstą nuskenuotame PDF?', 'Taip. Rewrap atpažįsta nuskenuotus puslapius jūsų telefone, o tada tekstą galite didinti kaip bet kurioje kitoje knygoje. Skenavimai įeina į vienkartinį atrakinimą, su nemokamu 14 dienų bandomuoju laikotarpiu.'],
+          ['Ar yra PDF skaityklė, veikianti neprisijungus, be paskyros ir prenumeratos?', 'Rewrap viską skaito jūsų telefone — be paskyros, be reklamų ir be prenumeratos. Skaitmeninių PDF skaitymas nemokamas; sunkus darbas atrakinamas vienu pirkiniu.'],
+          ['Ar yra PDF skaityklė su disleksijai tinkamu šriftu?', 'Taip. Rewrap gali rodyti PDF disleksijai tinkamu šriftu, su reguliuojamais eilučių ir raidžių tarpais bei skaitymo liniuote. Skaitmeniniams PDF visa tai nemokama.'],
+          ['Ar telefone galima konvertuoti PDF į EPUB?', 'Taip — į EPUB, TXT ar DOCX, su tikrais skyriais ir išvalytu tekstu, neįkeliant failo. Konvertavimas įeina į vienkartinį atrakinimą, su nemokamu 14 dienų bandomuoju laikotarpiu.'],
           ['Kaip pamatyti originalų puslapį?', 'Ekrano viršuje jungiklis Originalas | Reflow parenka, ką matote: puslapį tiksliai taip, kaip atspausdintas, arba padidintą ir perdėliotą tekstą. Abu vaizdai turi tuos pačius valdiklius. Originale suspauskite pirštais, kad priartintumėte lentelę ar iliustraciją. Jei atskirą puslapį geriau palikti nepaliestą — viršelį, intarpą, schemą — „Knyga“ siūlo „Rodyti šį puslapį kaip originalą“: tas puslapis lieka toks, kaip atspausdintas, įsimenamas kitam kartui ir vis dar ieškomas.'],
           ['Kaip pradėti ir sustabdyti automatinį slinkimą?', 'Palieskite puslapį (ar didelį ▶ mygtuką), kad pradėtumėte slinkimą; palieskite dar kartą, kad pristabdytumėte. Greitis yra „Aa“, skirtuke Skaitymas. Slenkant ekrane lieka tik mažas puslapio numeris.'],
           ['Kaip versti puslapius kaip spausdintoje knygoje?', 'Atidarykite „Aa“ ir šalia „Puslapių vertimas“ pasirinkite horizontalias rodykles. Tada braukite į kairę ar į dešinę arba palieskite kairįjį ar dešinįjį ekrano kraštą. Vertikalios rodyklės grąžina nuolatinį slinkimą. Nustatymas galioja ir Originalui, ir Reflow.'],

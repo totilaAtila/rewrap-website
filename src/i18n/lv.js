@@ -1,7 +1,7 @@
 // Rewrap — teksti latviešu valodā. Struktūrai jāatbilst en.js.
 // Pilnā privātuma politika (pp_sections) paliek angļu valodā: tā ir noteicošā versija.
 export default {
-    meta_title: 'Rewrap — lasi PDF tā, kā to pelnījuši mazie ekrāni',
+    meta_title: 'Rewrap: PDF lasītājs, kas pielāgo tekstu tavam tālrunim',
     meta_desc: 'Rewrap ir PDF lasītājs Android un iPhone ierīcēm, radīts maziem ekrāniem. Teksts tiek palielināts un pārkārtots uz vietas, nekad uz sāniem. 100% tavā tālrunī: bez mākoņa, bez konta, bez ģeneratīvā MI. Lasīšana darbojas bezsaistē.',
 
     nav_features: 'Funkcijas', nav_gallery: 'Demo', nav_pricing: 'Cena', nav_privacy: 'Privātums', nav_faq: 'Jautājumi',
@@ -114,13 +114,18 @@ export default {
           ['fileText', 'Faili, ko izvēlies tu', 'Rewrap atver tikai tos failus, kurus izvēlies, izmantojot sistēmas dokumentu atlasītāju.'],
         ],
 
-    faq_eyebrow: 'Jautājumi', faq_title: 'Jautājumi un īsā rokasgrāmata.', faq_sub: 'Tie paši jautājumi, uz kuriem atbild lietotnes rokasgrāmata — pieskaries kādam, lai redzētu atbildi.',
+    faq_eyebrow: 'Jautājumi', faq_title: 'Jautājumi un īsā rokasgrāmata.', faq_sub: 'Pieskaries jautājumam, lai redzētu atbildi.',
     faqs: [
           ['Vai Rewrap ir bezmaksas?', 'Lasīšana ir bezmaksas uz visiem laikiem: digitālie PDF, EPUB un TXT, pārkārtoti un palielināti, ar visām tēmām, meklēšanu, grāmatzīmēm, taviem izcēlumiem, savām piezīmēm un labojumiem. Vienreizēja atbloķēšana pievieno smago darbu — skenējumu atpazīšanu, kameras skeneri, lasīšanu skaļi, konvertēšanu uz citiem formātiem un tīro lasīšanu. Android ierīcēs jaunas instalācijas saņem 14 dienu izmēģinājumu ar visu atvērtu; iPhone ierīcēs to pašu 14 dienu izmēģinājumu sāc pats, sadaļā Iestatījumi → Rewrap Premium.'],
           ['Kur to var lejupielādēt?', 'Android ierīcēs — Google Play. iPhone ierīcēs Rewrap ir publiskā beta versijā, izmantojot Apple lietotni TestFlight — izmanto šīs lapas pogu „Pievienoties iPhone beta”.'],
           ['Vai tas darbojas bezsaistē?', 'Jā. Lasīšana — ieskaitot skenēto grāmatu atpazīšanu — notiek tālrunī, tāpēc darbojas lidojuma režīmā.'],
           ['Kādus datus jūs vācat?', 'Nevienu no tava satura: mēs neuzturam serveri un mums nav kontu sistēmas. Precīzas detaļas, ieskaitot vienīgo diagnostikas izņēmumu Android ierīcēs, ir privātuma politikā.'],
           ['Kādās valodās tā runā?', 'Lietotnei ir 17 saskarnes valodas, un šī vietne ir pieejama deviņās no tām. Teksta atpazīšana aptver latīņu, grieķu un kirilicas rakstību, kā arī ungāru valodu ar pareizu ő un ű.'],
+          ['Kā lasīt PDF tālrunī bez tuvināšanas un ritināšanas uz sāniem?', 'Atver to lietotnē Rewrap un pārslēdzies uz Reflow. Teksts kļūst lielāks un pārkārtojas ekrāna platumā, bet attēli un tabulas paliek savās vietās. Digitālajiem PDF tas ir bez maksas.'],
+          ['Vai skenētā PDF var palielināt tekstu?', 'Jā. Rewrap atpazīst skenētās lappuses tavā tālrunī, un pēc tam tekstu var palielināt tāpat kā jebkurā citā grāmatā. Skenējumi ietilpst vienreizējā atbloķēšanā, ar 14 dienu bezmaksas izmēģinājumu.'],
+          ['Vai ir PDF lasītājs, kas darbojas bezsaistē, bez konta un abonementa?', 'Rewrap visu lasa tavā tālrunī — bez konta, bez reklāmām un bez abonementa. Digitālo PDF lasīšana ir bez maksas; smagais darbs ir viens pirkums.'],
+          ['Vai ir PDF lasītājs ar disleksijai draudzīgu fontu?', 'Jā. Rewrap var rādīt PDF disleksijai draudzīgā fontā, ar regulējamām rindu un burtu atstarpēm un lasīšanas lineālu. Digitālajiem PDF tas viss ir bez maksas.'],
+          ['Vai tālrunī var konvertēt PDF uz EPUB?', 'Jā — uz EPUB, TXT vai DOCX, ar īstām nodaļām un iztīrītu tekstu, neaugšupielādējot failu. Konvertēšana ietilpst vienreizējā atbloķēšanā, ar 14 dienu bezmaksas izmēģinājumu.'],
           ['Kā redzēt oriģinālo lappusi?', 'Ekrāna augšdaļā slēdzis Oriģināls | Reflow izvēlas, ko redzi: lappusi tieši tādu, kā iespiesta, vai palielinātu un pārkārtotu tekstu. Abiem skatiem ir vienādas vadības iespējas. Oriģinālā savelc pirkstus, lai pietuvinātu tabulu vai zīmējumu. Ja atsevišķu lappusi labāk atstāt neskartu — vāku, ielīmi, shēmu — „Grāmata” piedāvā „Rādīt šo lappusi kā oriģinālu”: šī lappuse paliek tāda, kā iespiesta, tiek atcerēta nākamreiz un joprojām ir meklējama.'],
           ['Kā sākt un apturēt automātisko ritināšanu?', 'Pieskaries lappusei (vai lielajai ▶ pogai), lai sāktu ritināšanu; pieskaries vēlreiz, lai apturētu. Ātrums ir sadaļā „Aa”, cilnē Lasīšana. Ritinot ekrānā paliek tikai mazais lappuses numurs.'],
           ['Kā šķirt lappuses kā drukātā grāmatā?', 'Atver „Aa” un blakus „Lappušu šķiršana” izvēlies horizontālās bultiņas. Pēc tam velc pa kreisi vai pa labi, vai pieskaries ekrāna kreisajai vai labajai malai. Vertikālās bultiņas atgriež nepārtraukto ritināšanu. Iestatījums attiecas gan uz Oriģinālu, gan uz Reflow.'],

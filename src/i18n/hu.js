@@ -1,7 +1,7 @@
 // Rewrap — magyar szövegek. A szerkezetnek meg kell egyeznie az en.js-ével.
 // A teljes adatvédelmi tájékoztató (pp_sections) angol marad: az az irányadó változat.
 export default {
-    meta_title: 'Rewrap — olvass PDF-eket úgy, ahogy a kis képernyők megérdemlik',
+    meta_title: 'Rewrap: PDF-olvasó, amely a telefonodhoz tördeli a szöveget',
     meta_desc: 'A Rewrap PDF-olvasó Androidra és iPhone-ra, kis képernyőkre tervezve. A szöveg nagyítva, a helyén tördelődik újra, soha nem oldalra. 100%-ban a telefonodon: felhő, fiók és generatív MI nélkül. Az olvasás offline is működik.',
 
     nav_features: 'Funkciók', nav_gallery: 'Demó', nav_pricing: 'Ár', nav_privacy: 'Adatvédelem', nav_faq: 'Kérdések',
@@ -114,13 +114,18 @@ export default {
           ['fileText', 'A te választott fájljaid', 'A Rewrap csak azokat a fájlokat nyitja meg, amelyeket a rendszer dokumentumválasztóján keresztül kiválasztasz.'],
         ],
 
-    faq_eyebrow: 'Kérdések', faq_title: 'Kérdések és gyors útmutató.', faq_sub: 'Ugyanazok a kérdések, amelyekre az alkalmazásbeli útmutató is válaszol — érints meg egyet a válaszhoz.',
+    faq_eyebrow: 'Kérdések', faq_title: 'Kérdések és gyors útmutató.', faq_sub: 'Érints meg egy kérdést a válaszhoz.',
     faqs: [
           ['Ingyenes a Rewrap?', 'Az olvasás örökre ingyenes: digitális PDF-ek, EPUB és TXT, újratördelve és nagyítva, minden témával, kereséssel, könyvjelzővel, a kiemeléseiddel, saját jegyzeteiddel és javításaiddal. Egy egyszeri feloldás hozzáadja a nehéz munkát — a szkennelések felismerését, a kamerás szkennert, a felolvasást, a más formátumokba való átalakítást és a tiszta olvasást. Androidon az új telepítések 14 napos próbát kapnak mindennel nyitva; iPhone-on ugyanezt a 14 napos próbát te magad indítod, a Beállítások → Rewrap Premium menüben.'],
           ['Hol tölthetem le?', 'Androidon a Google Playről. iPhone-on a Rewrap nyilvános bétában van az Apple TestFlight alkalmazásán keresztül — használd az oldalon lévő „Csatlakozás az iPhone-bétához” gombot.'],
           ['Működik offline?', 'Igen. Az olvasás — a beszkennelt könyvek felismerését is beleértve — a telefonon fut, ezért repülő üzemmódban is működik.'],
           ['Milyen adatokat gyűjtötök?', 'A tartalmaidból semmit: nem üzemeltetünk szervert, és nincs fiókrendszerünk. A pontos részletek, az Androidon az egyetlen diagnosztikai kivételt is beleértve, az adatvédelmi tájékoztatóban vannak.'],
           ['Milyen nyelveken beszél?', 'Az alkalmazásnak 17 kezelőfelületi nyelve van, ez az oldal pedig kilencen érhető el. A szövegfelismerés lefedi a latin, görög és cirill írást, valamint a magyart helyes ő és ű betűkkel.'],
+          ['Hogyan olvashatok PDF-et a telefonomon nagyítgatás és oldalra görgetés nélkül?', 'Nyisd meg a Rewrapben, és válts Reflow nézetre. A szöveg megnő, és a képernyő szélességéhez tördelődik, a képek és táblázatok pedig a helyükön maradnak. Digitális PDF-eknél ez ingyenes.'],
+          ['Megnagyíthatom a szöveget egy beszkennelt PDF-ben?', 'Igen. A Rewrap a telefonodon felismeri a beszkennelt oldalakat, utána a szöveget ugyanúgy nagyíthatod, mint bármely más könyvben. A szkennelések az egyszeri feloldás részei, 14 napos ingyenes próbával.'],
+          ['Van olyan PDF-olvasó, amely offline működik, fiók és előfizetés nélkül?', 'A Rewrap mindent a telefonodon olvas, fiók, reklám és előfizetés nélkül. A digitális PDF-ek olvasása ingyenes; a nehéz munka egyetlen vásárlással oldható fel.'],
+          ['Van PDF-olvasó diszlexiabarát betűtípussal?', 'Igen. A Rewrap diszlexiabarát betűtípussal is meg tudja jeleníteni a PDF-eket, állítható sor- és betűközzel és olvasóvonalzóval. Digitális PDF-eknél mindez ingyenes.'],
+          ['Átalakíthatok egy PDF-et EPUB-bá a telefonomon?', 'Igen — EPUB-, TXT- vagy DOCX-fájllá, valódi fejezetekkel és megtisztított szöveggel, a fájl feltöltése nélkül. Az átalakítás az egyszeri feloldás része, 14 napos ingyenes próbával.'],
           ['Hogyan látom az eredeti oldalt?', 'A képernyő tetején az Eredeti | Reflow kapcsoló választja ki, mit látsz: az oldalt pontosan úgy, ahogy nyomtatták, vagy a nagyított, újratördelt szöveget. Mindkét nézet ugyanazokat a vezérlőket használja. Az Eredetiben csípéssel nagyíthatsz egy táblázatra vagy ábrára. Ha egy-egy oldalt jobb érintetlenül hagyni — borító, melléklapra nyomott kép, diagram —, a „Könyv” felkínálja a „Az oldal megjelenítése eredetiként” lehetőséget: az az oldal úgy marad, ahogy nyomtatták, megjegyezve a következő alkalomra, és továbbra is kereshető.'],
           ['Hogyan indítom és állítom le az automatikus görgetést?', 'Érintsd meg az oldalt (vagy a nagy ▶ gombot) a görgetés indításához; érintsd meg újra a szüneteltetéshez. A sebesség az „Aa” alatt van, az Olvasás lapon. Görgetés közben csak a kis oldalszám marad a képernyőn.'],
           ['Hogyan lapozok, mint egy nyomtatott könyvben?', 'Nyisd meg az „Aa”-t, és válaszd a vízszintes nyilakat a „Lapozás” mellett. Ezután húzd az ujjad balra vagy jobbra, vagy érintsd meg a képernyő bal vagy jobb szélét. A függőleges nyilak visszahozzák a folyamatos görgetést. A beállítás az Eredetire és a Reflow-ra is vonatkozik.'],

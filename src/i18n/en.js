@@ -1,7 +1,7 @@
 // Rewrap — English copy. Source of truth for structure: every other language file must
 // expose the same keys and the same array lengths (see src/i18n/index.js and README.md).
 export default {
-    meta_title: 'Rewrap — read PDFs the way small screens deserve',
+    meta_title: 'Rewrap: PDF reader that reflows text to fit your phone',
     meta_desc: 'Rewrap is a PDF reader for Android and iPhone, made for small screens. Text is enlarged and re-laid out in place, never sideways. 100% on your phone: no cloud, no account, no generative AI. Reading works offline.',
 
     nav_features: 'Features', nav_gallery: 'Demo', nav_pricing: 'Pricing', nav_privacy: 'Privacy', nav_faq: 'Questions',
@@ -114,13 +114,18 @@ export default {
           ['fileText', 'Files you choose', 'Rewrap opens only the files you pick through the system document picker.'],
         ],
 
-    faq_eyebrow: 'Questions', faq_title: 'Questions & quick guide.', faq_sub: 'The same questions the in-app guide answers — tap one to see the answer.',
+    faq_eyebrow: 'Questions', faq_title: 'Questions & quick guide.', faq_sub: 'Tap a question to see the answer.',
     faqs: [
           ['Is Rewrap free?', 'Reading is free forever: digital PDFs, EPUB and TXT, reflowed and enlarged, with all the themes, search, bookmarks, your highlights, your own notes and your corrections. A one-time unlock adds the heavy work — recognizing scans, the camera scanner, read aloud, converting to other formats and clean reading. On Android, new installs get a 14-day trial with everything open; on iPhone, you start the same 14-day trial yourself, from Settings → Rewrap Premium.'],
           ['Where can I download it?', 'On Android, from Google Play. On iPhone, Rewrap is in public beta through Apple’s TestFlight app — use the “Join the iPhone beta” button on this page.'],
           ['Does it work offline?', 'Yes. Reading — including recognizing scanned books — runs on the phone, so it works in airplane mode.'],
           ['What data do you collect?', 'None of your content: we run no server and have no account system. See the privacy policy for the exact details, including the one diagnostic exception on Android.'],
           ['Which languages does it speak?', 'The app has 17 interface languages, and this site is available in nine of them. Text recognition covers Latin, Greek and Cyrillic scripts, and Hungarian with a correct ő and ű.'],
+          ['How can I read a PDF on my phone without zooming and scrolling sideways?', 'Open it in Rewrap and switch to Reflow. The text gets larger and wraps to the width of your screen, while images and tables stay in place. For digital PDFs, this is free.'],
+          ['Can I make the text bigger in a scanned PDF?', 'Yes. Rewrap recognizes the scanned pages on your phone, then lets you enlarge the text like in any other book. Scans are part of the one-time unlock, with a free 14-day trial.'],
+          ['Is there a PDF reader that works offline, with no account and no subscription?', 'Rewrap reads everything on your phone, with no account, no ads and no subscription. Reading digital PDFs is free; the heavy work is a single purchase.'],
+          ['Is there a PDF reader with a dyslexia-friendly font?', 'Yes. Rewrap can show PDFs in a dyslexia-friendly font, with adjustable line and letter spacing and a reading ruler. For digital PDFs, all of this is free.'],
+          ['Can I convert a PDF to EPUB on my phone?', 'Yes — to EPUB, TXT or DOCX, with real chapters and cleaned text, without uploading the file. Converting is part of the one-time unlock, with a free 14-day trial.'],
           ['How do I see the original page?', 'At the top of the screen, the Original | Reflow switch chooses what you see: the page exactly as printed, or the text enlarged and re-laid out. Both views share the same controls. In Original, pinch to zoom into a table or a figure. If a single page is better left as printed — a cover, a plate, a diagram — “Book” offers “Show this page as the original”: that page stays as printed, remembered for next time, and still searchable.'],
           ['How do I start and stop the automatic scrolling?', 'Tap the page (or the big ▶ button) to start scrolling; tap again to pause. The speed is in “Aa”, on the Reading tab. While it scrolls, only the small page number stays on screen.'],
           ['How do I turn pages like in a printed book?', 'Open “Aa” and choose the horizontal arrows next to “Turn pages”. Then swipe left or right, or tap the left or right edge of the screen. The vertical arrows bring back continuous scrolling. The setting applies to both Original and Reflow.'],

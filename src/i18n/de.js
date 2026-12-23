@@ -1,7 +1,7 @@
 // Rewrap — Texte auf Deutsch. Die Struktur muss mit en.js übereinstimmen.
 // Die vollständige Datenschutzerklärung (pp_sections) bleibt auf Englisch: sie ist die maßgebliche Fassung.
 export default {
-    meta_title: 'Rewrap — PDFs lesen, wie kleine Bildschirme es verdienen',
+    meta_title: 'Rewrap: PDF-Reader, der Text an dein Handy anpasst',
     meta_desc: 'Rewrap ist ein PDF-Reader für Android und iPhone, gemacht für kleine Bildschirme. Der Text wird vergrößert und an Ort und Stelle neu umbrochen, nie seitwärts. 100 % auf deinem Telefon: keine Cloud, kein Konto, keine generative KI. Lesen funktioniert offline.',
 
     nav_features: 'Funktionen', nav_gallery: 'Demo', nav_pricing: 'Preis', nav_privacy: 'Datenschutz', nav_faq: 'Fragen',
@@ -114,13 +114,18 @@ export default {
           ['fileText', 'Dateien, die du wählst', 'Rewrap öffnet nur die Dateien, die du über die Dokumentenauswahl des Systems auswählst.'],
         ],
 
-    faq_eyebrow: 'Fragen', faq_title: 'Fragen & Kurzanleitung.', faq_sub: 'Dieselben Fragen, die auch die Anleitung in der App beantwortet — tippe auf eine, um die Antwort zu sehen.',
+    faq_eyebrow: 'Fragen', faq_title: 'Fragen & Kurzanleitung.', faq_sub: 'Tippe auf eine Frage, um die Antwort zu sehen.',
     faqs: [
           ['Ist Rewrap kostenlos?', 'Lesen ist für immer kostenlos: digitale PDFs, EPUB und TXT, umbrochen und vergrößert, mit allen Designs, Suche, Lesezeichen, deinen Markierungen, eigenen Notizen und Korrekturen. Eine einmalige Freischaltung ergänzt die schwere Arbeit — Scans erkennen, Kamera-Scanner, Vorlesen, Konvertieren in andere Formate und bereinigtes Lesen. Auf Android erhalten Neuinstallationen eine 14-tägige Testphase mit allem offen; auf dem iPhone startest du dieselbe 14-tägige Testphase selbst, unter Einstellungen → Rewrap Premium.'],
           ['Wo kann ich es herunterladen?', 'Auf Android bei Google Play. Auf dem iPhone ist Rewrap in der öffentlichen Beta über Apples TestFlight-App — nutze den Button „iPhone-Beta beitreten“ auf dieser Seite.'],
           ['Funktioniert es offline?', 'Ja. Das Lesen — einschließlich der Erkennung gescannter Bücher — läuft auf dem Telefon und funktioniert daher im Flugmodus.'],
           ['Welche Daten erhebt ihr?', 'Keine deiner Inhalte: Wir betreiben keinen Server und haben kein Kontosystem. Die genauen Details, einschließlich der einen Diagnose-Ausnahme auf Android, stehen in der Datenschutzerklärung.'],
           ['Welche Sprachen spricht es?', 'Die App hat 17 Oberflächensprachen, und diese Website gibt es in neun davon. Die Texterkennung deckt lateinische, griechische und kyrillische Schrift ab sowie Ungarisch mit korrektem ő und ű.'],
+          ['Wie lese ich ein PDF auf dem Handy, ohne zu zoomen und seitwärts zu scrollen?', 'Öffne es in Rewrap und wechsle zu Reflow. Der Text wird größer und bricht auf die Breite deines Bildschirms um, während Bilder und Tabellen an ihrem Platz bleiben. Bei digitalen PDFs ist das kostenlos.'],
+          ['Kann ich den Text in einem gescannten PDF vergrößern?', 'Ja. Rewrap erkennt die gescannten Seiten auf deinem Telefon, danach kannst du den Text wie in jedem anderen Buch vergrößern. Scans gehören zur einmaligen Freischaltung, mit kostenloser 14-tägiger Testphase.'],
+          ['Gibt es einen PDF-Reader, der offline funktioniert, ohne Konto und ohne Abo?', 'Rewrap liest alles auf deinem Telefon, ohne Konto, ohne Werbung und ohne Abo. Digitale PDFs zu lesen ist kostenlos; die schwere Arbeit ist ein einmaliger Kauf.'],
+          ['Gibt es einen PDF-Reader mit legasthenie-freundlicher Schrift?', 'Ja. Rewrap kann PDFs in einer legasthenie-freundlichen Schrift anzeigen, mit einstellbarem Zeilen- und Buchstabenabstand und einem Leselineal. Bei digitalen PDFs ist das alles kostenlos.'],
+          ['Kann ich ein PDF auf dem Handy in EPUB umwandeln?', 'Ja — in EPUB, TXT oder DOCX, mit echten Kapiteln und bereinigtem Text, ohne die Datei hochzuladen. Das Konvertieren gehört zur einmaligen Freischaltung, mit kostenloser 14-tägiger Testphase.'],
           ['Wie sehe ich die Originalseite?', 'Oben auf dem Bildschirm wählt der Schalter Original | Reflow, was du siehst: die Seite genau wie gedruckt oder den vergrößerten, neu umbrochenen Text. Beide Ansichten teilen dieselben Bedienelemente. Im Original zoomst du mit zwei Fingern in eine Tabelle oder Abbildung. Wenn eine einzelne Seite besser unverändert bleibt — ein Umschlag, eine Tafel, ein Diagramm — bietet „Buch“ „Diese Seite als Original zeigen“: Diese Seite bleibt wie gedruckt, wird für das nächste Mal gemerkt und bleibt durchsuchbar.'],
           ['Wie starte und stoppe ich das automatische Scrollen?', 'Tippe auf die Seite (oder den großen ▶-Button), um das Scrollen zu starten; tippe erneut zum Pausieren. Die Geschwindigkeit steht unter „Aa“ auf dem Reiter Lesen. Beim Scrollen bleibt nur die kleine Seitenzahl auf dem Bildschirm.'],
           ['Wie blättere ich wie in einem gedruckten Buch?', 'Öffne „Aa“ und wähle neben „Seiten umblättern“ die waagerechten Pfeile. Dann wischst du nach links oder rechts oder tippst auf den linken oder rechten Bildschirmrand. Die senkrechten Pfeile bringen das fortlaufende Scrollen zurück. Die Einstellung gilt für Original und Reflow.'],

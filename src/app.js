@@ -2,7 +2,9 @@
 import { translations, LANGS, detectLang, storeLang } from './i18n/index.js';
 
 const CONFIG = {
-  play: 'https://play.google.com/store/apps/details?id=com.rewrap.app',
+  // The referrer tag makes visits from this site show up as "website" in Play Console
+  // (Store listings → Acquire → UTM source).
+  play: 'https://play.google.com/store/apps/details?id=com.rewrap.app&referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dhomepage',
   // Public iPhone beta. When the App Store release lands, point this at
   // https://apps.apple.com/app/id6821711498 and update cta_ios / hero_note in every language.
   ios: 'https://testflight.apple.com/join/cNFZfETe',

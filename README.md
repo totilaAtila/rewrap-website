@@ -4,7 +4,7 @@ Landing page and privacy policy for **Rewrap**, a PDF reader for Android and iPh
 Live at **https://rewrap-pdf.vercel.app**
 
 Same architecture as the Arise site: static **HTML + CSS + vanilla JS (ES modules)**, no
-framework, no build step, no tracking.
+framework, no tracking. One manual step: after changing any copy, prerender (see below).
 
 ## Layout
 
@@ -14,6 +14,7 @@ src/styles.css      all styles; three themes via [data-theme]: dark (Night), sep
 src/app.js          i18n, theme, language, routing, gallery, FAQ, pricing, scroll indicator
 src/i18n/index.js   language list, detection, translations map
 src/i18n/<code>.js  copy for one language — en.js is the source of truth for structure
+tools/prerender.mjs writes the English copy and JSON-LD into index.html
 assets/             brand icon + screenshots
 hero.jpg/.webp      Original-vs-Reflow banner (also the og:image — keep the URL stable)
 vercel.json         rewrites /privacy, /privacy/ and /privacy-policy to index.html
@@ -30,6 +31,19 @@ to `index.html`, as Vercel does:
 ```
 npx serve .   # or: python3 -m http.server 8000  (then open /?lang=ro; /privacy needs the rewrite)
 ```
+
+## Prerendering — run after every copy change
+
+Most AI crawlers (ChatGPT, Claude, Perplexity) do not run JavaScript, so `index.html` carries the
+full English text and the JSON-LD. `src/app.js` re-renders the same markup in the visitor's
+language on load. After editing `en.js`, `app.js` or the markup:
+
+```
+npm install --no-save jsdom   # first time only; Node 22+
+node tools/prerender.mjs
+```
+
+Commit the resulting `index.html`. The support e-mail is deliberately left out of it.
 
 ## Behaviour
 

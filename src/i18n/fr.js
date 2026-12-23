@@ -1,7 +1,7 @@
 // Rewrap — textes en français. La structure doit rester identique à en.js.
 // La politique de confidentialité complète (pp_sections) reste en anglais : c’est la version de référence.
 export default {
-    meta_title: 'Rewrap — lisez vos PDF comme les petits écrans le méritent',
+    meta_title: 'Rewrap : lecteur PDF qui adapte le texte à votre téléphone',
     meta_desc: 'Rewrap est un lecteur de PDF pour Android et iPhone, conçu pour les petits écrans. Le texte est agrandi et remis en page sur place, jamais sur le côté. 100 % sur votre téléphone : pas de cloud, pas de compte, pas d’IA générative. La lecture fonctionne hors ligne.',
 
     nav_features: 'Fonctions', nav_gallery: 'Démo', nav_pricing: 'Tarif', nav_privacy: 'Confidentialité', nav_faq: 'Questions',
@@ -114,13 +114,18 @@ export default {
           ['fileText', 'Les fichiers que vous choisissez', 'Rewrap n’ouvre que les fichiers que vous choisissez via le sélecteur de documents du système.'],
         ],
 
-    faq_eyebrow: 'Questions', faq_title: 'Questions et guide rapide.', faq_sub: 'Les mêmes questions que le guide intégré à l’application — touchez-en une pour voir la réponse.',
+    faq_eyebrow: 'Questions', faq_title: 'Questions et guide rapide.', faq_sub: 'Touchez une question pour voir la réponse.',
     faqs: [
           ['Rewrap est-il gratuit ?', 'La lecture est gratuite pour toujours : PDF numériques, EPUB et TXT, remis en page et agrandis, avec tous les thèmes, la recherche, les signets, vos surlignages, vos propres notes et vos corrections. Un déverrouillage unique ajoute le gros travail — reconnaissance des scans, scanner par caméra, lecture à voix haute, conversion vers d’autres formats et lecture épurée. Sur Android, les nouvelles installations ont un essai de 14 jours avec tout ouvert ; sur iPhone, vous lancez vous-même le même essai de 14 jours, depuis Paramètres → Rewrap Premium.'],
           ['Où puis-je le télécharger ?', 'Sur Android, depuis Google Play. Sur iPhone, Rewrap est en bêta publique via l’application TestFlight d’Apple — utilisez le bouton « Rejoindre la bêta iPhone » de cette page.'],
           ['Fonctionne-t-il hors ligne ?', 'Oui. La lecture — y compris la reconnaissance des livres scannés — se fait sur le téléphone, donc elle marche en mode avion.'],
           ['Quelles données collectez-vous ?', 'Rien de votre contenu : nous n’avons aucun serveur ni système de comptes. Les détails exacts, y compris l’unique exception de diagnostic sur Android, sont dans la politique de confidentialité.'],
           ['Quelles langues parle-t-il ?', 'L’application a 17 langues d’interface, et ce site existe en neuf d’entre elles. La reconnaissance du texte couvre les écritures latine, grecque et cyrillique, ainsi que le hongrois avec ő et ű corrects.'],
+          ['Comment lire un PDF sur mon téléphone sans zoomer ni défiler sur le côté ?', 'Ouvrez-le dans Rewrap et passez en Reflow. Le texte s’agrandit et s’adapte à la largeur de l’écran, tandis que les images et les tableaux restent en place. Pour les PDF numériques, c’est gratuit.'],
+          ['Puis-je agrandir le texte d’un PDF scanné ?', 'Oui. Rewrap reconnaît les pages scannées sur votre téléphone, puis vous agrandissez le texte comme dans n’importe quel autre livre. Les scans font partie du déverrouillage unique, avec un essai gratuit de 14 jours.'],
+          ['Existe-t-il un lecteur PDF hors ligne, sans compte ni abonnement ?', 'Rewrap lit tout sur votre téléphone, sans compte, sans publicité et sans abonnement. La lecture des PDF numériques est gratuite ; le gros travail se débloque par un achat unique.'],
+          ['Existe-t-il un lecteur PDF avec une police adaptée à la dyslexie ?', 'Oui. Rewrap peut afficher les PDF dans une police adaptée à la dyslexie, avec un interligne et un espacement des lettres réglables et une règle de lecture. Pour les PDF numériques, tout cela est gratuit.'],
+          ['Puis-je convertir un PDF en EPUB sur mon téléphone ?', 'Oui — en EPUB, TXT ou DOCX, avec de vrais chapitres et un texte nettoyé, sans envoyer le fichier. La conversion fait partie du déverrouillage unique, avec un essai gratuit de 14 jours.'],
           ['Comment voir la page d’origine ?', 'En haut de l’écran, le bouton Original | Reflow choisit ce que vous voyez : la page exactement comme imprimée, ou le texte agrandi et remis en page. Les deux vues partagent les mêmes commandes. En Original, pincez pour zoomer sur un tableau ou une figure. Si une page seule vaut mieux telle qu’imprimée — une couverture, une planche, un schéma — « Livre » propose « Afficher cette page comme l’original » : cette page reste telle qu’imprimée, mémorisée pour la prochaine fois, et reste interrogeable par la recherche.'],
           ['Comment démarrer et arrêter le défilement automatique ?', 'Touchez la page (ou le grand bouton ▶) pour démarrer le défilement ; touchez à nouveau pour mettre en pause. La vitesse se règle dans « Aa », onglet Lecture. Pendant le défilement, seul le petit numéro de page reste à l’écran.'],
           ['Comment tourner les pages comme dans un livre imprimé ?', 'Ouvrez « Aa » et choisissez les flèches horizontales à côté de « Tourner les pages ». Ensuite, balayez vers la gauche ou la droite, ou touchez le bord gauche ou droit de l’écran. Les flèches verticales ramènent le défilement continu. Le réglage s’applique à Original comme à Reflow.'],

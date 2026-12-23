@@ -1,7 +1,7 @@
 // Rewrap — copy în română. Structura trebuie să rămână identică cu en.js.
 // Politica de confidențialitate completă (pp_sections) rămâne în engleză: e versiunea de referință.
 export default {
-    meta_title: 'Rewrap — citește PDF-uri așa cum merită ecranele mici',
+    meta_title: 'Rewrap: cititor PDF care reașază textul pe ecranul telefonului',
     meta_desc: 'Rewrap este un cititor de PDF pentru Android și iPhone, făcut pentru ecrane mici. Textul este mărit și reașezat pe loc, niciodată în lateral. 100% pe telefonul tău: fără cloud, fără cont, fără IA generativă. Citirea merge offline.',
 
     nav_features: 'Funcții', nav_gallery: 'Demo', nav_pricing: 'Preț', nav_privacy: 'Confidențialitate', nav_faq: 'Întrebări',
@@ -114,13 +114,18 @@ export default {
           ['fileText', 'Fișiere alese de tine', 'Rewrap deschide doar fișierele pe care le alegi prin selectorul de documente al sistemului.'],
         ],
 
-    faq_eyebrow: 'Întrebări', faq_title: 'Întrebări și ghid rapid.', faq_sub: 'Aceleași întrebări la care răspunde ghidul din aplicație — atinge una ca să vezi răspunsul.',
+    faq_eyebrow: 'Întrebări', faq_title: 'Întrebări și ghid rapid.', faq_sub: 'Atinge o întrebare ca să vezi răspunsul.',
     faqs: [
           ['Este Rewrap gratuit?', 'Citirea e gratuită pentru totdeauna: PDF-uri digitale, EPUB și TXT, reașezate și mărite, cu toate temele, căutarea, semnele de carte, evidențierile, propriile notițe și corecturile. O deblocare unică adaugă munca grea — recunoașterea scanurilor, scanerul cu camera, citirea cu voce tare, conversia în alte formate și citirea curată. Pe Android, instalările noi primesc o probă de 14 zile cu totul deschis; pe iPhone, aceeași probă de 14 zile o pornești tu, din Setări → Rewrap Premium.'],
           ['De unde îl pot descărca?', 'Pe Android, din Google Play. Pe iPhone, Rewrap este în beta publică prin aplicația Apple TestFlight — folosește butonul „Intră în beta pentru iPhone” de pe această pagină.'],
           ['Funcționează offline?', 'Da. Citirea — inclusiv recunoașterea cărților scanate — rulează pe telefon, deci merge în modul avion.'],
           ['Ce date colectați?', 'Nimic din conținutul tău: nu avem server și nu avem sistem de conturi. În politica de confidențialitate găsești detaliile exacte, inclusiv singura excepție de diagnostic de pe Android.'],
           ['În ce limbi vorbește?', 'Aplicația are 17 limbi de interfață, iar acest site este disponibil în nouă dintre ele. Recunoașterea textului acoperă scripturile latin, grec și chirilic, plus maghiara cu ő și ű corecte.'],
+          ['Cum citesc un PDF pe telefon fără să măresc și să derulez în lateral?', 'Deschide-l în Rewrap și treci pe Reflow. Textul se mărește și se reașază pe lățimea ecranului, iar imaginile și tabelele rămân la locul lor. Pentru PDF-urile digitale, e gratuit.'],
+          ['Pot mări textul într-un PDF scanat?', 'Da. Rewrap recunoaște paginile scanate pe telefon, apoi poți mări textul ca în orice altă carte. Scanurile fac parte din deblocarea unică, cu o probă gratuită de 14 zile.'],
+          ['Există un cititor PDF care merge offline, fără cont și fără abonament?', 'Rewrap citește totul pe telefon, fără cont, fără reclame și fără abonament. Citirea PDF-urilor digitale e gratuită; munca grea se deblochează printr-o singură cumpărare.'],
+          ['Există un cititor PDF cu un font prietenos cu dislexia?', 'Da. Rewrap poate afișa PDF-uri cu un font prietenos cu dislexia, cu spațiere reglabilă între rânduri și litere și cu o riglă de citit. Pentru PDF-urile digitale, toate acestea sunt gratuite.'],
+          ['Pot converti un PDF în EPUB pe telefon?', 'Da — în EPUB, TXT sau DOCX, cu capitole reale și text curățat, fără să încarci fișierul nicăieri. Conversia face parte din deblocarea unică, cu o probă gratuită de 14 zile.'],
           ['Cum văd pagina originală?', 'Sus pe ecran, comutatorul Original | Reflow alege ce vezi: pagina exact ca în tipar sau textul mărit și reașezat. Ambele moduri au aceleași comenzi. În Original, ciupește cu două degete ca să mărești un tabel sau o figură. Dacă o singură pagină e mai bine lăsată ca în tipar — o copertă, o planșă, o diagramă — „Cartea” oferă „Arată această pagină ca originalul”: pagina rămâne ca în tipar, reținută pentru data viitoare, și rămâne căutabilă.'],
           ['Cum pornesc și opresc derularea automată?', 'Atinge pagina (sau butonul mare ▶) ca să înceapă derularea; atinge din nou ca să o pui pe pauză. Viteza e în „Aa”, pe fila Citire. În timpul derulării, pe ecran rămâne doar numărul mic al paginii.'],
           ['Cum întorc paginile ca într-o carte tipărită?', 'Deschide „Aa” și alege săgețile orizontale de lângă „Întoarce paginile”. Apoi trage cu degetul la stânga sau la dreapta, sau atinge marginea din stânga ori din dreapta a ecranului. Săgețile verticale readuc derularea continuă. Setarea se aplică și în Original, și în Reflow.'],

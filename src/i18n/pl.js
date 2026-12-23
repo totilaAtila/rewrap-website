@@ -1,7 +1,7 @@
 // Rewrap — teksty po polsku. Struktura musi być identyczna jak w en.js.
 // Pełna polityka prywatności (pp_sections) pozostaje po angielsku: to wersja obowiązująca.
 export default {
-    meta_title: 'Rewrap — czytaj PDF-y tak, jak zasługują na to małe ekrany',
+    meta_title: 'Rewrap: czytnik PDF, który dopasowuje tekst do telefonu',
     meta_desc: 'Rewrap to czytnik PDF na Androida i iPhone’a, stworzony dla małych ekranów. Tekst jest powiększany i układany na nowo w miejscu, nigdy w bok. W 100% na Twoim telefonie: bez chmury, bez konta, bez generatywnej AI. Czytanie działa offline.',
 
     nav_features: 'Funkcje', nav_gallery: 'Demo', nav_pricing: 'Cena', nav_privacy: 'Prywatność', nav_faq: 'Pytania',
@@ -114,13 +114,18 @@ export default {
           ['fileText', 'Pliki, które wybierasz', 'Rewrap otwiera tylko pliki, które wskażesz przez systemowy wybierak dokumentów.'],
         ],
 
-    faq_eyebrow: 'Pytania', faq_title: 'Pytania i krótki przewodnik.', faq_sub: 'Te same pytania, na które odpowiada przewodnik w aplikacji — dotknij jednego, by zobaczyć odpowiedź.',
+    faq_eyebrow: 'Pytania', faq_title: 'Pytania i krótki przewodnik.', faq_sub: 'Dotknij pytania, by zobaczyć odpowiedź.',
     faqs: [
           ['Czy Rewrap jest darmowy?', 'Czytanie jest darmowe na zawsze: cyfrowe PDF-y, EPUB i TXT, ułożone na nowo i powiększone, ze wszystkimi motywami, wyszukiwaniem, zakładkami, Twoimi zakreśleniami, własnymi notatkami i poprawkami. Jednorazowe odblokowanie dodaje ciężką pracę — rozpoznawanie skanów, skaner aparatem, czytanie na głos, konwersję do innych formatów i czyste czytanie. Na Androidzie nowe instalacje dostają 14-dniowy okres próbny z wszystkim otwartym; na iPhonie ten sam 14-dniowy okres próbny uruchamiasz sam, w Ustawienia → Rewrap Premium.'],
           ['Gdzie mogę to pobrać?', 'Na Androidzie z Google Play. Na iPhonie Rewrap jest w publicznej becie przez aplikację Apple TestFlight — użyj przycisku „Dołącz do bety na iPhone’a” na tej stronie.'],
           ['Czy działa offline?', 'Tak. Czytanie — łącznie z rozpoznawaniem zeskanowanych książek — odbywa się na telefonie, więc działa w trybie samolotowym.'],
           ['Jakie dane zbieracie?', 'Żadnych z Twojej zawartości: nie prowadzimy serwera i nie mamy systemu kont. Dokładne szczegóły, w tym jedyny wyjątek diagnostyczny na Androidzie, są w polityce prywatności.'],
           ['W jakich językach mówi?', 'Aplikacja ma 17 języków interfejsu, a ta strona jest dostępna w dziewięciu z nich. Rozpoznawanie tekstu obejmuje pisma łacińskie, greckie i cyrylicę oraz węgierski z poprawnymi ő i ű.'],
+          ['Jak czytać PDF na telefonie bez powiększania i przewijania na boki?', 'Otwórz go w Rewrap i przełącz na Reflow. Tekst się powiększa i układa na szerokość ekranu, a obrazy i tabele zostają na swoim miejscu. W przypadku cyfrowych PDF-ów to nic nie kosztuje.'],
+          ['Czy mogę powiększyć tekst w zeskanowanym PDF-ie?', 'Tak. Rewrap rozpoznaje zeskanowane strony na telefonie, a potem powiększasz tekst jak w każdej innej książce. Skany są częścią jednorazowego odblokowania, z darmowym 14-dniowym okresem próbnym.'],
+          ['Czy jest czytnik PDF, który działa offline, bez konta i bez abonamentu?', 'Rewrap czyta wszystko na telefonie, bez konta, bez reklam i bez abonamentu. Czytanie cyfrowych PDF-ów jest darmowe; ciężka praca to jeden zakup.'],
+          ['Czy jest czytnik PDF z czcionką przyjazną dysleksji?', 'Tak. Rewrap potrafi wyświetlać PDF-y czcionką przyjazną dysleksji, z regulowanymi odstępami między wierszami i literami oraz linijką do czytania. W przypadku cyfrowych PDF-ów wszystko to jest darmowe.'],
+          ['Czy mogę przekonwertować PDF na EPUB na telefonie?', 'Tak — na EPUB, TXT lub DOCX, z prawdziwymi rozdziałami i oczyszczonym tekstem, bez wysyłania pliku. Konwersja jest częścią jednorazowego odblokowania, z darmowym 14-dniowym okresem próbnym.'],
           ['Jak zobaczyć oryginalną stronę?', 'U góry ekranu przełącznik Oryginał | Reflow wybiera, co widzisz: stronę dokładnie tak, jak wydrukowaną, albo tekst powiększony i ułożony na nowo. Oba widoki mają te same kontrolki. W Oryginale zbliż palcami, by powiększyć tabelę lub rysunek. Jeśli pojedyncza strona lepiej wygląda nietknięta — okładka, plansza, diagram — „Książka” oferuje „Pokaż tę stronę jako oryginał”: ta strona zostaje taka, jak wydrukowana, zapamiętana na następny raz i nadal przeszukiwalna.'],
           ['Jak włączyć i zatrzymać automatyczne przewijanie?', 'Dotknij strony (lub dużego przycisku ▶), by zacząć przewijanie; dotknij ponownie, by wstrzymać. Prędkość jest w „Aa”, na karcie Czytanie. Podczas przewijania na ekranie zostaje tylko mały numer strony.'],
           ['Jak przewracać strony jak w drukowanej książce?', 'Otwórz „Aa” i wybierz poziome strzałki obok „Przewracanie stron”. Potem przesuwaj palcem w lewo lub w prawo albo dotykaj lewej lub prawej krawędzi ekranu. Pionowe strzałki przywracają ciągłe przewijanie. Ustawienie dotyczy zarówno Oryginału, jak i Reflow.'],
