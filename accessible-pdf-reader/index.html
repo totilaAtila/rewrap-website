@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1118">
+<title>Accessible PDF reader: large text, dyslexia font | Rewrap</title>
+<meta name="description" content="Read PDFs with large text, a dyslexia-friendly font, wider spacing, a reading ruler, dark themes or a voice. On Android and iPhone, offline.">
+<link rel="canonical" href="https://rewrap-pdf.vercel.app/accessible-pdf-reader/">
+<meta property="og:title" content="An accessible PDF reader for your phone">
+<meta property="og:description" content="Read PDFs with large text, a dyslexia-friendly font, wider spacing, a reading ruler, dark themes or a voice. On Android and iPhone, offline.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rewrap-pdf.vercel.app/accessible-pdf-reader/">
+<meta property="og:image" content="https://rewrap-pdf.vercel.app/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/brand/favicon_64.png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="/src/styles.css?v=13">
+<script>
+// Set the theme before first paint so the page never flashes the wrong one.
+(function () {
+  try {
+    var t = localStorage.getItem('rewrap-theme');
+    if (t !== 'dark' && t !== 'sepia' && t !== 'light') {
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://rewrap-pdf.vercel.app/accessible-pdf-reader/","url":"https://rewrap-pdf.vercel.app/accessible-pdf-reader/","name":"An accessible PDF reader for your phone","description":"Read PDFs with large text, a dyslexia-friendly font, wider spacing, a reading ruler, dark themes or a voice. On Android and iPhone, offline.","inLanguage":"en","about":{"@id":"https://rewrap-pdf.vercel.app/#app"}},{"@type":"FAQPage","@id":"https://rewrap-pdf.vercel.app/accessible-pdf-reader/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Which of these are free?","acceptedAnswer":{"@type":"Answer","text":"For digital PDFs, EPUB and TXT: text size, spacing, the dyslexia-friendly font, the reading ruler and all the themes. Read aloud and recognizing scans are part of a one-time unlock, with a 14-day trial."}},{"@type":"Question","name":"Does the dyslexia-friendly font work in scanned books?","acceptedAnswer":{"@type":"Answer","text":"Yes. The text is recognized first, then set in the font you choose."}},{"@type":"Question","name":"Do my books leave the phone?","acceptedAnswer":{"@type":"Answer","text":"No. Rewrap has no account and no server of ours, and reading works offline."}}]}]}</script>
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="/"><img src="/assets/brand/icon_96.webp" width="36" height="36" alt=""><span>Rewrap</span></a>
+<nav class="guide-nav" aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a></nav>
+</header>
+<main class="guide">
+<h1 class="serif">An accessible PDF reader for your phone</h1>
+<p class="lead">Most PDF readers show the page as it was printed. Rewrap lays the text out again, so you can choose the size, the font, the spacing and the colours, or listen to it.</p>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.rewrap.app&referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Daccessible-pdf-reader">Get it on Google Play</a>
+<a class="btn btn-secondary" href="https://testflight.apple.com/join/cNFZfETe">Join the iPhone beta (TestFlight)</a>
+</div>
+<p class="note">Works offline. On iPhone, Rewrap is in public beta through Apple’s TestFlight app.</p>
+<div class="guide-shots" tabindex="0" role="group" aria-label="Screenshots">
+<figure><img src="/assets/guides/reflow.webp" width="540" height="1200" alt="The same page in Rewrap’s Reflow view: larger text, wrapped to the width of the phone." fetchpriority="high"><figcaption>Reflow: the same page, larger, same width.</figcaption></figure>
+<figure><img src="/assets/guides/settings.webp" width="540" height="1200" alt="The Aa panel in Rewrap: text size, line spacing, letter spacing and page colour." loading="lazy"><figcaption>Size, spacing and colour, under “Aa”.</figcaption></figure>
+<figure><img src="/assets/guides/night.webp" width="540" height="1200" alt="A book page in Rewrap’s Night theme." loading="lazy"><figcaption>Night theme, on the page itself.</figcaption></figure>
+<figure><img src="/assets/guides/read-aloud.webp" width="540" height="1200" alt="Rewrap reading aloud: the sentence and the spoken word are marked on the page." loading="lazy"><figcaption>Read aloud marks the spoken word.</figcaption></figure>
+</div>
+<section>
+<h2>If the text is too small</h2>
+<p>Make it larger and it wraps to the width of the screen, so you never scroll sideways. Rewrap remembers the size for each book.</p>
+</section>
+<section>
+<h2>If you have dyslexia</h2>
+<p>Choose the dyslexia-friendly font, widen the space between lines and letters, and turn on the reading ruler, which dims everything except the lines you are reading. Bionic bold marks the start of each word. People differ, so try them one at a time.</p>
+</section>
+<section>
+<h2>If bright pages tire your eyes</h2>
+<p>Sepia, Night and pure black change the colour of the real page too, while photos keep their colours. You can also build your own theme.</p>
+</section>
+<section>
+<h2>If you would rather listen</h2>
+<p>Read aloud uses the voices installed on your phone, in the language of the book. The spoken word is marked on the page, you choose the speed, and the voice continues with the screen off.</p>
+</section>
+<section>
+<h2>What Rewrap does not do</h2>
+<p>Rewrap is a reading app, not a screen reader, and it does not repair the accessibility tags inside a PDF. If you use TalkBack or VoiceOver, try the free version with one of your own books first.</p>
+</section>
+<section id="faq">
+<h2>Questions</h2>
+<h3>Which of these are free?</h3>
+<p>For digital PDFs, EPUB and TXT: text size, spacing, the dyslexia-friendly font, the reading ruler and all the themes. Read aloud and recognizing scans are part of a one-time unlock, with a 14-day trial.</p>
+<h3>Does the dyslexia-friendly font work in scanned books?</h3>
+<p>Yes. The text is recognized first, then set in the font you choose.</p>
+<h3>Do my books leave the phone?</h3>
+<p>No. Rewrap has no account and no server of ours, and reading works offline.</p>
+</section>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.rewrap.app&referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Daccessible-pdf-reader">Get it on Google Play</a>
+<a class="btn btn-secondary" href="https://testflight.apple.com/join/cNFZfETe">Join the iPhone beta (TestFlight)</a>
+</div>
+</main>
+<footer class="footer">
+<nav class="guide-more" aria-label="More">
+<a href="/">Rewrap home</a>
+<a href="/read-pdf-on-phone/">Read a PDF on your phone</a>
+<a href="/scanned-pdf-reader/">Read scanned PDFs</a>
+<a href="/privacy">Privacy policy</a>
+</nav>
+<p class="footer-marks">Screenshots from Rewrap on Android. Google Play is a trademark of Google LLC. iPhone and TestFlight are trademarks of Apple Inc.</p>
+</footer>
+</body></html>

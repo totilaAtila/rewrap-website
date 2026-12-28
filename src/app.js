@@ -196,7 +196,7 @@ const THEME_ICON = { dark: 'moon', sepia: 'bookOpen', light: 'sun' };
 function renderHeader() {
   const currentLang = LANGS.find((l) => l.code === state.lang) || LANGS[0];
   $('#lang-btn').innerHTML = `<span class="flag" aria-hidden="true">${currentLang.flag}</span> <span class="lang-code">${state.lang.toUpperCase()}</span> ${icon('chevronDown', 14)}`;
-  $('#lang-btn').setAttribute('aria-label', currentLang.label);
+  $('#lang-btn').setAttribute('aria-label', `${state.lang.toUpperCase()}, ${currentLang.label}`);
   $('#lang-menu').innerHTML = LANGS.map((l) =>
     `<a href="${homePath(l.code)}" data-lang="${l.code}" class="${l.code === state.lang ? 'active' : ''}" lang="${l.code}" hreflang="${l.code}">
       <span class="lang-left"><span class="flag" aria-hidden="true">${l.flag}</span><span class="lang-name">${l.label}</span></span>

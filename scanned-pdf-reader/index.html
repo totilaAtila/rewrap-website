@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1118">
+<title>Scanned PDF reader for Android and iPhone | Rewrap</title>
+<meta name="description" content="Make the text of a scanned PDF or a photographed page larger on your phone. Rewrap recognizes the page on the device, offline, and wraps the text to your screen.">
+<link rel="canonical" href="https://rewrap-pdf.vercel.app/scanned-pdf-reader/">
+<meta property="og:title" content="Read scanned PDFs with larger text">
+<meta property="og:description" content="Make the text of a scanned PDF or a photographed page larger on your phone. Rewrap recognizes the page on the device, offline, and wraps the text to your screen.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rewrap-pdf.vercel.app/scanned-pdf-reader/">
+<meta property="og:image" content="https://rewrap-pdf.vercel.app/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/brand/favicon_64.png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="/src/styles.css?v=13">
+<script>
+// Set the theme before first paint so the page never flashes the wrong one.
+(function () {
+  try {
+    var t = localStorage.getItem('rewrap-theme');
+    if (t !== 'dark' && t !== 'sepia' && t !== 'light') {
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://rewrap-pdf.vercel.app/scanned-pdf-reader/","url":"https://rewrap-pdf.vercel.app/scanned-pdf-reader/","name":"Read scanned PDFs with larger text","description":"Make the text of a scanned PDF or a photographed page larger on your phone. Rewrap recognizes the page on the device, offline, and wraps the text to your screen.","inLanguage":"en","about":{"@id":"https://rewrap-pdf.vercel.app/#app"}},{"@type":"FAQPage","@id":"https://rewrap-pdf.vercel.app/scanned-pdf-reader/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Are my scans uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. The pages are recognized on your phone, in airplane mode too. There is no account and no server of ours."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Recognizing scans and the camera scanner are part of a one-time unlock, with a 14-day trial and no subscription. On Android the trial starts by itself; on iPhone you start it from Settings. Pages you already recognized stay readable."}},{"@type":"Question","name":"Can I search in a scanned book?","acceptedAnswer":{"@type":"Answer","text":"Yes. Once the pages are recognized, you can search the book, highlight passages and write notes."}},{"@type":"Question","name":"Can I turn a scan into an EPUB?","acceptedAnswer":{"@type":"Answer","text":"Yes, into EPUB, TXT or DOCX, on the phone. Converting is part of the same unlock."}}]}]}</script>
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="/"><img src="/assets/brand/icon_96.webp" width="36" height="36" alt=""><span>Rewrap</span></a>
+<nav class="guide-nav" aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a></nav>
+</header>
+<main class="guide">
+<h1 class="serif">Read scanned PDFs with larger text</h1>
+<p class="lead">A scanned book is a set of pictures, so most readers can only zoom into it. Rewrap recognizes the words on your phone, then enlarges them and wraps them to your screen.</p>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.rewrap.app&referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dscanned-pdf-reader">Get it on Google Play</a>
+<a class="btn btn-secondary" href="https://testflight.apple.com/join/cNFZfETe">Join the iPhone beta (TestFlight)</a>
+</div>
+<p class="note">Works offline. On iPhone, Rewrap is in public beta through Apple’s TestFlight app.</p>
+<div class="guide-shots" tabindex="0" role="group" aria-label="Screenshots">
+<figure><img src="/assets/guides/original.webp" width="540" height="1200" alt="A scanned book page in Rewrap, shown as the original: the whole page fits the screen, in small print." fetchpriority="high"><figcaption>Original: the page as printed.</figcaption></figure>
+<figure><img src="/assets/guides/reflow.webp" width="540" height="1200" alt="The same page in Rewrap’s Reflow view: larger text, wrapped to the width of the phone." loading="lazy"><figcaption>Reflow: the same page, larger, same width.</figcaption></figure>
+<figure><img src="/assets/guides/scan-crop.webp" width="540" height="1200" alt="Rewrap’s camera scanner finding the four corners of a photographed book page." loading="lazy"><figcaption>The scanner finds the edges of the page.</figcaption></figure>
+<figure><img src="/assets/guides/scan-result.webp" width="540" height="1200" alt="The photographed page after Rewrap straightened and cleaned it." loading="lazy"><figcaption>The page, straightened and cleaned.</figcaption></figure>
+</div>
+<section>
+<h2>How to read a scanned PDF</h2>
+<ol class="guide-list"><li>Open the PDF in Rewrap.</li><li>Tap “Reflow”. The pages are recognized on the phone as you read.</li><li>Tap “Aa” to choose the text size and the spacing.</li><li>If a word was read wrong, correct it once. The fix can apply to the whole book.</li></ol>
+</section>
+<section>
+<h2>The printed letters stay</h2>
+<p>Rewrap can cut the letters from the scanned page and draw them larger, instead of replacing them with a phone font. Old typefaces and accents stay as printed. You can switch this off and use another font.</p>
+</section>
+<section>
+<h2>Photos and paper books</h2>
+<p>The camera scanner straightens pages photographed at an angle and splits double pages. You can also open one photo, or a whole folder of photos as one book.</p>
+</section>
+<section>
+<h2>Which languages are recognized</h2>
+<p>Recognition works offline for languages in the Latin alphabet, for Greek, and for Russian, Ukrainian, Bulgarian and Serbian in Cyrillic. Hungarian keeps its ő and ű. Arabic, Hebrew and Thai are not supported.</p>
+</section>
+<section>
+<h2>What to expect</h2>
+<p>Recognition is not perfect. A faint, crooked or handwritten page can come out with errors, and a picture of the page stays available under “Original”. For anything where each word matters, check the original page.</p>
+</section>
+<section id="faq">
+<h2>Questions</h2>
+<h3>Are my scans uploaded?</h3>
+<p>No. The pages are recognized on your phone, in airplane mode too. There is no account and no server of ours.</p>
+<h3>Is it free?</h3>
+<p>Recognizing scans and the camera scanner are part of a one-time unlock, with a 14-day trial and no subscription. On Android the trial starts by itself; on iPhone you start it from Settings. Pages you already recognized stay readable.</p>
+<h3>Can I search in a scanned book?</h3>
+<p>Yes. Once the pages are recognized, you can search the book, highlight passages and write notes.</p>
+<h3>Can I turn a scan into an EPUB?</h3>
+<p>Yes, into EPUB, TXT or DOCX, on the phone. Converting is part of the same unlock.</p>
+</section>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.rewrap.app&referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dscanned-pdf-reader">Get it on Google Play</a>
+<a class="btn btn-secondary" href="https://testflight.apple.com/join/cNFZfETe">Join the iPhone beta (TestFlight)</a>
+</div>
+</main>
+<footer class="footer">
+<nav class="guide-more" aria-label="More">
+<a href="/">Rewrap home</a>
+<a href="/read-pdf-on-phone/">Read a PDF on your phone</a>
+<a href="/accessible-pdf-reader/">Large text and dyslexia</a>
+<a href="/privacy">Privacy policy</a>
+</nav>
+<p class="footer-marks">Screenshots from Rewrap on Android. Google Play is a trademark of Google LLC. iPhone and TestFlight are trademarks of Apple Inc.</p>
+</footer>
+</body></html>

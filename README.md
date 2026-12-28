@@ -18,6 +18,10 @@ src/i18n/<code>.js  copy for one language — en.js is the source of truth for s
 tools/prerender.mjs writes the finished pages (see Prerendering)
 assets/             brand icon + screenshots
 hero.jpg/.webp      Original-vs-Reflow banner (also the og:image — keep the URL stable)
+tools/guides.mjs    the English guide pages (/read-pdf-on-phone/ ...): their text and markup
+read-pdf-on-phone/, scanned-pdf-reader/, accessible-pdf-reader/
+                    generated from it (do not edit by hand)
+assets/fonts/       Newsreader and Hanken Grotesk, served from here (OFL 1.1)
 ro/, de/, hu/ ...   generated: the home page in each language (do not edit by hand)
 privacy.html        generated: the policy (do not edit by hand)
 vercel.json         serves privacy.html at /privacy, /privacy/ and /privacy-policy

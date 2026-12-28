@@ -7,6 +7,7 @@
 //   npm install --no-save jsdom && node tools/prerender.mjs
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { JSDOM } from 'jsdom';
+import { GUIDES, guideLinks, guidePage } from './guides.mjs';
 import { LANGS, homePath, translations } from '../src/i18n/index.js';
 
 const SITE = 'https://rewrap-pdf.vercel.app';
@@ -74,6 +75,10 @@ async function render(page, lang) {
 
   document.querySelector('#app-demo-iframe').setAttribute('src', `/demo/index.html?v=14&lang=${lang}`);
 
+  // The guides exist only in English, so only the English pages link to them.
+  const guides = document.querySelector('#guides');
+  if (lang === 'en') guides.innerHTML = `\n${guideLinks()}\n`; else guides.remove();
+
   // Head: one canonical address per page, and the language versions pointing at each other.
   document.querySelectorAll('[data-prerender]').forEach((el) => {
     if (el.nextSibling && el.nextSibling.nodeType === 3) el.nextSibling.remove(); // its line break
@@ -113,6 +118,12 @@ const files = {};
 for (const { code } of LANGS) files[code === 'en' ? 'index.html' : `${code}/index.html`] = await render('home', code);
 files['privacy.html'] = await render('privacy', 'en');
 
+// The guides share the icons, fonts, stylesheet and theme script with the home page.
+const head = template.slice(template.indexOf('<link rel="icon"'), template.indexOf('</head>'))
+  .replace(/<title>.*?<\/title>\n?/s, '')
+  .replace(/<(link|meta|script)[^>]*data-prerender[^>]*>([^<]*<\/script>)?\n?/g, '').trim();
+for (const g of GUIDES) files[`${g.slug}/index.html`] = guidePage(g, head);
+
 const today = new Date().toISOString().slice(0, 10);
 const old = readFileSync(new URL('sitemap.xml', root), 'utf8');
 const alternates = [...LANGS.map((l) => [l.code, homePath(l.code)]), ['x-default', '/']]
@@ -127,6 +138,7 @@ const entry = (file, path, links) => {
 };
 const urls = LANGS.map((l) => entry(l.code === 'en' ? 'index.html' : `${l.code}/index.html`, homePath(l.code), alternates));
 urls.push(entry('privacy.html', '/privacy'));
+for (const g of GUIDES) urls.push(entry(`${g.slug}/index.html`, `/${g.slug}/`));
 
 for (const [file, html] of Object.entries(files)) {
   mkdirSync(new URL('.', new URL(file, root)), { recursive: true });
