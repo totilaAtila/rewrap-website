@@ -4,7 +4,7 @@ Landing page and privacy policy for **Rewrap**, a PDF reader for Android and iPh
 Live at **https://rewrap-pdf.vercel.app**
 
 Same architecture as the Arise site: static **HTML + CSS + vanilla JS (ES modules)**, no
-framework, no tracking. One manual step: after changing any copy, prerender (see below).
+framework. Visits are counted by Vercel Web Analytics (anonymous, no cookies). One manual step: after changing any copy, prerender (see below).
 
 ## Layout
 
