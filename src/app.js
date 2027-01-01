@@ -8,8 +8,9 @@ const CONFIG = {
   // Public iPhone beta. When the App Store release lands, point this at
   // https://apps.apple.com/app/id6821711498 and update cta_ios / hero_note in every language.
   ios: 'https://testflight.apple.com/join/cNFZfETe',
-  // Presentation clip (unlisted on our YouTube channel). Also the Video field of the Play listing.
-  video: 'RJlpmHSYgL4',
+  // Long presentation clip (unlisted on our YouTube channel), shown on this site only.
+  // The Play listing uses a different, shorter one: RJlpmHSYgL4. Keep both on YouTube.
+  video: 'Rg2F5oy7bV0',
   // Assembled at runtime so the address is not sitting in the source as plain text.
   email: ['rewrapapp', 'gmail.com'].join('@'),
   updated: '2026-10-23',
