@@ -100,8 +100,8 @@ export default {
                   'Everything you already recognized or converted stays readable',
                 ]],
         ],
-    pricing_trial_a: '14 days, everything unlocked.', pricing_trial_b: 'New installs on Android start with a full-access trial — try it on your own books. The app tells you a few days before it ends; after that, reading stays free.',
-    pricing_ios: 'On iPhone, Apple’s rules ask that you start the 14-day trial yourself: open Settings → Rewrap Premium and tap “Start the free 14-day trial”. Nothing is charged, and after the 14 days reading stays free. In the TestFlight beta, the unlock costs nothing either.',
+    pricing_trial_a: '14 days, everything unlocked.', pricing_trial_b: 'You start the trial yourself, on Android and on iPhone alike: tap one of these features, or open Settings → Rewrap Premium, and choose “Start the free 14-day trial”. Nothing is charged. The app tells you a few days before it ends; after that, reading stays free.',
+    pricing_ios: 'On iPhone, Rewrap is in public beta through TestFlight, where the unlock costs nothing.',
     pricing_store: 'The unlock is bought in the store of the phone you use. Rewrap has no account and no server, so an unlock bought on Android does not carry over to iPhone, or the other way round.',
 
     privacy_eyebrow: 'Privacy', privacy_title: 'Private by default.', privacy_sub: 'Your books never leave your phone.',
@@ -117,7 +117,7 @@ export default {
 
     faq_eyebrow: 'Questions', faq_title: 'Questions & quick guide.', faq_sub: 'Tap a question to see the answer.',
     faqs: [
-          ['Is Rewrap free?', 'Reading is free forever: digital PDFs, EPUB and TXT, reflowed and enlarged, with all the themes, search, bookmarks, your highlights, your own notes and your corrections. A one-time unlock adds the heavy work — recognizing scans, the camera scanner, read aloud, converting to other formats and clean reading. On Android, new installs get a 14-day trial with everything open; on iPhone, you start the same 14-day trial yourself, from Settings → Rewrap Premium.'],
+          ['Is Rewrap free?', 'Reading is free forever: digital PDFs, EPUB and TXT, reflowed and enlarged, with all the themes, search, bookmarks, your highlights, your own notes and your corrections. A one-time unlock adds the heavy work — recognizing scans, the camera scanner, read aloud, converting to other formats and clean reading. The free 14-day trial, with everything open, starts only when you choose to start it, on Android and on iPhone alike.'],
           ['What is Rewrap not for?', 'Rewrap is made for reading: books, articles, courses, manuals. It is not a PDF editor: it does not change the original file, fill in forms or sign documents. For contracts, official forms and any document where the exact wording or layout matters, rely on the original file and a dedicated PDF editor — Reflow re-lays out the page, and text recognized from a scan can contain errors.'],
           ['Where can I download it?', 'On Android, from Google Play. On iPhone, Rewrap is in public beta through Apple’s TestFlight app — use the “Join the iPhone beta” button on this page.'],
           ['Does it work offline?', 'Yes. Reading — including recognizing scanned books — runs on the phone, so it works in airplane mode.'],

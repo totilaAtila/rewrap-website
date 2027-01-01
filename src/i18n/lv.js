@@ -100,8 +100,8 @@ export default {
                   'Viss, ko jau esi atpazinis vai konvertējis, paliek lasāms',
                 ]],
         ],
-    pricing_trial_a: '14 dienas, viss atbloķēts.', pricing_trial_b: 'Jaunas Android instalācijas sākas ar izmēģinājumu ar pilnu piekļuvi — izmēģini to uz savām grāmatām. Lietotne paziņo dažas dienas pirms beigām; pēc tam lasīšana paliek bez maksas.',
-    pricing_ios: 'iPhone ierīcēs Apple noteikumi prasa, lai 14 dienu izmēģinājumu sāktu tu pats: atver Iestatījumi → Rewrap Premium un pieskaries „Sākt bezmaksas 14 dienu izmēģinājumu”. Nekas netiek iekasēts, un pēc 14 dienām lasīšana paliek bez maksas. TestFlight beta versijā arī atbloķēšana neko nemaksā.',
+    pricing_trial_a: '14 dienas, viss atbloķēts.', pricing_trial_b: 'Izmēģinājumu sāc tu pats, gan Android, gan iPhone ierīcēs: pieskaries kādai no šīm funkcijām vai atver Iestatījumi → Rewrap Premium un izvēlies „Sākt bezmaksas 14 dienu izmēģinājumu”. Nekas netiek iekasēts. Lietotne paziņo dažas dienas pirms beigām; pēc tam lasīšana paliek bez maksas.',
+    pricing_ios: 'iPhone ierīcēs Rewrap ir publiskā beta versijā, izmantojot TestFlight, kur atbloķēšana neko nemaksā.',
     pricing_store: 'Atbloķēšanu pērk tā tālruņa veikalā, kuru izmanto. Rewrap nav konta un servera, tāpēc Android ierīcē pirkta atbloķēšana nepāriet uz iPhone, un otrādi.',
 
     privacy_eyebrow: 'Privātums', privacy_title: 'Privāts pēc noklusējuma.', privacy_sub: 'Tavas grāmatas nekad neatstāj tālruni.',
@@ -117,7 +117,7 @@ export default {
 
     faq_eyebrow: 'Jautājumi', faq_title: 'Jautājumi un īsā rokasgrāmata.', faq_sub: 'Pieskaries jautājumam, lai redzētu atbildi.',
     faqs: [
-          ['Vai Rewrap ir bezmaksas?', 'Lasīšana ir bezmaksas uz visiem laikiem: digitālie PDF, EPUB un TXT, pārkārtoti un palielināti, ar visām tēmām, meklēšanu, grāmatzīmēm, taviem izcēlumiem, savām piezīmēm un labojumiem. Vienreizēja atbloķēšana pievieno smago darbu — skenējumu atpazīšanu, kameras skeneri, lasīšanu skaļi, konvertēšanu uz citiem formātiem un tīro lasīšanu. Android ierīcēs jaunas instalācijas saņem 14 dienu izmēģinājumu ar visu atvērtu; iPhone ierīcēs to pašu 14 dienu izmēģinājumu sāc pats, sadaļā Iestatījumi → Rewrap Premium.'],
+          ['Vai Rewrap ir bezmaksas?', 'Lasīšana ir bezmaksas uz visiem laikiem: digitālie PDF, EPUB un TXT, pārkārtoti un palielināti, ar visām tēmām, meklēšanu, grāmatzīmēm, taviem izcēlumiem, savām piezīmēm un labojumiem. Vienreizēja atbloķēšana pievieno smago darbu — skenējumu atpazīšanu, kameras skeneri, lasīšanu skaļi, konvertēšanu uz citiem formātiem un tīro lasīšanu. Bezmaksas 14 dienu izmēģinājums ar visu atvērtu sākas tikai tad, kad tu pats to sāc, gan Android, gan iPhone ierīcēs.'],
           ['Kam Rewrap nav paredzēts?', 'Rewrap ir radīts lasīšanai: grāmatām, rakstiem, mācību materiāliem, rokasgrāmatām. Tas nav PDF redaktors: tas nemaina oriģinālo failu, neaizpilda veidlapas un neparaksta dokumentus. Līgumiem, oficiālām veidlapām un visiem dokumentiem, kuros svarīgs precīzs teksts vai izkārtojums, paļaujies uz oriģinālo failu un atsevišķu PDF redaktoru — Reflow pārkārto lappusi, un no skenējuma atpazītajā tekstā var būt kļūdas.'],
           ['Kur to var lejupielādēt?', 'Android ierīcēs — Google Play. iPhone ierīcēs Rewrap ir publiskā beta versijā, izmantojot Apple lietotni TestFlight — izmanto šīs lapas pogu „Pievienoties iPhone beta”.'],
           ['Vai tas darbojas bezsaistē?', 'Jā. Lasīšana — ieskaitot skenēto grāmatu atpazīšanu — notiek tālrunī, tāpēc darbojas lidojuma režīmā.'],

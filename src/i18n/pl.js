@@ -100,8 +100,8 @@ export default {
                   'Wszystko, co już rozpoznałeś lub przekonwertowałeś, zostaje czytelne',
                 ]],
         ],
-    pricing_trial_a: '14 dni, wszystko odblokowane.', pricing_trial_b: 'Nowe instalacje na Androidzie zaczynają od okresu próbnego z pełnym dostępem — wypróbuj na własnych książkach. Aplikacja uprzedza na kilka dni przed końcem; potem czytanie zostaje darmowe.',
-    pricing_ios: 'Na iPhonie zasady Apple wymagają, żebyś sam uruchomił 14-dniowy okres próbny: otwórz Ustawienia → Rewrap Premium i dotknij „Rozpocznij bezpłatny 14-dniowy okres próbny”. Nic nie jest pobierane, a po 14 dniach czytanie zostaje darmowe. W becie TestFlight odblokowanie też nic nie kosztuje.',
+    pricing_trial_a: '14 dni, wszystko odblokowane.', pricing_trial_b: 'Okres próbny uruchamiasz samodzielnie, tak samo na Androidzie i na iPhonie: dotknij jednej z tych funkcji albo otwórz Ustawienia → Rewrap Premium i wybierz „Rozpocznij bezpłatny 14-dniowy okres próbny”. Nic nie jest pobierane. Aplikacja uprzedza na kilka dni przed końcem; potem czytanie zostaje darmowe.',
+    pricing_ios: 'Na iPhonie Rewrap jest w publicznej becie przez TestFlight, gdzie odblokowanie nic nie kosztuje.',
     pricing_store: 'Odblokowanie kupuje się w sklepie telefonu, z którego korzystasz. Rewrap nie ma konta ani serwera, więc odblokowanie kupione na Androidzie nie przenosi się na iPhone’a, ani odwrotnie.',
 
     privacy_eyebrow: 'Prywatność', privacy_title: 'Prywatny od początku.', privacy_sub: 'Twoje książki nigdy nie opuszczają telefonu.',
@@ -117,7 +117,7 @@ export default {
 
     faq_eyebrow: 'Pytania', faq_title: 'Pytania i krótki przewodnik.', faq_sub: 'Dotknij pytania, by zobaczyć odpowiedź.',
     faqs: [
-          ['Czy Rewrap jest darmowy?', 'Czytanie jest darmowe na zawsze: cyfrowe PDF-y, EPUB i TXT, ułożone na nowo i powiększone, ze wszystkimi motywami, wyszukiwaniem, zakładkami, Twoimi zakreśleniami, własnymi notatkami i poprawkami. Jednorazowe odblokowanie dodaje ciężką pracę — rozpoznawanie skanów, skaner aparatem, czytanie na głos, konwersję do innych formatów i czyste czytanie. Na Androidzie nowe instalacje dostają 14-dniowy okres próbny z wszystkim otwartym; na iPhonie ten sam 14-dniowy okres próbny uruchamiasz sam, w Ustawienia → Rewrap Premium.'],
+          ['Czy Rewrap jest darmowy?', 'Czytanie jest darmowe na zawsze: cyfrowe PDF-y, EPUB i TXT, ułożone na nowo i powiększone, ze wszystkimi motywami, wyszukiwaniem, zakładkami, Twoimi zakreśleniami, własnymi notatkami i poprawkami. Jednorazowe odblokowanie dodaje ciężką pracę — rozpoznawanie skanów, skaner aparatem, czytanie na głos, konwersję do innych formatów i czyste czytanie. Bezpłatny 14-dniowy okres próbny, z wszystkim otwartym, zaczyna się dopiero wtedy, gdy sam go uruchomisz, tak samo na Androidzie i na iPhonie.'],
           ['Do czego Rewrap się nie nadaje?', 'Rewrap służy do czytania: książek, artykułów, materiałów z kursów, instrukcji. Nie jest edytorem PDF: nie zmienia oryginalnego pliku, nie wypełnia formularzy i nie podpisuje dokumentów. Przy umowach, formularzach urzędowych i wszystkich dokumentach, w których liczy się dokładna treść lub układ, polegaj na oryginalnym pliku i osobnym edytorze PDF — Reflow układa stronę na nowo, a tekst rozpoznany ze skanu może zawierać błędy.'],
           ['Gdzie mogę to pobrać?', 'Na Androidzie z Google Play. Na iPhonie Rewrap jest w publicznej becie przez aplikację Apple TestFlight — użyj przycisku „Dołącz do bety na iPhone’a” na tej stronie.'],
           ['Czy działa offline?', 'Tak. Czytanie — łącznie z rozpoznawaniem zeskanowanych książek — odbywa się na telefonie, więc działa w trybie samolotowym.'],

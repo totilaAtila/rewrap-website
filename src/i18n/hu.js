@@ -100,8 +100,8 @@ export default {
                   'Minden, amit már felismertél vagy átalakítottál, olvasható marad',
                 ]],
         ],
-    pricing_trial_a: '14 nap, minden feloldva.', pricing_trial_b: 'Az új Android-telepítések teljes hozzáférésű próbával indulnak — próbáld ki a saját könyveiden. Az alkalmazás néhány nappal a lejárat előtt szól; utána az olvasás ingyenes marad.',
-    pricing_ios: 'iPhone-on az Apple szabályai szerint a 14 napos próbát te magad indítod: nyisd meg a Beállítások → Rewrap Premium menüt, és koppints „Az ingyenes 14 napos próba indítása” gombra. Semmit sem kell fizetni, és a 14 nap után az olvasás ingyenes marad. A TestFlight-bétában a feloldás sem kerül semmibe.',
+    pricing_trial_a: '14 nap, minden feloldva.', pricing_trial_b: 'A próbát te magad indítod, Androidon és iPhone-on egyaránt: koppints az egyik ilyen funkcióra, vagy nyisd meg a Beállítások → Rewrap Premium menüt, és válaszd a „14 napos ingyenes próba indítása” gombot. Semmit sem kell fizetni. Az alkalmazás néhány nappal a lejárat előtt szól; utána az olvasás ingyenes marad.',
+    pricing_ios: 'iPhone-on a Rewrap nyilvános bétában érhető el a TestFlighton keresztül, ahol a feloldás nem kerül semmibe.',
     pricing_store: 'A feloldást annak a telefonnak az áruházában veszed meg, amelyet használsz. A Rewrapnak nincs fiókja és szervere, így az Androidon vásárolt feloldás nem vihető át iPhone-ra, és fordítva sem.',
 
     privacy_eyebrow: 'Adatvédelem', privacy_title: 'Alapból privát.', privacy_sub: 'A könyveid sosem hagyják el a telefonodat.',
@@ -117,7 +117,7 @@ export default {
 
     faq_eyebrow: 'Kérdések', faq_title: 'Kérdések és gyors útmutató.', faq_sub: 'Érints meg egy kérdést a válaszhoz.',
     faqs: [
-          ['Ingyenes a Rewrap?', 'Az olvasás örökre ingyenes: digitális PDF-ek, EPUB és TXT, újratördelve és nagyítva, minden témával, kereséssel, könyvjelzővel, a kiemeléseiddel, saját jegyzeteiddel és javításaiddal. Egy egyszeri feloldás hozzáadja a nehéz munkát — a szkennelések felismerését, a kamerás szkennert, a felolvasást, a más formátumokba való átalakítást és a tiszta olvasást. Androidon az új telepítések 14 napos próbát kapnak mindennel nyitva; iPhone-on ugyanezt a 14 napos próbát te magad indítod, a Beállítások → Rewrap Premium menüben.'],
+          ['Ingyenes a Rewrap?', 'Az olvasás örökre ingyenes: digitális PDF-ek, EPUB és TXT, újratördelve és nagyítva, minden témával, kereséssel, könyvjelzővel, a kiemeléseiddel, saját jegyzeteiddel és javításaiddal. Egy egyszeri feloldás hozzáadja a nehéz munkát — a szkennelések felismerését, a kamerás szkennert, a felolvasást, a más formátumokba való átalakítást és a tiszta olvasást. Az ingyenes 14 napos próba, mindennel nyitva, csak akkor indul, amikor te elindítod, Androidon és iPhone-on egyaránt.'],
           ['Mire nem való a Rewrap?', 'A Rewrap olvasásra készült: könyvekhez, cikkekhez, tananyagokhoz, kézikönyvekhez. Nem PDF-szerkesztő: nem módosítja az eredeti fájlt, nem tölt ki űrlapokat, és nem ír alá dokumentumokat. Szerződéseknél, hivatalos űrlapoknál és minden olyan dokumentumnál, ahol a pontos szöveg vagy elrendezés számít, az eredeti fájlra és egy erre való PDF-szerkesztőre támaszkodj — a Reflow újratördeli az oldalt, a szkennelésből felismert szövegben pedig lehetnek hibák.'],
           ['Hol tölthetem le?', 'Androidon a Google Playről. iPhone-on a Rewrap nyilvános bétában van az Apple TestFlight alkalmazásán keresztül — használd az oldalon lévő „Csatlakozás az iPhone-bétához” gombot.'],
           ['Működik offline?', 'Igen. Az olvasás — a beszkennelt könyvek felismerését is beleértve — a telefonon fut, ezért repülő üzemmódban is működik.'],

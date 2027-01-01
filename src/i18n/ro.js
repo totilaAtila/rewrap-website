@@ -100,8 +100,8 @@ export default {
                   'Tot ce ai recunoscut sau convertit deja rămâne lizibil',
                 ]],
         ],
-    pricing_trial_a: '14 zile, totul deblocat.', pricing_trial_b: 'Instalările noi pe Android încep cu o probă cu acces complet — încearc-o pe cărțile tale. Aplicația te anunță cu câteva zile înainte să se termine; după aceea, citirea rămâne gratuită.',
-    pricing_ios: 'Pe iPhone, regulile Apple cer ca proba de 14 zile s-o pornești tu: deschide Setări → Rewrap Premium și atinge „Începe proba gratuită de 14 zile”. Nu se plătește nimic, iar după cele 14 zile citirea rămâne gratuită. În beta TestFlight, nici deblocarea nu costă nimic.',
+    pricing_trial_a: '14 zile, totul deblocat.', pricing_trial_b: 'Proba o pornești tu, la fel pe Android și pe iPhone: atinge una dintre aceste funcții sau deschide Setări → Rewrap Premium și alege „Începe perioada de probă gratuită de 14 zile”. Nu se plătește nimic. Aplicația te anunță cu câteva zile înainte să se termine; după aceea, citirea rămâne gratuită.',
+    pricing_ios: 'Pe iPhone, Rewrap e în beta publică prin TestFlight, unde deblocarea nu costă nimic.',
     pricing_store: 'Deblocarea se cumpără în magazinul telefonului pe care îl folosești. Rewrap nu are cont și nu are server, așa că o deblocare cumpărată pe Android nu se transferă pe iPhone, și nici invers.',
 
     privacy_eyebrow: 'Confidențialitate', privacy_title: 'Privat din start.', privacy_sub: 'Cărțile tale nu părăsesc telefonul.',
@@ -117,7 +117,7 @@ export default {
 
     faq_eyebrow: 'Întrebări', faq_title: 'Întrebări și ghid rapid.', faq_sub: 'Atinge o întrebare ca să vezi răspunsul.',
     faqs: [
-          ['Este Rewrap gratuit?', 'Citirea e gratuită pentru totdeauna: PDF-uri digitale, EPUB și TXT, reașezate și mărite, cu toate temele, căutarea, semnele de carte, evidențierile, propriile notițe și corecturile. O deblocare unică adaugă munca grea — recunoașterea scanurilor, scanerul cu camera, citirea cu voce tare, conversia în alte formate și citirea curată. Pe Android, instalările noi primesc o probă de 14 zile cu totul deschis; pe iPhone, aceeași probă de 14 zile o pornești tu, din Setări → Rewrap Premium.'],
+          ['Este Rewrap gratuit?', 'Citirea e gratuită pentru totdeauna: PDF-uri digitale, EPUB și TXT, reașezate și mărite, cu toate temele, căutarea, semnele de carte, evidențierile, propriile notițe și corecturile. O deblocare unică adaugă munca grea — recunoașterea scanurilor, scanerul cu camera, citirea cu voce tare, conversia în alte formate și citirea curată. Proba gratuită de 14 zile, cu totul deschis, începe doar când alegi tu să o pornești, la fel pe Android și pe iPhone.'],
           ['Pentru ce NU este potrivit Rewrap?', 'Rewrap este făcut pentru citit: cărți, articole, cursuri, manuale. Nu este un editor de PDF: nu modifică fișierul original, nu completează formulare și nu semnează documente. Pentru contracte, formulare oficiale și orice document în care contează textul sau așezarea exactă, bazează-te pe fișierul original și pe un editor de PDF dedicat — Reflow reașază pagina, iar textul recunoscut dintr-un scan poate conține greșeli.'],
           ['De unde îl pot descărca?', 'Pe Android, din Google Play. Pe iPhone, Rewrap este în beta publică prin aplicația Apple TestFlight — folosește butonul „Intră în beta pentru iPhone” de pe această pagină.'],
           ['Funcționează offline?', 'Da. Citirea — inclusiv recunoașterea cărților scanate — rulează pe telefon, deci merge în modul avion.'],

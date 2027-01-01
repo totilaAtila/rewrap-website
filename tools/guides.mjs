@@ -46,7 +46,7 @@ export const GUIDES = [
     ],
     faqs: [
       ['Are my scans uploaded?', 'No. The pages are recognized on your phone, in airplane mode too. There is no account and no server of ours.'],
-      ['Is it free?', 'Recognizing scans and the camera scanner are part of a one-time unlock, with a 14-day trial and no subscription. On Android the trial starts by itself; on iPhone you start it from Settings. Pages you already recognized stay readable.'],
+      ['Is it free?', 'Recognizing scans and the camera scanner are part of a one-time unlock, with a 14-day trial and no subscription. You start the trial yourself, on Android and on iPhone alike. Pages you already recognized stay readable.'],
       ['Can I search in a scanned book?', 'Yes. Once the pages are recognized, you can search the book, highlight passages and write notes.'],
       ['Can I turn a scan into an EPUB?', 'Yes, into EPUB, TXT or DOCX, on the phone. Converting is part of the same unlock.'],
     ],
