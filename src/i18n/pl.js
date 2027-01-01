@@ -27,6 +27,7 @@ export default {
     cmp_sub: 'Po lewej oryginalna strona w dwóch kolumnach. Po prawej ta sama strona po reflow: większy tekst, rysunek na swoim miejscu.',
     cmp_alt: 'Rewrap pokazujący ten sam akademicki PDF dwa razy na iPhonie: oryginalną stronę w dwóch kolumnach i stronę po reflow z większym tekstem i rysunkiem na swoim miejscu.',
 
+    video_eyebrow: 'Wideo', video_title: 'Zobacz w 30 sekund.', video_sub: 'Krótki pokaz Rewrap na telefonie. Film wczytuje się z YouTube dopiero po naciśnięciu odtwarzania.', video_play: 'Obejrzyj film',
     gallery_eyebrow: 'Wersja demo', gallery_title: 'Wypróbuj bezpośrednio tutaj.', gallery_sub: 'Interaktywne demo: przełączaj między trybem Oryginalnym i Zreorganizowanym, otwieraj ustawienia „Aa” i zmieniaj motywy.',
     themes_eyebrow: 'Motywy', themes_title: 'Jasny, Sepia, Noc — i czysta czerń.', themes_sub: 'Motywy przebarwiają także prawdziwą stronę, a zdjęcia zachowują swoje kolory. Możesz stworzyć własny.',
     gallery_prev: 'Poprzedni', gallery_next: 'Następny',

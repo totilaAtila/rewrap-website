@@ -27,6 +27,7 @@ export default {
     cmp_sub: 'În stânga, pagina originală pe două coloane. În dreapta, aceeași pagină reașezată: text mai mare, figura rămasă la locul ei.',
     cmp_alt: 'Rewrap arătând același PDF academic de două ori pe un iPhone: pagina originală pe două coloane și pagina reașezată, cu text mai mare și figura la locul ei.',
 
+    video_eyebrow: 'Video', video_title: 'Vezi-l în 30 de secunde.', video_sub: 'O scurtă prezentare a aplicației Rewrap pe telefon. Clipul se încarcă de pe YouTube abia când apeși pe redare.', video_play: 'Vezi clipul',
     gallery_eyebrow: 'Probează aplicația', gallery_title: 'Încearcă-l direct aici.', gallery_sub: 'Machetă interactivă: comută între Original și Reașază, deschide setările „Aa”, schimbă tema și explorează biblioteca.',
     themes_eyebrow: 'Teme', themes_title: 'Luminos, Sepia, Noapte — și negru pur.', themes_sub: 'Temele recolorează și pagina reală, iar fotografiile își păstrează culorile. Poți să-ți faci propria temă.',
     gallery_prev: 'Înapoi', gallery_next: 'Înainte',

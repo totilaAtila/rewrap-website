@@ -27,6 +27,7 @@ export default {
     cmp_sub: 'Pa kreisi — oriģinālā lappuse divās kolonnās. Pa labi — tā pati lappuse pēc reflow: lielāks teksts, zīmējums palicis savā vietā.',
     cmp_alt: 'Rewrap divreiz rāda vienu un to pašu akadēmisko PDF iPhone ierīcē: oriģinālo lappusi divās kolonnās un pārkārtoto lappusi ar lielāku tekstu un zīmējumu savā vietā.',
 
+    video_eyebrow: 'Video', video_title: 'Apskatiet to 30 sekundēs.', video_sub: 'Īss ieskats Rewrap darbībā tālrunī. Video no YouTube tiek ielādēts tikai tad, kad nospiežat atskaņošanu.', video_play: 'Skatīties video',
     gallery_eyebrow: 'Tiešsaistes demo', gallery_title: 'Izmēģiniet to šeit.', gallery_sub: 'Interaktīvs demo: pārslēdzieties starp Oriģinālu un Pārkārtojumu, atveriet „Aa” iestatījumus un mainiet motīvu.',
     themes_eyebrow: 'Tēmas', themes_title: 'Gaišā, Sēpija, Nakts — un tīri melna.', themes_sub: 'Tēmas pārkrāso arī īsto lappusi, bet foto saglabā savas krāsas. Vari izveidot savu.',
     gallery_prev: 'Iepriekšējais', gallery_next: 'Nākamais',

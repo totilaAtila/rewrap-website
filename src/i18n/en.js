@@ -27,6 +27,7 @@ export default {
     cmp_sub: 'On the left, the original two-column page. On the right, the same page reflowed: larger text, the figure kept in place.',
     cmp_alt: 'Rewrap showing the same academic PDF twice on an iPhone: the original two-column page, and the reflowed page with larger text, the figure kept in place.',
 
+    video_eyebrow: 'Video', video_title: 'See it in 30 seconds.', video_sub: 'A short look at Rewrap on a phone. It loads from YouTube only when you press play.', video_play: 'Watch the video',
     gallery_eyebrow: 'Live demo', gallery_title: 'Try it right here.', gallery_sub: 'Interactive demo: switch between Original and Reflow, open "Aa" settings, change themes, and explore the library.',
     themes_eyebrow: 'Themes', themes_title: 'Light, Sepia, Night — and pure black.', themes_sub: 'The themes recolour the real page too, while photos keep their colours. Build your own if you like.',
     gallery_prev: 'Previous', gallery_next: 'Next',

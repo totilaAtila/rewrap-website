@@ -27,6 +27,7 @@ export default {
     cmp_sub: 'Balra az eredeti kétoszlopos oldal. Jobbra ugyanaz az oldal reflow után: nagyobb szöveg, az ábra a helyén marad.',
     cmp_alt: 'A Rewrap kétszer mutatja ugyanazt a tudományos PDF-et egy iPhone-on: az eredeti kétoszlopos oldalt, és az újratördelt oldalt nagyobb szöveggel, az ábrával a helyén.',
 
+    video_eyebrow: 'Videó', video_title: 'Nézd meg 30 másodpercben.', video_sub: 'Rövid bemutató a Rewrapről telefonon. A videó csak akkor töltődik be a YouTube-ról, amikor elindítod.', video_play: 'Videó megtekintése',
     gallery_eyebrow: 'Élő demó', gallery_title: 'Próbáld ki közvetlenül itt.', gallery_sub: 'Interaktív demó: válts az Eredeti és Újratördelés között, nyisd meg az „Aa” beállításokat és válts témát.',
     themes_eyebrow: 'Témák', themes_title: 'Világos, Szépia, Éjszaka — és tiszta fekete.', themes_sub: 'A témák az igazi oldalt is átszínezik, a fotók pedig megtartják a színüket. Készíthetsz sajátot is.',
     gallery_prev: 'Előző', gallery_next: 'Következő',

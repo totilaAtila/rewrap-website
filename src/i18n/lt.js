@@ -27,6 +27,7 @@ export default {
     cmp_sub: 'Kairėje — originalus puslapis dviem stulpeliais. Dešinėje — tas pats puslapis po reflow: didesnis tekstas, iliustracija liko savo vietoje.',
     cmp_alt: 'Rewrap du kartus rodo tą patį akademinį PDF „iPhone“: originalų puslapį dviem stulpeliais ir perdėliotą puslapį su didesniu tekstu ir iliustracija savo vietoje.',
 
+    video_eyebrow: 'Vaizdo įrašas', video_title: 'Pamatykite per 30 sekundžių.', video_sub: 'Trumpas žvilgsnis į Rewrap telefone. Vaizdo įrašas iš „YouTube“ įkeliamas tik paspaudus paleisti.', video_play: 'Žiūrėti vaizdo įrašą',
     gallery_eyebrow: 'Gyva demonstracija', gallery_title: 'Išbandykite tiesiog čia.', gallery_sub: 'Interaktyvi demonstracija: perjunkite tarp Originalo ir Pertvarkymo, atidarykite „Aa“ nustatymus ir keiskite temą.',
     themes_eyebrow: 'Temos', themes_title: 'Šviesi, Sepija, Naktis — ir grynai juoda.', themes_sub: 'Temos perspalvina ir tikrąjį puslapį, o nuotraukos išlaiko savo spalvas. Jei norite, susikurkite savo.',
     gallery_prev: 'Atgal', gallery_next: 'Pirmyn',

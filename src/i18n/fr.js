@@ -27,6 +27,7 @@ export default {
     cmp_sub: 'À gauche, la page d’origine sur deux colonnes. À droite, la même page remise en page : texte plus grand, figure restée à sa place.',
     cmp_alt: 'Rewrap affichant deux fois le même PDF universitaire sur un iPhone : la page d’origine sur deux colonnes, et la page remise en page avec un texte plus grand et la figure à sa place.',
 
+    video_eyebrow: 'Vidéo', video_title: 'Découvrez-le en 30 secondes.', video_sub: 'Un aperçu de Rewrap sur un téléphone. La vidéo n’est chargée depuis YouTube que lorsque vous lancez la lecture.', video_play: 'Regarder la vidéo',
     gallery_eyebrow: 'Démo en direct', gallery_title: 'Essayez-le directement ici.', gallery_sub: 'Démo interactive : basculez entre Original et Réagencement, ouvrez les réglages « Aa » et changez de thème.',
     themes_eyebrow: 'Thèmes', themes_title: 'Clair, Sépia, Nuit — et noir pur.', themes_sub: 'Les thèmes recolorent aussi la vraie page, tandis que les photos gardent leurs couleurs. Créez le vôtre si vous voulez.',
     gallery_prev: 'Précédent', gallery_next: 'Suivant',

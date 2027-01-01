@@ -27,6 +27,7 @@ export default {
     cmp_sub: 'Links die originale zweispaltige Seite. Rechts dieselbe Seite nach dem Reflow: größerer Text, die Abbildung bleibt an ihrem Platz.',
     cmp_alt: 'Rewrap zeigt dasselbe wissenschaftliche PDF zweimal auf einem iPhone: die originale zweispaltige Seite und die neu umbrochene Seite mit größerem Text und der Abbildung an ihrem Platz.',
 
+    video_eyebrow: 'Video', video_title: 'Rewrap in 30 Sekunden.', video_sub: 'Ein kurzer Blick auf Rewrap auf dem Smartphone. Das Video wird erst beim Abspielen von YouTube geladen.', video_play: 'Video ansehen',
     gallery_eyebrow: 'Live-Demo', gallery_title: 'Direkt hier ausprobieren.', gallery_sub: 'Interaktive Demo: Wechseln Sie zwischen Original und Reflow, öffnen Sie die Aa-Einstellungen und wählen Sie Ihr Design.',
     themes_eyebrow: 'Designs', themes_title: 'Hell, Sepia, Nacht — und reines Schwarz.', themes_sub: 'Die Designs färben auch die echte Seite um, während Fotos ihre Farben behalten. Du kannst auch eigene bauen.',
     gallery_prev: 'Zurück', gallery_next: 'Weiter',

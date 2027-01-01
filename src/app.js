@@ -8,6 +8,8 @@ const CONFIG = {
   // Public iPhone beta. When the App Store release lands, point this at
   // https://apps.apple.com/app/id6821711498 and update cta_ios / hero_note in every language.
   ios: 'https://testflight.apple.com/join/cNFZfETe',
+  // Presentation clip (unlisted on our YouTube channel). Also the Video field of the Play listing.
+  video: 'RJlpmHSYgL4',
   // Assembled at runtime so the address is not sitting in the source as plain text.
   email: ['rewrapapp', 'gmail.com'].join('@'),
   updated: '2026-10-23',
@@ -267,6 +269,8 @@ function renderStaticRefs() {
   const mail = 'mailto:' + CONFIG.email;
   $('#cta-play').href = CONFIG.play;
   $('#cta-ios').href = CONFIG.ios;
+  const poster = $('#video-poster');
+  if (poster) poster.href = 'https://www.youtube.com/watch?v=' + CONFIG.video;
   $('#pp-updated').textContent = CONFIG.updated;
   $('#pp-contact-mail').href = mail;
   $('#pp-contact-mail').textContent = CONFIG.email;
@@ -422,6 +426,20 @@ window.addEventListener('resize', onScroll);
 const onBreakpoint = () => { renderLists(); onScroll(); };
 if (narrow.addEventListener) narrow.addEventListener('change', onBreakpoint);
 else narrow.addListener(onBreakpoint); // Safari < 14
+
+// The player replaces the poster on click, so nothing is requested from YouTube before that.
+$('#video-poster').addEventListener('click', (e) => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return; // let the browser open YouTube in a new tab
+  e.preventDefault();
+  const player = document.createElement('iframe');
+  player.src = `https://www.youtube-nocookie.com/embed/${CONFIG.video}?autoplay=1&rel=0&playsinline=1`;
+  player.title = t.video_title;
+  player.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+  player.allowFullscreen = true;
+  player.referrerPolicy = 'strict-origin-when-cross-origin';
+  $('#video-box').replaceChildren(player);
+  player.focus();
+});
 
 const demoFrame = $('#app-demo-iframe');
 if (demoFrame) {
