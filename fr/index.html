@@ -47,7 +47,7 @@
 <body>
 <!-- ============ HEADER ============ -->
 <header class="site-header">
-<button class="brand" data-nav="home" aria-label="Rewrap home">
+<button class="brand" data-target="#top" aria-label="Rewrap home">
 <img src="/assets/brand/icon_96.webp" width="46" height="46" alt="">
 <span>Rewrap</span>
 </button>
@@ -91,7 +91,7 @@
 </div>
 <button class="icon-btn menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h16"></path></svg></button>
 </div>
-<div class="mobile-menu" id="mobile-menu" hidden=""><button class="nav-btn" data-target="#top">Accueil</button><button class="nav-btn" data-target="#gallery">Démo</button><button class="nav-btn" data-target="#features">Fonctions</button><button class="nav-btn" data-target="#pricing">Tarif</button><button class="nav-btn is-active" data-target="#faq" aria-current="true">Questions</button><button class="nav-btn" data-nav="privacy">Confidentialité</button><a href="#">Contact</a></div>
+<div class="mobile-menu" id="mobile-menu" hidden=""><button class="nav-btn" data-target="#top">Accueil</button><button class="nav-btn" data-target="#gallery">Démo</button><button class="nav-btn" data-target="#features">Fonctions</button><button class="nav-btn" data-target="#pricing">Tarif</button><button class="nav-btn is-active" data-target="#faq" aria-current="true">Questions</button><a class="nav-btn" href="/privacy">Confidentialité</a><a href="#">Contact</a></div>
 <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
 </header>
 
@@ -183,7 +183,7 @@
 </div>
 <div class="grid3" id="privacy-grid"><article class="card"><div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"></path><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"></path></svg></div><h3>Stockage local</h3><p>Livres, notes, surlignages et positions de lecture restent sur votre appareil uniquement.</p></article><article class="card"><div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M1 1l22 22"></path><path d="M16.7 16.7A6 6 0 0 0 7.3 16"></path><path d="M12 20h.01"></path><path d="M5 12.5a10 10 0 0 1 6-2.5"></path><path d="M2 8.8a15 15 0 0 1 4.2-2.1"></path><path d="M22 8.8A15 15 0 0 0 10.8 5"></path></svg></div><h3>Fonctionne hors ligne</h3><p>La lecture — scans compris — n’a pas besoin d’Internet.</p></article><article class="card"><div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M3 3l18 18"></path><path d="M10.6 10.6A2 2 0 0 0 13.4 13.4"></path><path d="M9.9 4.2A10.8 10.8 0 0 1 12 4c5 0 9 4 10 8a11.8 11.8 0 0 1-2.5 4.1"></path><path d="M6.2 6.2A11.8 11.8 0 0 0 2 12c1 4 5 8 10 8 1.3 0 2.5-.3 3.6-.8"></path></svg></div><h3>Ni analytique, ni publicité</h3><p>Rewrap n’ajoute ni analytique ni publicité de son côté, et n’utilise pas d’IA générative.</p></article><article class="card"><div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></div><h3>Pas de serveur, pas de compte</h3><p>Nous n’avons aucun serveur et il n’y a rien à créer pour s’inscrire.</p></article><article class="card"><div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div><h3>Honnête sur les exceptions</h3><p>Sur Android, la bibliothèque de reconnaissance de texte de Google envoie à Google des diagnostics anonymes sur elle-même — jamais vos pages ni votre texte. La politique les détaille.</p></article><article class="card"><div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path><path d="M8 13h8"></path><path d="M8 17h6"></path></svg></div><h3>Les fichiers que vous choisissez</h3><p>Rewrap n’ouvre que les fichiers que vous choisissez via le sélecteur de documents du système.</p></article></div>
 <div style="display:flex;justify-content:center;margin-top:32px">
-<button class="btn btn-secondary" data-nav="privacy"><span class="i" data-icon="shield"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></span> <span data-i18n="privacy_btn">Lire la politique de confidentialité</span></button>
+<a class="btn btn-secondary" href="/privacy"><span class="i" data-icon="shield"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></span> <span data-i18n="privacy_btn">Lire la politique de confidentialité</span></a>
 </div>
 </section>
 
@@ -254,36 +254,12 @@
 </section>
 </main>
 
-<!-- ============ PRIVACY ============ -->
-<main id="page-privacy" hidden="">
-<section class="section privacy-hero" id="policy">
-<div class="shield" data-icon="shield"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
-<h1 class="serif" data-i18n="pp_title"></h1>
-<p class="intro" data-i18n="pp_intro"></p>
-<div class="policy-meta">
-<span><strong data-i18n="pp_updated"></strong>: <span id="pp-updated"></span></span>
-</div>
-</section>
-<section class="section section--tight">
-<p class="policy-note" id="pp-note">La politique complète ci-dessous est en anglais, qui est la version de référence.</p>
-<div class="policy-card">
-<h2 class="serif" data-i18n="pp_summary_title"></h2>
-<p data-i18n="pp_summary1"></p>
-<p data-i18n="pp_summary2"></p>
-</div>
-<div id="policy-body"></div>
-<div class="policy-card" id="pp-contact">
-<h2 class="serif" data-i18n="pp_contact_title"></h2>
-<p><span data-i18n="pp_contact_text"></span> <a id="pp-contact-mail" href="#"></a>.</p>
-</div>
-</section>
-</main>
-
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
 <div class="footer-main">
 <div class="footer-col">
 <div class="footer-brand"><img src="/assets/brand/icon_96.webp" width="46" height="46" alt="">Rewrap</div>
+<p class="footer-by">by Atila Boythe Aszalos</p>
 <p data-i18n="footer_tagline">Un lecteur de PDF pour Android et iPhone.</p>
 <a class="footer-icon" id="footer-mail" href="#" aria-label="Email"><span data-icon="mail"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg></span></a>
 </div>
@@ -291,7 +267,7 @@
 <h3 data-i18n="footer_links">Explorer</h3>
 <button class="footer-link" data-scroll="gallery" data-i18n="nav_gallery">Démo</button>
 <button class="footer-link" data-scroll="pricing" data-i18n="nav_pricing">Tarif</button>
-<button class="footer-link" data-nav="privacy" data-i18n="nav_privacy">Confidentialité</button>
+<a class="footer-link" href="/privacy" data-i18n="nav_privacy">Confidentialité</a>
 <button class="footer-link" data-scroll="faq" data-i18n="nav_faq">Questions</button>
 </div>
 <div class="footer-col">
@@ -304,7 +280,7 @@
 
 <div class="footer-bottom">
 <p id="footer-copyright">© 2027 Rewrap. Tous droits réservés.</p>
-<button class="footer-link" data-nav="privacy" data-i18n="pp_title">Politique de confidentialité</button>
+<a class="footer-link" href="/privacy" data-i18n="pp_title">Politique de confidentialité</a>
 </div>
 <p class="footer-marks" data-i18n="footer_marks">Google Play et le logo Google Play sont des marques de Google LLC. Apple et TestFlight sont des marques d’Apple Inc.</p>
 </footer>

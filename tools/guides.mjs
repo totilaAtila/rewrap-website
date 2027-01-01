@@ -138,6 +138,7 @@ ${cta}
 ${guideLinks(g.slug)}
 <a href="/privacy">Privacy policy</a>
 </nav>
+<p class="footer-marks">Rewrap by Atila Boythe Aszalos</p>
 <p class="footer-marks">Screenshots from Rewrap on Android. Google Play is a trademark of Google LLC. iPhone and TestFlight are trademarks of Apple Inc.</p>
 </footer>
 </body></html>

@@ -1,7 +1,7 @@
 // Writes the finished pages, so crawlers that do not run JavaScript can read them:
 //   index.html          English home page (also the template for all the others)
 //   <lang>/index.html   the home page in every other language
-//   privacy.html        the policy, served at /privacy
+//   privacy.html        the policy, served at /privacy (its <main> comes from tools/policy.html)
 //   sitemap.xml
 // It runs the site's own app.js inside jsdom: there is no second copy of the markup to maintain.
 //   npm install --no-save jsdom && node tools/prerender.mjs
@@ -13,6 +13,7 @@ import { LANGS, homePath, translations } from '../src/i18n/index.js';
 const SITE = 'https://rewrap-pdf.vercel.app';
 const root = new URL('../', import.meta.url);
 const template = readFileSync(new URL('index.html', root), 'utf8');
+const policy = readFileSync(new URL('tools/policy.html', root), 'utf8').trim();
 
 function structuredData(t, lang) {
   const app = {
@@ -44,6 +45,13 @@ async function render(page, lang) {
   const { document } = window;
   const t = translations[lang];
 
+  // Each file carries only its own page.
+  if (page === 'privacy') document.querySelector('#page-home').outerHTML = policy;
+  // The Google Search Console tag stays permanently in index.html, and only there.
+  const googleTag = document.querySelector('meta[name="google-site-verification"]');
+  if (!googleTag) throw new Error('index.html lost its google-site-verification tag');
+  if (path !== '/') { googleTag.nextSibling.remove(); googleTag.remove(); }
+
   window.matchMedia = () => ({ matches: false, addEventListener() {} });
   window.scrollTo = () => {};
   Object.defineProperty(window.navigator, 'languages', { value: ['en'] });
@@ -53,11 +61,6 @@ async function render(page, lang) {
   Object.defineProperty(globalThis, 'window', { value: window, configurable: true });
   globalThis.requestAnimationFrame = () => 0;
   await import(`../src/app.js?render=${page}-${lang}`); // the query forces a fresh run per page
-
-  // Each file carries only its own page. app.js fills the other one in the browser.
-  const other = document.querySelector(page === 'privacy' ? '#page-home' : '#page-privacy');
-  other.querySelectorAll('[data-i18n], #pp-updated, #quick-points, #why-grid, #feature-groups, #plans, #pricing-notes, #privacy-grid, #faq-list, #policy-body')
-    .forEach((el) => { el.innerHTML = ''; });
 
   // Put back what must be decided in the browser.
   document.documentElement.removeAttribute('data-theme');
@@ -73,7 +76,7 @@ async function render(page, lang) {
   // Every answer stays open in the static markup; app.js collapses them on load.
   document.querySelectorAll('.faq-answer').forEach((p) => p.removeAttribute('hidden'));
 
-  document.querySelector('#app-demo-iframe').setAttribute('src', `/demo/index.html?v=14&lang=${lang}`);
+  if (page === 'home') document.querySelector('#app-demo-iframe').setAttribute('src', `/demo/index.html?v=14&lang=${lang}`);
 
   // The guides exist only in English, so only the English pages link to them.
   const guides = document.querySelector('#guides');

@@ -9,12 +9,12 @@ framework. Visits are counted by Vercel Web Analytics (anonymous, no cookies). O
 ## Layout
 
 ```
-index.html          static markup and template for the generated pages (home + privacy are
-                    two <main> blocks of one page)
+index.html          static markup of the home page, and template for the generated pages
 src/styles.css      all styles; three themes via [data-theme]: dark (Night), sepia, light
 src/app.js          i18n, theme, language, routing, gallery, FAQ, pricing, scroll indicator
 src/i18n/index.js   language list, detection, translations map
 src/i18n/<code>.js  copy for one language — en.js is the source of truth for structure
+tools/policy.html   markup of the policy page; replaces the home <main> in privacy.html
 tools/prerender.mjs writes the finished pages (see Prerendering)
 assets/             brand icon + screenshots
 hero.jpg/.webp      Original-vs-Reflow banner (also the og:image — keep the URL stable)
@@ -50,6 +50,8 @@ file, `app.js` or the markup in `index.html`:
 npm install --no-save jsdom   # first time only; Node 22+
 node tools/prerender.mjs
 ```
+
+The `google-site-verification` tag in `index.html` is permanent: the generator keeps it and stops if it is missing.
 
 Commit all the generated files, `sitemap.xml` included. The support e-mail is deliberately left
 out of them.

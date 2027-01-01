@@ -70,6 +70,7 @@ function icon(name, size = 22) {
 }
 
 /* ---------- State ---------- */
+// Home and policy are two separate files, and each holds only its own text.
 // /privacy and /privacy/ are served from privacy.html by vercel.json, so the policy has a
 // real, linkable URL (the App Store and Google Play both require one that resolves directly).
 function routeFromPath() {
@@ -141,7 +142,7 @@ function applyStaticText() {
     if (typeof v === 'string') el.textContent = v;
   });
   $$('[data-icon]').forEach((el) => { el.innerHTML = icon(el.dataset.icon, el.classList.contains('shield') ? 34 : 22); });
-  $('#cmp-img').alt = t.cmp_alt;
+  if (state.page === 'home') $('#cmp-img').alt = t.cmp_alt;
 }
 
 function renderNav() {
@@ -151,7 +152,7 @@ function renderNav() {
   $('#mobile-menu').innerHTML =
     `<button class="nav-btn" data-target="#top">${t.nav_home || 'Home'}</button>` +
     html +
-    `<button class="nav-btn" data-nav="privacy">${t.nav_privacy || 'Privacy'}</button>` +
+    `<a class="nav-btn" href="/privacy">${t.nav_privacy || 'Privacy'}</a>` +
     `<a href="mailto:${CONFIG.email}">${t.nav_contact}</a>`;
   updateActiveNav();
 }
@@ -262,19 +263,19 @@ function renderLists() {
       <button class="faq-btn" aria-expanded="${!!state.faqOpen[i]}"><span>${f[0]}</span><span class="chev">${icon('chevronDown', 20)}</span></button>
       <p class="faq-answer" ${state.faqOpen[i] ? '' : 'hidden'}>${f[1]}</p>
     </article>`).join('');
-
-  renderPolicy();
 }
 
 function renderStaticRefs() {
   const mail = 'mailto:' + CONFIG.email;
-  $('#cta-play').href = CONFIG.play;
-  $('#cta-ios').href = CONFIG.ios;
-  const poster = $('#video-poster');
-  if (poster) poster.href = 'https://www.youtube.com/watch?v=' + CONFIG.video;
-  $('#pp-updated').textContent = CONFIG.updated;
-  $('#pp-contact-mail').href = mail;
-  $('#pp-contact-mail').textContent = CONFIG.email;
+  if (state.page === 'home') {
+    $('#cta-play').href = CONFIG.play;
+    $('#cta-ios').href = CONFIG.ios;
+    $('#video-poster').href = 'https://www.youtube.com/watch?v=' + CONFIG.video;
+  } else {
+    $('#pp-updated').textContent = CONFIG.updated;
+    $('#pp-contact-mail').href = mail;
+    $('#pp-contact-mail').textContent = CONFIG.email;
+  }
   $('#footer-mail').href = mail;
   $('#footer-email-1').href = mail;
   $('#footer-email-1').textContent = CONFIG.email;
@@ -290,8 +291,7 @@ function renderAll() {
   applyMeta();
   renderHeader();
   renderNav();
-  renderQuickPoints();
-  renderLists();
+  if (state.page === 'home') { renderQuickPoints(); renderLists(); } else renderPolicy();
   renderStaticRefs();
   const meta = $('meta[name="theme-color"]');
   if (meta) meta.setAttribute('content', { dark: '#0b1118', sepia: '#f4ecd8', light: '#eef2f6' }[state.theme]);
@@ -337,52 +337,33 @@ function chooseLang(code) {
   } catch (e) {}
   onScroll();
 }
-function showPage(page, push) {
-  state.page = page;
-  $('#page-home').hidden = page !== 'home';
-  $('#page-privacy').hidden = page === 'home';
-  const path = page === 'privacy' ? '/privacy' : homePath(state.lang);
-  if (push && window.location.pathname !== path) {
-    try { history.pushState({ lang: state.lang }, '', path + searchWithoutLang()); } catch (e) {}
-  }
-  applyMeta();
-  if (push) window.scrollTo({ top: 0, behavior: 'smooth' });
-  renderNav();
-  onScroll();
-}
-function goHome() { showPage('home', true); }
-function goPrivacy() { showPage('privacy', true); }
 window.addEventListener('popstate', (e) => {
   const code = langFromPath(window.location.pathname) || (e.state && e.state.lang);
   if (code && code !== state.lang) {
     state.lang = code;
     storeLang(code);
     renderAll();
+    onScroll();
   }
-  showPage(routeFromPath(), false);
 });
 function navTarget(target) {
   closeMenus();
-  if (target === 'home') return goHome();
-  if (target === 'privacy') return goPrivacy();
-  if (target && target[0] === '#') {
-    const id = target.slice(1);
-    // Policy anchors live on the privacy page; everything else on the home page.
-    const wanted = id === 'policy' || id === 'pp-contact' ? 'privacy' : 'home';
-    if (state.page !== wanted) { showPage(wanted, true); setTimeout(() => scrollToId(id), 60); } else scrollToId(id);
-  }
+  // Policy anchors live on the policy page; everything else on the home page.
+  const wanted = target === '#policy' || target === '#pp-contact' ? 'privacy' : 'home';
+  const hash = target[0] === '#' && target !== '#top' ? target : '';
+  if (state.page === wanted) scrollToId(target.slice(1));
+  else window.location.assign((wanted === 'privacy' ? '/privacy' : homePath(state.lang)) + hash);
 }
 function closeMenus() { $('#lang-menu').hidden = true; $('#lang-btn').setAttribute('aria-expanded', 'false'); $('#mobile-menu').hidden = true; $('#menu-btn').setAttribute('aria-expanded', 'false'); }
 
 /* ---------- Events (delegated) ---------- */
 document.addEventListener('click', (e) => {
-  const el = e.target.closest('[data-nav],[data-target],[data-scroll],[data-theme-set],[data-lang],[data-group],[data-faq] .faq-btn');
+  const el = e.target.closest('[data-target],[data-scroll],[data-theme-set],[data-lang],[data-group],[data-faq] .faq-btn');
   if (!el) {
     if (!e.target.closest('.lang')) { $('#lang-menu').hidden = true; $('#lang-btn').setAttribute('aria-expanded', 'false'); }
     return;
   }
-  if (el.dataset.nav) navTarget(el.dataset.nav);
-  else if (el.dataset.target) navTarget(el.dataset.target);
+  if (el.dataset.target) navTarget(el.dataset.target);
   else if (el.dataset.scroll) navTarget('#' + el.dataset.scroll);
   else if (el.dataset.themeSet) { state.theme = el.dataset.themeSet; try { localStorage.setItem('rewrap-theme', state.theme); } catch (x) {} renderAll(); }
   else if (el.dataset.lang) {
@@ -424,12 +405,12 @@ window.addEventListener('scroll', onScroll, { passive: true });
 window.addEventListener('resize', onScroll);
 
 // Swapping between the accordion and the full list changes the markup, so re-render.
-const onBreakpoint = () => { renderLists(); onScroll(); };
+const onBreakpoint = () => { if (state.page === 'home') renderLists(); onScroll(); };
 if (narrow.addEventListener) narrow.addEventListener('change', onBreakpoint);
 else narrow.addListener(onBreakpoint); // Safari < 14
 
 // The player replaces the poster on click, so nothing is requested from YouTube before that.
-$('#video-poster').addEventListener('click', (e) => {
+if (state.page === 'home') $('#video-poster').addEventListener('click', (e) => {
   if (e.ctrlKey || e.metaKey || e.shiftKey) return; // let the browser open YouTube in a new tab
   e.preventDefault();
   const player = document.createElement('iframe');
@@ -459,6 +440,6 @@ if (demoFrame) {
 try { history.replaceState({ lang: state.lang }, ''); } catch (e) {}
 
 renderAll();
-$('#page-home').hidden = state.page !== 'home';
-$('#page-privacy').hidden = state.page === 'home';
 onScroll();
+// Arriving from the policy page at a section: the lists above have just changed height.
+if (window.location.hash.length > 1) requestAnimationFrame(() => scrollToId(window.location.hash.slice(1)));
